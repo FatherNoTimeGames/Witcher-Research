@@ -1,9 +1,10 @@
 # Project status
 
-**Milestone:** Interactive atlas foundation
+**Milestone:** Interactive chronology and atlas
 **Phase:** Research setup and starter coverage
 
 - **Confirmed:** The study covers the Continent’s places, history, peoples, creatures, factions, and witcher schools. The catalog retains where claims come from and feeds the map, timeline, field guide, and source register.
+- **Confirmed:** The dark atlas uses one compact text size. The chronology supports drag, zoom, layers, and named period ranges, with linked events and places.
 - **Provisional:** Eight schematic places, seven chronology entries, and a starter field guide. Exact dates and territorial boundaries need further sourcing.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Other adaptations, modern-setting design, and comprehensive coverage of the novels and games.
@@ -16,7 +17,7 @@
 
 ## Consistency audit
 
-The foundation audit is recorded on the commit with the `Research-Audit: atlas-foundation` trailer. It covers record IDs and references, timeline periods, mapped places, local docs links, and the behavior of the atlas, timeline, field guide, and sources views.
+The latest audit is recorded on the commit with the `Research-Audit: interactive-chronology` trailer. It covers catalog and docs links, the relative period controls, linked places and details, and the atlas, field guide, and source routes.
 
 ```sh
 audit_commit=$(git log -1 --format=%H --grep='^Research-Audit: ')

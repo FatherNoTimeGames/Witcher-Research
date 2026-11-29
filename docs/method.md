@@ -14,6 +14,8 @@ The source register gives the work, corpus, link, and what was consulted. A shor
 
 ### Timeline
 
+The timeline uses named period bands. Drag or zoom to explore them, or select a preset or a custom period range. The Books and Games controls use each event’s cited works. The event list and linked map show the places and events in the visible bands.
+
 An event belongs to a broad period and uses a short date label describing the evidence. Periods have a reading order. Grouping events within a broad period leaves their relative order open unless the dates or notes establish it. Keep story chronology, publication dates, and game-dependent order distinct. Enter exact in-world dates once the source supports that precision.
 
 ### Atlas

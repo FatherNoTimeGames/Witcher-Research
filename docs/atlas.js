@@ -6,7 +6,7 @@ const sourceFilter = byId('source-filter');
 const kindFilter = byId('kind-filter');
 const views = {
   atlas: { title: 'The Continent', description: 'Explore places and their connections to events, peoples, factions, and creatures.', detail: 'place-detail' },
-  timeline: { title: 'Timeline', description: 'Follow events through the books and games. Where dates are uncertain, entries show their relative order.', detail: 'event-detail' },
+  timeline: { title: 'Timeline', description: 'Explore events from the books and games by period.', detail: 'event-detail' },
   guide: { title: 'Field guide', description: 'Read about creatures, peoples, factions, and witcher schools.', detail: 'guide-detail' },
   sources: { title: 'Sources', description: 'See which works support the records and what was consulted.', detail: 'source-detail' },
 };
@@ -31,6 +31,8 @@ let sourcesById;
 let route = { view: 'atlas', id: '' };
 let zoomStep = 0;
 let focusDetail = false;
+let timeline;
+let lastTimelineSelection;
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -142,18 +144,23 @@ function renderList(target, view, items, selected) {
   if (!items.length) showEmpty(target);
 }
 
+function mapPin(place) {
+  const pin = recordLink('atlas', place, '');
+  pin.className = 'map-pin';
+  pin.style.left = `${place.map[0]}%`;
+  pin.style.top = `${place.map[1]}%`;
+  pin.dataset.align = place.map[0] >= 82 ? 'inside' : place.align ?? 'right';
+  pin.append(element('span', place.title));
+  return pin;
+}
+
 function renderMap(places, selected) {
   const pins = byId('map-pins');
   const index = byId('place-index');
   pins.replaceChildren();
   index.replaceChildren();
   for (const place of places) {
-    const pin = recordLink('atlas', place, '');
-    pin.className = 'map-pin';
-    pin.style.left = `${place.map[0]}%`;
-    pin.style.top = `${place.map[1]}%`;
-    pin.dataset.align = place.align ?? 'right';
-    pin.append(element('span', place.title));
+    const pin = mapPin(place);
     markCurrent(pin, place, selected);
     pins.append(pin);
 
@@ -164,6 +171,21 @@ function renderMap(places, selected) {
   if (!places.length) showEmpty(index, 'No places match these filters.');
 }
 
+function renderTimelineContext(events, selected) {
+  const places = new Set(events.flatMap((event) => event.links));
+  const selectedPlaces = selected?.links ?? [];
+  const pins = itemsFor('atlas').filter((place) => places.has(place.id)).map((place) => {
+    const pin = mapPin(place);
+    if (selectedPlaces.includes(place.id)) pin.setAttribute('aria-current', 'true');
+    return pin;
+  });
+  byId('timeline-map-pins').replaceChildren(...pins);
+  byId('timeline-map-status').textContent = pins.length ? '' : 'No linked places in view.';
+  byId('timeline-count').textContent = String(events.length);
+  renderList(byId('timeline-list'), 'timeline', events, selected);
+  byId('result-status').textContent = `${events.length} events in view.`;
+}
+
 function searchableText(item) {
   const referencedTitles = (item.citations ?? []).map(({ source }) => sourcesById.get(source).title);
   return [item.title, item.label, item.summary, item.notes, item.date, item.work, item.consulted, ...referencedTitles]
@@ -171,7 +193,8 @@ function searchableText(item) {
 }
 
 function matches(item) {
-  const group = sourceFilter.value;
+  if (route.view === 'timeline' && !timeline.matches(item)) return false;
+  const group = route.view === 'timeline' ? '' : sourceFilter.value;
   if (group) {
     const corpusMatch = item.group === group || item.citations?.some(({ source }) => sourcesById.get(source).group === group);
     if (!corpusMatch) return false;
@@ -185,10 +208,10 @@ function itemsFor(view) {
   return view === 'sources' ? catalog.sources : catalog.records.filter((item) => recordView(item.kind) === view);
 }
 
-function render() {
+function render({ reveal = false } = {}) {
   const { view, id } = route;
   const focusedHash = document.activeElement?.getAttribute('href');
-  const focusedPin = document.activeElement?.classList.contains('map-pin');
+  const focusedClass = document.activeElement?.className;
   const configuration = views[view];
   byId('page-title').textContent = configuration.title;
   byId('page-description').textContent = configuration.description;
@@ -199,17 +222,22 @@ function render() {
     if (key === view) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
+  byId('source-control').hidden = view === 'timeline';
   const items = itemsFor(view).filter(matches);
   const selected = items.find((item) => item.id === id) ?? items[0];
   const detail = byId(configuration.detail);
   if (view === 'atlas') {
     renderMap(items, selected);
+  } else if (view === 'timeline') {
+    timeline.render(items, selected, reveal || Boolean(id && id !== lastTimelineSelection));
+    lastTimelineSelection = id;
   } else {
     renderList(byId(`${view}-list`), view, items, selected);
   }
+  if (view !== 'timeline') lastTimelineSelection = undefined;
   if (view === 'sources') renderSource(detail, selected);
   else renderRecord(detail, selected);
-  byId('result-status').textContent = `${items.length} matching records.`;
+  if (view !== 'timeline') byId('result-status').textContent = `${items.length} matching records.`;
   if (focusDetail && selected) {
     detail.tabIndex = -1;
     detail.focus({ preventScroll: true });
@@ -219,7 +247,7 @@ function render() {
   } else if (focusedHash?.startsWith('#') && document.activeElement === document.body) {
     const section = byId(`${view}-view`);
     const equivalent = Array.from(section.querySelectorAll('a[href]')).find((link) =>
-      link.getAttribute('href') === focusedHash && link.classList.contains('map-pin') === focusedPin,
+      link.getAttribute('href') === focusedHash && link.className === focusedClass,
     );
     equivalent?.focus({ preventScroll: true });
   }
@@ -238,6 +266,7 @@ function readRoute() {
     search.value = '';
     sourceFilter.value = '';
     kindFilter.value = '';
+    if (route.view === 'timeline') timeline.reset();
   }
   render();
 }
@@ -257,18 +286,50 @@ function setZoom(step) {
   byId('zoom-reset').disabled = step === 0;
 }
 
+async function loadCatalog() {
+  const remote = document.querySelector('meta[name="research-catalog"]')?.content;
+  if (remote) {
+    try {
+      const response = await fetch(remote, { cache: 'no-cache', signal: AbortSignal.timeout(4500) });
+      if (response.ok) {
+        const latest = await response.json();
+        if (Array.isArray(latest.records) && Array.isArray(latest.sources)) return latest;
+      }
+    } catch {
+      // The packaged catalog keeps the atlas usable during a GitHub outage.
+    }
+  }
+  const response = await fetch('data/catalog.json');
+  if (!response.ok) throw new Error(`Catalog request returned ${response.status}.`);
+  return response.json();
+}
+
 async function initialize() {
   try {
-    const response = await fetch('data/catalog.json');
-    if (!response.ok) throw new Error(`Catalog request returned ${response.status}.`);
-    catalog = await response.json();
+    catalog = await loadCatalog();
     recordsById = new Map(catalog.records.map((item) => [item.id, item]));
     sourcesById = new Map(catalog.sources.map((item) => [item.id, item]));
     drawResearchMap(byId('terrain'));
+    drawResearchMap(byId('timeline-terrain'));
+    timeline = createTimeline(groups.timeline, {
+      sourcesById,
+      recordLink,
+      onVisible: renderTimelineContext,
+      onChange: ({ clearSearch = false, reveal = false } = {}) => {
+        if (clearSearch) {
+          search.value = '';
+          if (route.id) {
+            window.location.hash = '#timeline';
+            return;
+          }
+        }
+        render({ reveal });
+      },
+    });
     byId('filters').hidden = false;
     byId('load-status').hidden = true;
     window.addEventListener('hashchange', readRoute);
-    search.addEventListener('input', render);
+    search.addEventListener('input', () => render({ reveal: route.view === 'timeline' }));
     sourceFilter.addEventListener('change', render);
     kindFilter.addEventListener('change', render);
     byId('zoom-out').addEventListener('click', () => setZoom(zoomStep - 1));
@@ -277,7 +338,8 @@ async function initialize() {
     document.addEventListener('click', (event) => {
       const link = event.target.closest('main a[href^="#"]');
       const stacked = window.matchMedia('(max-width: 56rem)').matches;
-      if (link && (stacked || !link.classList.contains('map-pin')) && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      const shouldFocus = stacked || !link?.classList.contains('map-pin');
+      if (link && shouldFocus && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
         focusDetail = true;
         if (link.hash === window.location.hash) render();
       }
@@ -286,7 +348,7 @@ async function initialize() {
     if (window.location.hash === '#workspace') render();
     setZoom(0);
   } catch (error) {
-    byId('load-status').textContent = 'The research catalog could not load. Open this page through a local web server or GitHub Pages.';
+    byId('load-status').textContent = 'The research catalog could not load. Refresh the page to try again.';
     byId('load-status').hidden = false;
     console.error(error);
   }

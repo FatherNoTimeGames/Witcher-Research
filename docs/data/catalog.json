@@ -1,0 +1,711 @@
+{
+  "sources": [
+    {
+      "id": "last-wish-striga",
+      "title": "The Witcher",
+      "work": "Andrzej Sapkowski · The Last Wish",
+      "group": "Books",
+      "consulted": "Published English excerpt and a secondary synopsis.",
+      "url": "https://www.lovereading.co.uk/extract/2438/The-Last-Wish-by-Andrzej-Sapkowski.html"
+    },
+    {
+      "id": "striga-synopsis",
+      "title": "The Witcher — synopsis",
+      "work": "SparkNotes · The Last Wish",
+      "group": "Reference",
+      "consulted": "Secondary synopsis and analysis of the short story.",
+      "url": "https://www.sparknotes.com/lit/the-last-wish/section1/"
+    },
+    {
+      "id": "last-wish-edge",
+      "title": "The Edge of the World",
+      "work": "Andrzej Sapkowski · The Last Wish",
+      "group": "Books",
+      "consulted": "Story reference. Starter claims checked against the linked secondary synopsis.",
+      "url": "https://www.sparknotes.com/lit/the-last-wish/section9/"
+    },
+    {
+      "id": "last-wish-price",
+      "title": "A Question of Price",
+      "work": "Andrzej Sapkowski · The Last Wish",
+      "group": "Books",
+      "consulted": "Story reference. Starter claims checked against the linked secondary synopsis.",
+      "url": "https://www.sparknotes.com/lit/the-last-wish/section7/"
+    },
+    {
+      "id": "sword-destiny",
+      "title": "Sword of Destiny",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "consulted": "Publisher’s series overview and the separately listed story guides.",
+      "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
+    },
+    {
+      "id": "something-more",
+      "title": "Something More — story guide",
+      "work": "Witcher games wiki",
+      "group": "Reference",
+      "consulted": "Secondary account used for the event relative to the story’s present.",
+      "url": "https://witcher-games.fandom.com/wiki/Something_More"
+    },
+    {
+      "id": "eternal-flame",
+      "title": "Eternal Flame — story guide",
+      "work": "Chronologeek",
+      "group": "Reference",
+      "consulted": "Secondary location and character reference. Its projected date is excluded here.",
+      "url": "https://chronologeek.app/witcher"
+    },
+    {
+      "id": "blood-elves",
+      "title": "Blood of Elves",
+      "work": "Andrzej Sapkowski · English translation by Danusia Stok",
+      "group": "Books",
+      "consulted": "Publisher’s premise for the invasion of Cintra.",
+      "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
+    },
+    {
+      "id": "wild-hunt",
+      "title": "The Witcher 3: Wild Hunt",
+      "work": "CD Projekt Red · Official game overview",
+      "group": "Games",
+      "consulted": "Publisher overview, including named playable regions and the Northern Kingdoms setting.",
+      "url": "https://www.thewitcher.com/mt/en/witcher3"
+    },
+    {
+      "id": "orchard-griffin",
+      "title": "The Beast of White Orchard",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "consulted": "Quest reference. Starter claims checked against the linked walkthrough.",
+      "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/thebeastofwhiteorchard.php"
+    },
+    {
+      "id": "orchard-wraith",
+      "title": "Devil by the Well",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "consulted": "Optional contract reference. Starter claims checked against the linked walkthrough.",
+      "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/contract-devilbythewell.php"
+    },
+    {
+      "id": "old-world-schools",
+      "title": "The Witcher: Old World — announcement",
+      "work": "CD Projekt Red · GO ON BOARD",
+      "group": "Tabletop",
+      "consulted": "Official tabletop announcement. Evidence for its five-school lineup, with a separate scope from the novels and video-game trilogy.",
+      "url": "https://www.thewitcher.com/us/en/news/37525/the-witcher-old-world-board-game-announced"
+    },
+    {
+      "id": "continent-geography",
+      "title": "Map of the Continent",
+      "work": "The Witcher Map · fan reference",
+      "group": "Reference",
+      "consulted": "Broad orientation only. The atlas uses its own schematic and does not use the linked map image.",
+      "url": "https://thewitchermap.com/the-continent/"
+    },
+    {
+      "id": "article-elfdom",
+      "title": "They Too Will Be Gone and New",
+      "work": "Julian Rakowski · Avant, 2024",
+      "group": "Reference",
+      "consulted": "Article abstract consulted for its treatment of the human–elven conflict.",
+      "url": "https://www.ceeol.com/search/article-detail?id=1287578"
+    },
+    {
+      "id": "kaer-morhen-guide",
+      "title": "Blue Mountains",
+      "work": "Witcher games wiki",
+      "group": "Reference",
+      "consulted": "Secondary location reference for Kaer Morhen and the Blue/Grey Mountains variant.",
+      "url": "https://witcher-games.fandom.com/wiki/Blue_Mountains"
+    }
+  ],
+  "records": [
+    {
+      "id": "dol-blathanna",
+      "kind": "place",
+      "title": "Dol Blathanna",
+      "label": "Valley · Northern Kingdoms",
+      "summary": "The Valley of Flowers is the setting of “The Edge of the World.” Lower Posada sits in the valley, and the displaced elves in the story live in the neighboring mountains.",
+      "notes": "The story gives a local account of human settlement. Treat wider claims about chronology and political boundaries as separate research questions.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Lower Posada and Filavandrel’s account"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Eastern Northern Kingdoms"
+        }
+      ],
+      "links": [
+        "dol-displacement",
+        "aen-seidhe",
+        "torque"
+      ],
+      "map": [
+        84,
+        61
+      ],
+      "align": "top"
+    },
+    {
+      "id": "vizima",
+      "kind": "place",
+      "title": "Vizima",
+      "label": "City · Temeria",
+      "summary": "Called Wyzim in Danusia Stok’s English translation of “The Witcher.” It is the setting of King Foltest’s commission concerning the striga.",
+      "notes": "Both names are indexed. The contract concerns the palace and its royal burial vault, as distinct from the city as a whole.",
+      "citations": [
+        {
+          "source": "last-wish-striga",
+          "locator": "Velerad’s account of the royal household"
+        },
+        {
+          "source": "orchard-griffin",
+          "locator": "The officer names Vizima"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Temeria"
+        }
+      ],
+      "links": [
+        "striga-contract",
+        "striga"
+      ],
+      "map": [
+        49,
+        55
+      ]
+    },
+    {
+      "id": "cintra",
+      "kind": "place",
+      "title": "Cintra",
+      "label": "City and realm · Southern approaches",
+      "summary": "Sapkowski uses Cintra for both a city and the kingdom ruled by Queen Calanthe. The court hosts the banquet in “A Question of Price.”",
+      "notes": "This pin represents the city. The kingdom’s extent and later control require dated evidence.",
+      "citations": [
+        {
+          "source": "last-wish-price",
+          "locator": "Calanthe’s banquet"
+        },
+        {
+          "source": "blood-elves",
+          "locator": "Publisher’s description of the attack on the capital"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Southern approaches"
+        }
+      ],
+      "links": [
+        "cintra-banquet",
+        "fall-of-cintra",
+        "nilfgaard"
+      ],
+      "map": [
+        35,
+        78
+      ],
+      "align": "top"
+    },
+    {
+      "id": "kaer-morhen",
+      "kind": "place",
+      "title": "Kaer Morhen",
+      "label": "Keep · Blue Mountains",
+      "summary": "A witcher stronghold in the mountains of Kaedwen, associated with the School of the Wolf and visited in the video games.",
+      "notes": "The marker is schematic. The chronology of attacks on the keep and the history of its training program need their own citations.",
+      "citations": [
+        {
+          "source": "wild-hunt",
+          "locator": "Kaer Morhen region"
+        },
+        {
+          "source": "kaer-morhen-guide",
+          "locator": "Locations in the Blue Mountains"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Kaer Morhen and the Wolf school"
+        }
+      ],
+      "links": [
+        "wolf-school"
+      ],
+      "map": [
+        78,
+        25
+      ],
+      "align": "top"
+    },
+    {
+      "id": "novigrad",
+      "kind": "place",
+      "title": "Novigrad",
+      "label": "City · Pontar coast",
+      "summary": "A port near the Pontar’s mouth. “Eternal Flame” uses a dispute involving the merchant Dainty Biberveldt and a doppler to show a side of urban life that royal chronicles miss.",
+      "notes": "The short story establishes an urban example. The game’s religion, civic institutions, and politics can be researched against their own evidence.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "“Eternal Flame”"
+        },
+        {
+          "source": "eternal-flame",
+          "locator": "Novigrad and Dudu"
+        },
+        {
+          "source": "wild-hunt",
+          "locator": "Novigrad overview"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Pontar mouth"
+        }
+      ],
+      "links": [
+        "doppler"
+      ],
+      "map": [
+        34,
+        31
+      ],
+      "align": "top"
+    },
+    {
+      "id": "velen",
+      "kind": "place",
+      "title": "Velen",
+      "label": "Region · Pontar country",
+      "summary": "A region explored in The Witcher 3, including swamp country and settlements affected by the war.",
+      "notes": "The map pin marks a broad region. Local authority, occupation, and civilian survival can be indexed settlement by settlement.",
+      "citations": [
+        {
+          "source": "wild-hunt",
+          "locator": "Velen environments"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Western Northern Kingdoms"
+        }
+      ],
+      "links": [
+        "nilfgaard"
+      ],
+      "map": [
+        37,
+        49
+      ],
+      "align": "left"
+    },
+    {
+      "id": "white-orchard",
+      "kind": "place",
+      "title": "White Orchard",
+      "label": "Village and surroundings · Temeria",
+      "summary": "An opening area in The Witcher 3, with a Nilfgaardian garrison, a griffin’s nest, and an abandoned settlement near a haunted well.",
+      "notes": "The quests give evidence about different relationships with creatures within one small area.",
+      "citations": [
+        {
+          "source": "orchard-griffin",
+          "locator": "Garrison, tracks and nest"
+        },
+        {
+          "source": "orchard-wraith",
+          "locator": "Village notice board and abandoned settlement"
+        }
+      ],
+      "links": [
+        "orchard-griffin-hunt",
+        "orchard-well-contract",
+        "griffin",
+        "noonwraith"
+      ],
+      "map": [
+        54,
+        68
+      ]
+    },
+    {
+      "id": "skellige",
+      "kind": "place",
+      "title": "Skellige",
+      "label": "Archipelago · Western seas",
+      "summary": "An island realm west of the mainland, present in Sapkowski’s stories and a playable region in The Witcher 3.",
+      "notes": "The collection can track individual islands and clans once each has a location and source.",
+      "citations": [
+        {
+          "source": "last-wish-price",
+          "locator": "Skellige guests at Cintra"
+        },
+        {
+          "source": "wild-hunt",
+          "locator": "Skellige region"
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Western islands"
+        }
+      ],
+      "links": [
+        "cintra-banquet"
+      ],
+      "map": [
+        15,
+        65
+      ],
+      "align": "bottom"
+    },
+    {
+      "id": "dol-displacement",
+      "kind": "event",
+      "title": "Elven displacement in Dol Blathanna",
+      "label": "Settlement and displacement",
+      "summary": "Human settlement pushed the earlier elven inhabitants out of the valley. By the time of “The Edge of the World,” Filavandrel’s group is trying to survive in the mountains.",
+      "notes": "The episode preserves the perspective of displaced elves. This starter entry leaves the calendar year unassigned.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Filavandrel and Torque describe the situation"
+        },
+        {
+          "source": "article-elfdom",
+          "locator": "Analysis of the human–elven conflict"
+        }
+      ],
+      "links": [
+        "dol-blathanna",
+        "aen-seidhe",
+        "torque"
+      ],
+      "period": "earlier",
+      "date": "Before “The Edge of the World”"
+    },
+    {
+      "id": "striga-contract",
+      "kind": "event",
+      "title": "The royal striga commission",
+      "label": "Court and public safety",
+      "summary": "King Foltest commissions someone to lift a curse from his daughter. The castellan Velerad and the courtier Ostrit each privately propose a different resolution.",
+      "notes": "The case shows how one dangerous creature can become a problem of public safety, family, and court politics.",
+      "citations": [
+        {
+          "source": "last-wish-striga",
+          "locator": "Velerad describes the history of the curse"
+        },
+        {
+          "source": "striga-synopsis",
+          "locator": "Foltest’s commission and the private offers"
+        }
+      ],
+      "links": [
+        "vizima",
+        "striga"
+      ],
+      "period": "stories",
+      "date": "In “The Witcher”"
+    },
+    {
+      "id": "cintra-banquet",
+      "kind": "event",
+      "title": "Calanthe’s banquet in Cintra",
+      "label": "Diplomacy and custom",
+      "summary": "Queen Calanthe hosts a banquet for Pavetta with Skellige guests present. A prior promise complicates the marriage negotiations.",
+      "notes": "A starting point for studying dynastic marriage and the Law of Surprise. The entry leaves the year unassigned.",
+      "citations": [
+        {
+          "source": "last-wish-price",
+          "locator": "Banquet and the Law of Surprise"
+        }
+      ],
+      "links": [
+        "cintra",
+        "skellige"
+      ],
+      "period": "stories",
+      "date": "In “A Question of Price”"
+    },
+    {
+      "id": "fall-of-cintra",
+      "kind": "event",
+      "title": "Nilfgaard attacks Cintra",
+      "label": "War and flight",
+      "summary": "Nilfgaard attacks Cintra and Ciri flees its capital. In “Something More,” the fall is already part of the recent past.",
+      "notes": "Follow-up work can establish the sequence of the campaign and compare how different works date it.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "“Something More”"
+        },
+        {
+          "source": "something-more",
+          "locator": "Setting after the fall"
+        },
+        {
+          "source": "blood-elves",
+          "locator": "Publisher’s synopsis of the invasion"
+        }
+      ],
+      "links": [
+        "cintra",
+        "nilfgaard",
+        "first-war-aftermath"
+      ],
+      "period": "war",
+      "date": "Before “Something More”"
+    },
+    {
+      "id": "first-war-aftermath",
+      "kind": "event",
+      "title": "The aftermath in “Something More”",
+      "label": "War and memory",
+      "summary": "The story’s present takes place after the fall of Cintra, while recollections reach back to earlier times.",
+      "notes": "This entry tracks relative story chronology. A separate reading of the Sodden passages is needed to record the battle and later memorial separately.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "Final story in the collection"
+        },
+        {
+          "source": "something-more",
+          "locator": "Setting and flashbacks"
+        }
+      ],
+      "links": [
+        "fall-of-cintra",
+        "cintra"
+      ],
+      "period": "war",
+      "date": "After the fall of Cintra"
+    },
+    {
+      "id": "orchard-griffin-hunt",
+      "kind": "event",
+      "title": "The griffin hunt in White Orchard",
+      "label": "Military garrison and wildlife",
+      "summary": "The local Nilfgaardian officer wants a griffin dead. Investigation leads to the nest and the body of its mate, giving the attacks a context beyond the officer’s commission.",
+      "notes": "This is part of the game’s opening sequence. It follows the nest killing, whose date is left unassigned.",
+      "citations": [
+        {
+          "source": "orchard-griffin",
+          "locator": "Officer, investigation and nest"
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "griffin",
+        "nilfgaard"
+      ],
+      "period": "game",
+      "date": "Opening quests"
+    },
+    {
+      "id": "orchard-well-contract",
+      "kind": "event",
+      "title": "The contract at the well",
+      "label": "Rural life and haunting",
+      "summary": "A notice in White Orchard points to a village well and a noonwraith. Clues tie the haunting to the life and death of a particular person.",
+      "notes": "This optional contract is available in the opening area. Its position relative to the griffin hunt depends on play order.",
+      "citations": [
+        {
+          "source": "orchard-wraith",
+          "locator": "Contract notice and abandoned settlement investigation"
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "noonwraith"
+      ],
+      "period": "game",
+      "date": "Opening area · optional"
+    },
+    {
+      "id": "striga",
+      "kind": "creature",
+      "title": "Striga",
+      "label": "Cursed being",
+      "summary": "In “The Witcher,” Foltest’s daughter emerges from a royal tomb as a striga. She hunts at night, and the story presents a way to reverse the curse.",
+      "notes": "This is one case. Record broader curse rules separately from the details of the royal commission.",
+      "citations": [
+        {
+          "source": "last-wish-striga",
+          "locator": "Velerad’s description"
+        },
+        {
+          "source": "striga-synopsis",
+          "locator": "Geralt’s explanation and outcome"
+        }
+      ],
+      "links": [
+        "vizima",
+        "striga-contract"
+      ]
+    },
+    {
+      "id": "torque",
+      "kind": "creature",
+      "title": "Sylvan · Torque",
+      "label": "Sapient creature",
+      "summary": "Torque is the horned figure the villagers of Lower Posada call a devil. He takes seeds and tries to teach displaced elves about farming.",
+      "notes": "His actions and loyalties are evidence about Torque. A general profile of sylvans needs other examples.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Identification of Torque and his work with the elves"
+        }
+      ],
+      "links": [
+        "dol-blathanna",
+        "dol-displacement",
+        "aen-seidhe"
+      ]
+    },
+    {
+      "id": "doppler",
+      "kind": "creature",
+      "title": "Doppler · Dudu",
+      "label": "Shapeshifter",
+      "summary": "“Eternal Flame” associates the doppler Dudu with an impersonation of the merchant Dainty Biberveldt in Novigrad.",
+      "notes": "The story is an entry point for questions about trade, passing as human or another person, and what an urban society classifies as a monster.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "“Eternal Flame”"
+        },
+        {
+          "source": "eternal-flame",
+          "locator": "Dudu and Novigrad"
+        }
+      ],
+      "links": [
+        "novigrad"
+      ]
+    },
+    {
+      "id": "griffin",
+      "kind": "creature",
+      "title": "Griffin",
+      "label": "Nesting predator",
+      "summary": "The White Orchard quest shows a griffin, a nest, and a dead mate. Players can investigate these clues before confronting the surviving animal.",
+      "notes": "The example establishes behavior in this episode. Range, feeding, and bestiary classification are follow-up topics.",
+      "citations": [
+        {
+          "source": "orchard-griffin",
+          "locator": "Nest investigation and subsequent hunt"
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "orchard-griffin-hunt"
+      ]
+    },
+    {
+      "id": "noonwraith",
+      "kind": "creature",
+      "title": "Noonwraith",
+      "label": "Specter",
+      "summary": "The Devil by the Well is identified as a noonwraith in The Witcher 3. The investigation connects the specter to remains and an object at an abandoned settlement.",
+      "notes": "This case provides quest evidence. A general account should also cite the in-game bestiary and other encounters.",
+      "citations": [
+        {
+          "source": "orchard-wraith",
+          "locator": "Bestiary identification, well and investigation"
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "orchard-well-contract"
+      ]
+    },
+    {
+      "id": "aen-seidhe",
+      "kind": "people",
+      "title": "Aen Seidhe",
+      "label": "Elven people",
+      "summary": "The elves encountered in “The Edge of the World” are identified as Aen Seidhe. Filavandrel describes the loss of Dol Blathanna and the pressures on the group living in the mountains.",
+      "notes": "This group’s situation is local. Other elven communities, their institutions, and later political choices need their own records.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Encounter with Filavandrel’s group"
+        },
+        {
+          "source": "article-elfdom",
+          "locator": "Scope of the story’s human–elven conflict"
+        }
+      ],
+      "links": [
+        "dol-blathanna",
+        "dol-displacement",
+        "torque"
+      ]
+    },
+    {
+      "id": "nilfgaard",
+      "kind": "faction",
+      "title": "Nilfgaardian Empire",
+      "label": "State and military power",
+      "summary": "In the books, Nilfgaard attacks Cintra. In The Witcher 3, a Nilfgaardian garrison is part of daily life in White Orchard and commissions the griffin hunt.",
+      "notes": "The two examples belong to different conflicts. Dates, borders, administration, and civilian experiences belong in dated records.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Book premise and attack on Cintra"
+        },
+        {
+          "source": "orchard-griffin",
+          "locator": "White Orchard garrison commission"
+        }
+      ],
+      "links": [
+        "cintra",
+        "fall-of-cintra",
+        "white-orchard",
+        "orchard-griffin-hunt"
+      ]
+    },
+    {
+      "id": "wolf-school",
+      "kind": "school",
+      "title": "School of the Wolf",
+      "label": "Witcher school",
+      "summary": "Kaer Morhen is associated with the Wolf school. The official Old World announcement also names Wolf among its selectable schools.",
+      "notes": "Keep evidence for the stronghold, the association, and the school’s training practices distinct. The five-school tabletop lineup has its own scope.",
+      "citations": [
+        {
+          "source": "continent-geography",
+          "locator": "Kaer Morhen association"
+        },
+        {
+          "source": "old-world-schools",
+          "locator": "School roster"
+        }
+      ],
+      "links": [
+        "kaer-morhen",
+        "witcher-school-roster"
+      ]
+    },
+    {
+      "id": "witcher-school-roster",
+      "kind": "school",
+      "title": "Witcher school roster",
+      "label": "Comparative index",
+      "summary": "The Old World announcement names Wolf, Viper, Cat, Bear and Griffin in its base lineup. The roster provides a starting point for researching each school.",
+      "notes": "This entry records what that announcement says. Individual schools need work-by-work evidence for their locations, members, training, and conduct.",
+      "citations": [
+        {
+          "source": "old-world-schools",
+          "locator": "Base lineup and training premise"
+        }
+      ],
+      "links": [
+        "wolf-school"
+      ]
+    }
+  ]
+}

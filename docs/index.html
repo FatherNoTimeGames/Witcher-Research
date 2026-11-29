@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A source-linked atlas, chronology, and field guide to the world of The Witcher.">
+  <title>Witcher Research · The Continent</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="map.js" defer></script>
+  <script src="atlas.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to research</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#atlas">Witcher Research</a>
+      <nav aria-label="Research views">
+        <a href="#atlas" data-view="atlas">Atlas</a>
+        <a href="#timeline" data-view="timeline">Timeline</a>
+        <a href="#guide" data-view="guide">Field guide</a>
+        <a href="#sources" data-view="sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="workspace" tabindex="-1">
+    <header class="page-intro">
+      <div>
+        <h1 id="page-title">The Continent</h1>
+        <p id="page-description">Explore places and their connections to events, peoples, factions, and creatures.</p>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <label>Find a record
+          <input id="search" type="search" placeholder="Name or keyword">
+        </label>
+        <label><span id="source-label">Source</span>
+          <select id="source-filter" aria-labelledby="source-label">
+            <option value="">All sources</option>
+            <option value="Books">Books</option>
+            <option value="Games">Video games</option>
+            <option value="Tabletop">Tabletop</option>
+            <option value="Reference">Reference works</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <noscript><p>This atlas uses JavaScript to filter and link research records. The source data is available in <a href="data/catalog.json">the catalog</a>.</p></noscript>
+    <p id="load-status" role="status">Loading the research catalog…</p>
+
+    <section id="atlas-view" hidden aria-label="Interactive atlas">
+      <div class="atlas-grid">
+        <div class="map-card">
+          <div class="map-toolbar">
+            <span>Schematic map</span>
+            <div class="zoom-controls" aria-label="Map zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+              <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" id="zoom-reset">Fit map</button>
+            </div>
+          </div>
+          <div class="map-viewport" id="map-viewport">
+            <div class="map-surface" id="map-surface">
+              <canvas id="terrain" width="1000" height="600" aria-hidden="true"></canvas>
+              <div class="map-pins" id="map-pins" aria-label="Map locations"></div>
+            </div>
+          </div>
+          <p class="map-note">Locations are approximate. The map shows relative positions without political borders.</p>
+        </div>
+        <article class="record-panel" id="place-detail" aria-label="Place details"></article>
+      </div>
+      <h2 class="index-title">Places</h2>
+      <div class="place-index" id="place-index"></div>
+    </section>
+
+    <section id="timeline-view" hidden aria-label="Timeline">
+      <div class="reading-grid">
+        <div id="timeline-list" class="record-list"></div>
+        <article class="record-panel" id="event-detail" aria-label="Event details"></article>
+      </div>
+    </section>
+
+    <section id="guide-view" hidden aria-label="Field guide">
+      <label class="kind-filter"><span id="kind-label">Record type</span>
+        <select id="kind-filter" aria-labelledby="kind-label">
+          <option value="">All types</option>
+          <option value="creature">Creatures</option>
+          <option value="people">Peoples</option>
+          <option value="faction">Factions</option>
+          <option value="school">Witcher schools</option>
+        </select>
+      </label>
+      <div class="reading-grid">
+        <div id="guide-list" class="record-list"></div>
+        <article class="record-panel" id="guide-detail" aria-label="Field guide record"></article>
+      </div>
+    </section>
+
+    <section id="sources-view" hidden aria-label="Source register">
+      <div class="reading-grid">
+        <div id="sources-list" class="record-list"></div>
+        <article class="record-panel" id="source-detail" aria-label="Source details"></article>
+      </div>
+    </section>
+    <p class="sr-only" id="result-status" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="https://github.com/FatherNoTimeGames/Witcher-Research">Repository</a>
+      <a href="https://github.com/FatherNoTimeGames/Witcher-Research/blob/main/docs/method.md">Research method</a>
+      <a href="data/catalog.json">Catalog data</a>
+    </div>
+  </footer>
+</body>
+</html>

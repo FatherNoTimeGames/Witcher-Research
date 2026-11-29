@@ -61,7 +61,7 @@
       "title": "Blood of Elves",
       "work": "Andrzej Sapkowski · English translation by Danusia Stok",
       "group": "Books",
-      "consulted": "Publisher’s premise for the invasion of Cintra.",
+      "consulted": "Publisher’s premise for Cintra and selected passages in the English translation, chapters 4 and 7.",
       "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
     },
     {
@@ -119,6 +119,22 @@
       "group": "Reference",
       "consulted": "Secondary location reference for Kaer Morhen and the Blue/Grey Mountains variant.",
       "url": "https://witcher-games.fandom.com/wiki/Blue_Mountains"
+    },
+    {
+      "id": "conjunction-in-game-book",
+      "title": "The Conjunction of the Spheres",
+      "work": "CD Projekt Red · In-game book and journal variants",
+      "group": "Games",
+      "consulted": "English text as transcribed in the Witcher games wiki. The first game credits Adam Nivelle. The third game contains a different text under the same title.",
+      "url": "https://witcher-games.fandom.com/wiki/The_Conjunction_of_the_Spheres"
+    },
+    {
+      "id": "world-of-the-witcher-history",
+      "title": "The World and Its History",
+      "work": "CD Projekt Red / Dark Horse · The World of the Witcher video game compendium",
+      "group": "Games",
+      "consulted": "Publisher preview, printed pages 10–13. The chapter presents an in-world narrator and quotes competing writers.",
+      "url": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/525390-sample.pdf"
     }
   ],
   "records": [
@@ -359,6 +375,57 @@
         65
       ],
       "align": "bottom"
+    },
+    {
+      "id": "peoples-before-conjunction",
+      "kind": "event",
+      "title": "Peoples before the Conjunction",
+      "label": "Early settlement accounts",
+      "summary": "In Blood of Elves, the dwarf Yarpen Zigrin names gnomes as the earliest inhabitants of the part of the world he knows. He describes the elves arriving in white ships, long before humans. The game compendium describes gnome settlements in Mahakam and Tir Tochair before the arrival of dwarves, and places elven settlement before the Conjunction.",
+      "notes": "The compendium allows that vrans and werebbubbs may have an equally ancient presence. These are regional traditions and later historical accounts. They leave the identity of the first inhabitants of the entire world and the exact dates open.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 4, Yarpen Zigrin’s conversation with Ciri"
+        },
+        {
+          "source": "world-of-the-witcher-history",
+          "locator": "Pages 10–12, “The First People of These Lands” and “The Arrival of Humans”"
+        }
+      ],
+      "links": [
+        "conjunction-of-the-spheres",
+        "aen-seidhe"
+      ],
+      "period": "earlier",
+      "date": "Before the Conjunction · exact dates open"
+    },
+    {
+      "id": "conjunction-of-the-spheres",
+      "kind": "event",
+      "title": "Conjunction of the Spheres",
+      "label": "Cataclysm and arrivals",
+      "summary": "Game texts describe a collision between worlds that left creatures such as ghouls and graveirs on the Continent. The first game’s in-world writer Adam Nivelle dates it to about fifteen centuries before his account. In Blood of Elves, Yennefer connects the aftermath of the Conjunction to people learning to use magic.",
+      "notes": "Claims about human origins differ among the game accounts. Nivelle reports and rejects the elven tradition that humans arrived during the event. The Witcher 3’s in-game book recounts the arrival as fact. The game compendium distinguishes this claimed first arrival from the later First Landing of the people who would found the Northern Kingdoms. No exact calendar year is assigned here.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 7, Yennefer’s explanation of magic"
+        },
+        {
+          "source": "conjunction-in-game-book",
+          "locator": "The Witcher, Adam Nivelle’s text; The Witcher 3, “When the Worlds Collided” explanation"
+        },
+        {
+          "source": "world-of-the-witcher-history",
+          "locator": "Pages 12–13, “The Arrival of Humans”"
+        }
+      ],
+      "links": [
+        "peoples-before-conjunction"
+      ],
+      "period": "earlier",
+      "date": "Roughly 1,500 years before the first game · in-world estimate"
     },
     {
       "id": "dol-displacement",
@@ -641,7 +708,8 @@
       "links": [
         "dol-blathanna",
         "dol-displacement",
-        "torque"
+        "torque",
+        "peoples-before-conjunction"
       ]
     },
     {

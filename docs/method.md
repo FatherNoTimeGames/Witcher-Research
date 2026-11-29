@@ -4,7 +4,7 @@
 
 Study the geography, history, peoples and daily life of the Continent alongside its factions, creatures, and witcher schools. Sapkowski’s books and CD Projekt Red’s three video games form the core. The tabletop game and scholarship can provide explicitly attributed supplementary material. The atlas uses source filters because claims can apply to one work or continuity.
 
-Starter coverage draws from the first two short-story collections, the publisher’s premise for *Blood of Elves*, and opening or geographical material from *The Witcher 3*. Add other material in scoped research passes as reading progresses.
+Starter coverage draws from the first two short-story collections, selected passages and the publisher’s premise for *Blood of Elves*, and game materials including the history chapter of *The World of the Witcher*. Add other material in scoped research passes as reading progresses.
 
 ## Records and sources
 

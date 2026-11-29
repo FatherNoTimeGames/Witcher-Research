@@ -394,11 +394,59 @@
         }
       ],
       "links": [
+        "dwarven-arrival-in-mountain-regions",
+        "elven-white-ships",
         "conjunction-of-the-spheres",
         "aen-seidhe"
       ],
       "period": "earlier",
       "date": "Before the Conjunction · exact dates open"
+    },
+    {
+      "id": "dwarven-arrival-in-mountain-regions",
+      "kind": "event",
+      "title": "Dwarves arrive in the mountain regions",
+      "label": "Migration and coexistence",
+      "summary": "In The World of the Witcher, Villentretenmerth describes dwarves arriving in a region where gnomes already had mountain settlements in Mahakam and Tir Tochair. He portrays their meeting as peaceful and credits shared ways of life with their ability to coexist.",
+      "notes": "Villentretenmerth puts the dwarven arrival roughly three to four thousand years before his account. That estimate applies to the arrival, rather than to the founding of the gnome settlements. The chapter gives no founding years for those settlements.",
+      "citations": [
+        {
+          "source": "world-of-the-witcher-history",
+          "locator": "Page 11, “The First People of These Lands,” gnome settlements and the arrival of dwarves"
+        }
+      ],
+      "links": [
+        "peoples-before-conjunction",
+        "elven-white-ships"
+      ],
+      "period": "earlier",
+      "date": "About 3,000–4,000 years before the compendium’s present"
+    },
+    {
+      "id": "elven-white-ships",
+      "kind": "event",
+      "title": "Elves arrive in white ships",
+      "label": "Migration and settlement",
+      "summary": "Villentretenmerth places elven landfall after the arrival of dwarves and describes a gradual period of elven settlement. He mentions clashes with other peoples. In Blood of Elves, Yarpen Zigrin likewise remembers hostility between elves and dwarves and says the elves arrived in white ships long before humans.",
+      "notes": "The compendium gives about 2,500 years before its narrator’s present for the landfall. It separately estimates the Conjunction at about 1,500 years before that present, placing the ships roughly a millennium earlier on its chronology. Yarpen measures the gap against human arrival. His account does not independently date the landfall against the Conjunction.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 4, Yarpen Zigrin’s conversation with Ciri"
+        },
+        {
+          "source": "world-of-the-witcher-history",
+          "locator": "Pages 11–12, white ships and early elven settlement"
+        }
+      ],
+      "links": [
+        "peoples-before-conjunction",
+        "dwarven-arrival-in-mountain-regions",
+        "aen-seidhe",
+        "conjunction-of-the-spheres"
+      ],
+      "period": "earlier",
+      "date": "About 2,500 years before the compendium’s present"
     },
     {
       "id": "conjunction-of-the-spheres",
@@ -422,6 +470,7 @@
         }
       ],
       "links": [
+        "elven-white-ships",
         "peoples-before-conjunction"
       ],
       "period": "earlier",
@@ -709,7 +758,8 @@
         "dol-blathanna",
         "dol-displacement",
         "torque",
-        "peoples-before-conjunction"
+        "peoples-before-conjunction",
+        "elven-white-ships"
       ]
     },
     {

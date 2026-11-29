@@ -5,8 +5,8 @@
 
 - **Confirmed:** The study covers the Continent’s places, history, peoples, creatures, factions, and witcher schools. The catalog retains where claims come from and feeds the map, timeline, field guide, and source register.
 - **Confirmed:** The dark atlas uses one compact text size. The chronology supports drag, zoom, layers, and named period ranges, with linked events and places.
-- **Confirmed:** The Earlier history band has source-linked entries on early inhabitants and the Conjunction of the Spheres.
-- **Provisional:** Eight schematic places, nine chronology entries, and a starter field guide. Exact dates and territorial boundaries need further sourcing.
+- **Confirmed:** The Earlier history band has source-linked entries on early inhabitants, the arrival of dwarves, the elven landfall, and the Conjunction of the Spheres.
+- **Provisional:** Eight schematic places, eleven chronology entries, and a starter field guide. Exact dates and territorial boundaries need further sourcing.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Other adaptations, modern-setting design, and comprehensive coverage of the novels and games.
 - **Known issue:** Several starter citations use book synopses or quest walkthroughs. Their consultation status is visible in the source register.

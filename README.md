@@ -8,6 +8,10 @@ A source-linked study of the Continent, its history, peoples, creatures, faction
 | [Research method](docs/method.md) | Scope, source conventions, and how to add records |
 | [Project status](docs/status.md) | Current milestone, coverage, and open questions |
 
+## Open the atlas
+
+[Open the hosted Witcher Research Atlas](https://witcher-research-atlas.surecoati8.chatgpt.site). Select a map marker, follow its linked records, or switch to the timeline and field guide. The URL updates when you select a record, so you can link directly to it.
+
 ## Open the atlas locally
 
 With Python 3 installed, run this from the repository root.
@@ -16,9 +20,7 @@ With Python 3 installed, run this from the repository root.
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-Open [the atlas](http://127.0.0.1:8000) in a browser. Select a map marker, follow an event or creature from its details, or use the timeline and field guide tabs. The URL updates when you select a record so you can link directly to it.
-
-For GitHub Pages, use the `main` branch and the `/docs` folder as the publishing source. The site is static and requires no build or external runtime services.
+Open [the local atlas](http://127.0.0.1:8000) in a browser.
 
 ## Verify catalog changes
 

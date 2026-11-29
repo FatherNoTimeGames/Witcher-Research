@@ -10,6 +10,10 @@
 - **Known issue:** Several starter citations use book synopses or quest walkthroughs. Their consultation status is visible in the source register.
 - **Next research batch:** Verify Dol Blathanna and the displacement account against “The Edge of the World,” then expand the place, people, and creature records from that reading.
 
+## Hosted atlas
+
+[Witcher Research Atlas](https://witcher-research-atlas.surecoati8.chatgpt.site) loads the catalog from `main` when opened and uses the deployed snapshot if GitHub is temporarily unavailable. Research updates go into [the catalog](data/catalog.json). Deploy changes to the interface when its HTML, CSS, or JavaScript changes.
+
 ## Consistency audit
 
 The foundation audit is recorded on the commit with the `Research-Audit: atlas-foundation` trailer. It covers record IDs and references, timeline periods, mapped places, local docs links, and the behavior of the atlas, timeline, field guide, and sources views.

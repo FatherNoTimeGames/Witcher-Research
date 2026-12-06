@@ -7,7 +7,8 @@
 - **Confirmed:** The dark atlas uses one compact text size. The chronology supports drag, zoom, layers, and named period ranges, with linked events and places.
 - **Confirmed:** The Earlier history band has source-linked entries on early inhabitants, the arrival of dwarves, the elven landfall, and the Conjunction of the Spheres.
 - **Confirmed:** The continuous map pilot covers Novigrad and the lower Pontar with game terrain. The Pyres of Novigrad timeline event centers the map on Hierarch Square. Fit map returns to the Continent overview.
-- **Provisional:** Ten places, twelve chronology entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
+- **Confirmed:** The Characters tab links named figures to the atlas, timeline, field guide, sources, and one another. Related records link back automatically.
+- **Provisional:** Ten places, twelve chronology entries, twelve character profiles, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.
 - **Known issues:** Several starter citations use book synopses or quest walkthroughs. Their consultation status is visible in the source register. The illustrated overview and game terrain tiles require their source hosts to be reachable. The local schematic covers overview access during source outages.

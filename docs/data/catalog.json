@@ -21,7 +21,7 @@
       "title": "The Edge of the World",
       "work": "Andrzej Sapkowski · The Last Wish",
       "group": "Books",
-      "consulted": "Story reference. Starter claims checked against the linked secondary synopsis.",
+      "consulted": "Consulted the saved English text of “The Edge of the World” for Torque and Filavandrel. Earlier geography notes also use the linked synopsis.",
       "url": "https://www.sparknotes.com/lit/the-last-wish/section9/"
     },
     {
@@ -29,7 +29,7 @@
       "title": "A Question of Price",
       "work": "Andrzej Sapkowski · The Last Wish",
       "group": "Books",
-      "consulted": "Story reference. Starter claims checked against the linked secondary synopsis.",
+      "consulted": "Consulted the saved English text of “A Question of Price” for the Cintran banquet and Queen Calanthe. The linked page is a secondary synopsis.",
       "url": "https://www.sparknotes.com/lit/the-last-wish/section7/"
     },
     {
@@ -37,7 +37,7 @@
       "title": "Sword of Destiny",
       "work": "Andrzej Sapkowski · English translation by David French",
       "group": "Books",
-      "consulted": "Publisher’s series overview and the separately listed story guides.",
+      "consulted": "Consulted “Eternal Flame” in the saved English edition for the Novigrad characters. Earlier chronology notes also use the publisher’s series overview and the separately listed story guides.",
       "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
     },
     {
@@ -61,7 +61,7 @@
       "title": "Blood of Elves",
       "work": "Andrzej Sapkowski · English translation by Danusia Stok",
       "group": "Books",
-      "consulted": "Publisher’s premise for Cintra and selected passages in the English translation, chapters 4 and 7.",
+      "consulted": "Consulted the publisher’s premise for Cintra and selected passages in the saved English translation, chapters 1–3, 4, and 7.",
       "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
     },
     {
@@ -101,7 +101,7 @@
       "title": "Map of the Continent",
       "work": "The Witcher Map · fan reference",
       "group": "Reference",
-      "consulted": "Broad orientation only. The atlas uses its own schematic and does not use the linked map image.",
+      "consulted": "Broad orientation and the hosted illustrated overview, an approximate fan map. Local game terrain has its own source.",
       "url": "https://thewitchermap.com/the-continent/"
     },
     {
@@ -159,6 +159,14 @@
       "group": "Reference",
       "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/pyresofnovigrad.php",
       "consulted": "Consulted the quest walkthrough and the labeled Novigrad map as corroboration."
+    },
+    {
+      "id": "crossroads-of-ravens-excerpt",
+      "title": "Crossroads of Ravens · Chapter One",
+      "work": "Andrzej Sapkowski · translated by David French",
+      "group": "Books",
+      "url": "https://www.hachettebookgroup.com/orbit-books/excerpt-crossroads-of-ravens-by-andrzej-sapkowski/?lens=orbit",
+      "consulted": "Orbit’s English excerpt. Geralt cites Dagread’s 1150 edict during his hearing before Alderman Bulava."
     }
   ],
   "records": [
@@ -835,10 +843,27 @@
       ]
     },
     {
-      "id": "torque",
+      "id": "sylvan",
       "kind": "creature",
-      "title": "Sylvan · Torque",
+      "title": "Sylvan",
       "label": "Sapient creature",
+      "summary": "Torque is the horned sylvan that villagers in Lower Posada call a devil.",
+      "notes": "The villagers’ description records their beliefs. Torque’s conduct can be studied through his character entry.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Geralt identifies the figure the villagers call a devil."
+        }
+      ],
+      "links": [
+        "dol-blathanna"
+      ]
+    },
+    {
+      "id": "torque",
+      "kind": "character",
+      "title": "Torque",
+      "label": "Sylvan · Lower Posada",
       "summary": "Torque is the horned figure the villagers of Lower Posada call a devil. He takes seeds and tries to teach displaced elves about farming.",
       "notes": "His actions and loyalties are evidence about Torque. A general profile of sylvans needs other examples.",
       "citations": [
@@ -850,16 +875,18 @@
       "links": [
         "dol-blathanna",
         "dol-displacement",
-        "aen-seidhe"
+        "aen-seidhe",
+        "sylvan",
+        "filavandrel"
       ]
     },
     {
       "id": "doppler",
       "kind": "creature",
-      "title": "Doppler · Dudu",
+      "title": "Doppler",
       "label": "Shapeshifter",
-      "summary": "“Eternal Flame” associates the doppler Dudu with an impersonation of the merchant Dainty Biberveldt in Novigrad.",
-      "notes": "The story is an entry point for questions about trade, passing as human or another person, and what an urban society classifies as a monster.",
+      "summary": "A shapeshifter who can take on another person’s appearance. In “Eternal Flame,” Dudu takes the appearance of the merchant Dainty Biberveldt in Novigrad.",
+      "notes": "The story uses Dudu’s experience to explore trade, identity, and what an urban society classifies as a monster.",
       "citations": [
         {
           "source": "sword-destiny",
@@ -995,6 +1022,237 @@
         }
       ],
       "links": [
+        "wolf-school"
+      ]
+    },
+    {
+      "id": "alderman-bulava",
+      "kind": "character",
+      "title": "Alderman Bulava",
+      "label": "Local official · Kaedwen",
+      "summary": "Alderman Bulava presides over young Geralt’s hearing. He disputes Geralt’s claim that witchers are outside his jurisdiction.",
+      "notes": "His exchange with Geralt shows the gap between an older royal decree and the authority claimed by a village official.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Chapter One, Geralt’s hearing before Bulava."
+        }
+      ],
+      "links": [
+        "dagread",
+        "geralt-of-rivia"
+      ]
+    },
+    {
+      "id": "calanthe",
+      "kind": "character",
+      "title": "Calanthe",
+      "label": "Queen · Cintra",
+      "summary": "The queen of Cintra and grandmother of Ciri. At the banquet in “A Question of Price,” she tries to steer the outcome of Pavetta’s marriage negotiations.",
+      "notes": "The banquet shows Calanthe negotiating through court ritual. Cintra’s fall belongs to a later set of accounts.",
+      "citations": [
+        {
+          "source": "last-wish-price",
+          "locator": "The banquet and Pavetta’s marriage negotiations."
+        },
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 1, accounts of Cintra and its royal family."
+        }
+      ],
+      "links": [
+        "cintra",
+        "cintra-banquet",
+        "fall-of-cintra",
+        "nilfgaard"
+      ]
+    },
+    {
+      "id": "ciri",
+      "kind": "character",
+      "title": "Ciri",
+      "label": "Princess · Cintra",
+      "summary": "Cirilla is Calanthe’s granddaughter. After Cintra falls, she comes to stay at Kaer Morhen, where the witchers train her.",
+      "notes": "Her time at Kaer Morhen is an account of instruction in the keep after its earlier years as a witcher school.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapters 1–3, Cintra and the training at Kaer Morhen."
+        }
+      ],
+      "links": [
+        "calanthe",
+        "cintra",
+        "fall-of-cintra",
+        "kaer-morhen"
+      ]
+    },
+    {
+      "id": "dagread",
+      "kind": "character",
+      "title": "Dagread",
+      "label": "King · Kaedwen",
+      "summary": "A king of Kaedwen whose 1150 edict permitted witchers to practice in the kingdom and its border marches.",
+      "notes": "Geralt invokes the edict in his first hearing in “Crossroads of Ravens.” Bulava contests its authority.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Chapter One, Geralt cites the 1150 edict."
+        }
+      ],
+      "links": [
+        "kaer-morhen",
+        "wolf-school"
+      ]
+    },
+    {
+      "id": "dainty-biberveldt",
+      "kind": "character",
+      "title": "Dainty Biberveldt",
+      "label": "Halfling merchant · Novigrad",
+      "summary": "A merchant whose identity is taken by Dudu in “Eternal Flame.” Their dispute draws Geralt into Novigrad’s commercial life.",
+      "notes": "The story shows how access to the city’s markets depends on identity, credit, and business connections.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "“Eternal Flame,” Dainty’s arrival and the market dealings."
+        }
+      ],
+      "links": [
+        "dudu",
+        "novigrad"
+      ]
+    },
+    {
+      "id": "dudu",
+      "kind": "character",
+      "title": "Dudu",
+      "label": "Doppler · Novigrad",
+      "summary": "A doppler who takes the appearance of Dainty Biberveldt and trades under his name in Novigrad.",
+      "notes": "Dudu’s transactions offer a specific example of how a shapeshifter gets by in the city.",
+      "citations": [
+        {
+          "source": "sword-destiny",
+          "locator": "“Eternal Flame,” the impersonation and its aftermath."
+        }
+      ],
+      "links": [
+        "novigrad",
+        "doppler"
+      ]
+    },
+    {
+      "id": "filavandrel",
+      "kind": "character",
+      "title": "Filavandrel",
+      "label": "Aen Seidhe leader · Blue Mountains",
+      "summary": "Filavandrel leads the displaced elves Geralt meets near Dol Blathanna in “The Edge of the World.”",
+      "notes": "His account of the displacement is an in-world perspective on the conflict over the valley.",
+      "citations": [
+        {
+          "source": "last-wish-edge",
+          "locator": "Filavandrel’s exchange with Geralt about Dol Blathanna."
+        }
+      ],
+      "links": [
+        "dol-blathanna",
+        "dol-displacement",
+        "aen-seidhe"
+      ]
+    },
+    {
+      "id": "foltest",
+      "kind": "character",
+      "title": "Foltest",
+      "label": "King · Temeria",
+      "summary": "The king of Temeria who seeks to lift the curse on his daughter in “The Witcher.”",
+      "notes": "His commission in Vizima gives a local example of a ruler employing a witcher.",
+      "citations": [
+        {
+          "source": "last-wish-striga",
+          "locator": "Foltest’s audience with Geralt and the commission."
+        }
+      ],
+      "links": [
+        "vizima",
+        "striga-contract",
+        "striga"
+      ]
+    },
+    {
+      "id": "geralt-of-rivia",
+      "kind": "character",
+      "title": "Geralt of Rivia",
+      "label": "Witcher · Kaer Morhen",
+      "summary": "A witcher trained at Kaer Morhen who takes monster contracts and is drawn into local disputes.",
+      "notes": "These links follow documented encounters from the stories and games.",
+      "citations": [
+        {
+          "source": "last-wish-striga",
+          "locator": "Geralt’s commission in Vizima."
+        },
+        {
+          "source": "blood-elves",
+          "locator": "Chapters 1–3, Ciri and the witchers at Kaer Morhen."
+        },
+        {
+          "source": "orchard-griffin",
+          "locator": "Geralt’s contract in White Orchard."
+        },
+        {
+          "source": "pyres-walkthrough",
+          "locator": "Geralt’s arrival in Novigrad."
+        }
+      ],
+      "links": [
+        "ciri",
+        "kaer-morhen",
+        "wolf-school",
+        "striga-contract",
+        "orchard-griffin-hunt",
+        "pyres-of-novigrad"
+      ]
+    },
+    {
+      "id": "triss-merigold",
+      "kind": "character",
+      "title": "Triss Merigold",
+      "label": "Sorceress · Kaer Morhen and Novigrad",
+      "summary": "Triss visits Kaer Morhen in “Blood of Elves” to help assess Ciri’s condition. Geralt goes looking for her in Novigrad in “The Witcher 3.”",
+      "notes": "Her account of the old attack on Kaer Morhen and her role in the Novigrad quest come from separate works.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapters 2–3, Triss arrives at the keep and meets Ciri."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "“Pyres of Novigrad,” pp. 180–183."
+        }
+      ],
+      "links": [
+        "ciri",
+        "kaer-morhen",
+        "novigrad",
+        "pyres-of-novigrad"
+      ]
+    },
+    {
+      "id": "vesemir",
+      "kind": "character",
+      "title": "Vesemir",
+      "label": "Witcher · Kaer Morhen",
+      "summary": "A senior witcher at Kaer Morhen. In “Blood of Elves,” he is among the witchers looking after Ciri during her training.",
+      "notes": "His role at the keep links a named witcher to the survival of the institution and its training traditions.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapters 2–3, Vesemir and the witchers at Kaer Morhen."
+        }
+      ],
+      "links": [
+        "ciri",
+        "kaer-morhen",
         "wolf-school"
       ]
     }

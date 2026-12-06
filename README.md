@@ -1,6 +1,6 @@
 # Witcher Research
 
-A source-linked study of the Continent, its history, peoples, creatures, factions, and witcher schools. The atlas, timeline, and field guide use a shared catalog.
+A source-linked study of the Continent, its history, characters, peoples, creatures, factions, and witcher schools. The atlas, timeline, character index, and field guide use a shared catalog.
 
 | Start here | What it contains |
 | --- | --- |

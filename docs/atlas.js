@@ -5,12 +5,14 @@ const search = byId('search');
 const sourceFilter = byId('source-filter');
 const kindFilter = byId('kind-filter');
 const views = {
-  atlas: { title: 'The Continent', description: 'Explore places and their connections to events, peoples, factions, and creatures.', detail: 'place-detail' },
+  atlas: { title: 'The Continent', description: 'Explore places and their connections to events, characters, and the world around them.', detail: 'place-detail' },
   timeline: { title: 'Timeline', description: 'Explore events from the books and games by period.', detail: 'event-detail' },
+  characters: { title: 'Characters', description: 'Look up people and other named individuals by their ties to places, events, and groups.', detail: 'character-detail' },
   guide: { title: 'Field guide', description: 'Read about creatures, peoples, factions, and witcher schools.', detail: 'guide-detail' },
   sources: { title: 'Sources', description: 'See which works support the records and what was consulted.', detail: 'source-detail' },
 };
 const groups = {
+  characters: { character: '' },
   timeline: {
     earlier: 'Earlier history',
     stories: 'The short stories',
@@ -28,6 +30,7 @@ const sourceLabels = { Books: 'Books', Games: 'Video games', Tabletop: 'Tabletop
 let catalog;
 let recordsById;
 let sourcesById;
+let relatedById;
 let route = { view: 'atlas', id: '' };
 let focusDetail = false;
 let timeline;
@@ -45,7 +48,18 @@ function element(tag, text, className) {
 function recordView(kind) {
   if (kind === 'place') return 'atlas';
   if (kind === 'event') return 'timeline';
+  if (kind === 'character') return 'characters';
   return 'guide';
+}
+
+function indexRelatedRecords(records) {
+  const index = new Map(Array.from(records, ([id, record]) => [id, new Set(record.links)]));
+  for (const record of records.values()) {
+    for (const id of record.links) {
+      if (record.kind === 'character' || records.get(id)?.kind === 'character') index.get(id)?.add(record.id);
+    }
+  }
+  return index;
 }
 
 function recordLink(view, item, text = item.title) {
@@ -58,6 +72,10 @@ function externalLink(source) {
   const link = element('a', 'Open source');
   link.href = source.url;
   return link;
+}
+
+function relatedLink(record) {
+  return { link: recordLink(recordView(record.kind), record) };
 }
 
 function appendLinks(target, title, items) {
@@ -91,10 +109,15 @@ function renderRecord(target, record) {
     link: recordLink('sources', sourcesById.get(source)),
     locator,
   })));
-  appendLinks(target, 'Related records', record.links.map((id) => {
-    const related = recordsById.get(id);
-    return { link: recordLink(recordView(related.kind), related) };
-  }));
+  const related = Array.from(relatedById.get(record.id), (id) => recordsById.get(id));
+  appendLinks(target, 'Characters', related.filter(({ kind }) => kind === 'character').map(relatedLink));
+  if (record.kind === 'character') {
+    for (const [view, heading] of [['atlas', 'Places'], ['timeline', 'Timeline events'], ['guide', 'Field guide']]) {
+      appendLinks(target, heading, related.filter(({ kind }) => recordView(kind) === view).map(relatedLink));
+    }
+  } else {
+    appendLinks(target, 'Related records', related.filter(({ kind }) => kind !== 'character').map(relatedLink));
+  }
 }
 
 function renderSource(target, source) {
@@ -110,7 +133,7 @@ function renderSource(target, source) {
     externalLink(source),
   );
   const records = catalog.records.filter((item) => item.citations.some((citation) => citation.source === source.id));
-  appendLinks(target, 'Cited by', records.map((item) => ({ link: recordLink(recordView(item.kind), item) })));
+  appendLinks(target, 'Cited by', records.map(relatedLink));
 }
 
 function groupFor(view, item) {
@@ -139,7 +162,8 @@ function renderList(target, view, items, selected) {
       row.append(link);
       list.append(row);
     }
-    section.append(element('h2', label), list);
+    if (label) section.append(element('h2', label));
+    section.append(list);
     target.append(section);
   }
   if (!items.length) showEmpty(target);
@@ -230,6 +254,7 @@ function render({ reveal = false, locate = false } = {}) {
   }
   byId('source-control').hidden = view === 'timeline';
   const items = itemsFor(view).filter(matches);
+  if (view === 'characters') items.sort((a, b) => a.title.localeCompare(b.title));
   const selected = items.find((item) => item.id === id) ?? items[0];
   const detail = byId(configuration.detail);
   if (view === 'atlas') {
@@ -274,10 +299,14 @@ function render({ reveal = false, locate = false } = {}) {
 }
 
 function readRoute() {
-  const [view, id = ''] = window.location.hash.slice(1).split('/');
+  let [view, id = ''] = window.location.hash.slice(1).split('/');
   if (view === 'workspace') {
     byId('workspace').focus();
     return;
+  }
+  if (view === 'guide' && recordsById.get(id)?.kind === 'character') {
+    view = 'characters';
+    window.history.replaceState(null, '', `#characters/${id}`);
   }
   route = Object.hasOwn(views, view) ? { view, id } : { view: 'atlas', id: '' };
   const requested = itemsFor(route.view).find((item) => item.id === route.id);
@@ -313,6 +342,7 @@ async function initialize() {
     catalog = await loadCatalog();
     recordsById = new Map(catalog.records.map((item) => [item.id, item]));
     sourcesById = new Map(catalog.sources.map((item) => [item.id, item]));
+    relatedById = indexRelatedRecords(recordsById);
     atlasMap = createResearchMap(byId('map-viewport'), { in: byId('zoom-in'), out: byId('zoom-out'), reset: byId('zoom-reset') });
     timelineMap = createResearchMap(byId('timeline-map-viewport'), {
       in: byId('timeline-map-in'), out: byId('timeline-map-out'), reset: byId('timeline-map-reset'),

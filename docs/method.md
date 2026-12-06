@@ -12,6 +12,10 @@ Starter coverage draws from the first two short-story collections, selected pass
 
 The source register gives the work, corpus, link, and what was consulted. A short story or quest cited through a synopsis or walkthrough is labeled as such. For in-world testimony, attribute the statement to the character or document making it. Preserve conflicting versions in the notes and cite each one. Add a locator such as a chapter, scene, bestiary entry, or quest stage so another reader can check the claim.
 
+### Characters
+
+Give each named individual one `character` record, regardless of species. Link the record to the places, events, groups, creatures, and other people supported by its citations. A relationship involving a character needs only one catalog link. Both records display it, and the source register lists character entries under the works they cite. The timeline map continues to use the places explicitly linked to each event.
+
 ### Timeline
 
 The timeline uses named period bands. Drag or zoom to explore them, or select a preset or a custom period range. The Books and Games controls use each event’s cited works. The event list and linked map show the places and events in the visible bands.

@@ -16,6 +16,8 @@ The source register gives the work, corpus, link, and what was consulted. A shor
 
 Give each named individual one `character` record, regardless of species. Link the record to the places, events, groups, creatures, and other people supported by its citations. A relationship involving a character needs only one catalog link. Both records display it, and the source register lists character entries under the works they cite. The timeline map continues to use the places explicitly linked to each event.
 
+Portraits credit the work that depicts the character. Prefer images from *The Witcher 3*, followed by other games, then illustrated editions or screen adaptations. The portrait is an illustration of the profile. The record’s citations still support its lore claims. Store the image URL and credit in the catalog and load the artwork from its source.
+
 ### Timeline
 
 The timeline uses named period bands. Drag or zoom to explore them, or select a preset or a custom period range. The Books and Games controls use each event’s cited works. The event list and linked map show the places and events in the visible bands.

@@ -51,6 +51,15 @@ for (const record of records) {
     assert(periods.has(record.period) && text(record.date), `${record.id}: invalid chronology`);
   }
   if (record.kind === 'character') assert(record.links.length, `${record.id}: missing character relationships`);
+  if (record.portrait) {
+    const { url, source, credit, position, zoom, alt } = record.portrait;
+    assert(record.kind === 'character' && text(credit), `${record.id}: missing portrait credit or invalid record kind`);
+    assert([url, source].every((value) => text(value) && new URL(value).protocol === 'https:'), `${record.id}: portrait must use HTTPS image and source URLs`);
+    assert(!position || (position.length === 2 && position.every((value) => Number.isFinite(value) && value >= 0 && value <= 100)),
+      `${record.id}: invalid portrait position`);
+    assert(zoom === undefined || (Number.isFinite(zoom) && zoom >= 1), `${record.id}: invalid portrait zoom`);
+    assert(alt === undefined || text(alt), `${record.id}: invalid portrait description`);
+  }
   if (record.kind === 'place') {
     assert(record.map.length === 2 && record.map.every((value) => typeof value === 'number' && value > 0 && value < 100),
       `${record.id}: invalid map position`);

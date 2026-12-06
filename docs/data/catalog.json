@@ -878,7 +878,17 @@
         "aen-seidhe",
         "sylvan",
         "filavandrel"
-      ]
+      ],
+      "portrait": {
+        "url": "https://gwent.one/image/gwent/assets/card/art/medium/3386.jpg",
+        "source": "https://gwent.one/en/card/203046",
+        "credit": "GWENT · Lorenzo Mastroianni",
+        "position": [
+          42,
+          27
+        ],
+        "zoom": 1.48
+      }
     },
     {
       "id": "doppler",
@@ -1041,7 +1051,17 @@
       "links": [
         "dagread",
         "geralt-of-rivia"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/wiedzmin/images/8/8c/L_RK_I_Bulava_by_Denis_Gordeev.png/revision/latest/scale-to-width-down/267?cb=20260520213649",
+        "source": "https://wiedzmin.fandom.com/wiki/Bulava",
+        "credit": "Crossroads of Ravens · Denis Gordeev",
+        "position": [
+          50,
+          3
+        ],
+        "zoom": 1.42
+      }
     },
     {
       "id": "calanthe",
@@ -1065,7 +1085,17 @@
         "cintra-banquet",
         "fall-of-cintra",
         "nilfgaard"
-      ]
+      ],
+      "portrait": {
+        "url": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQeIB1AUUh9i0E8wUuN74cMB6SWf86A3EBFn7sog1suR3VX3DaNP6J_7tG3FSlQgfL16gZkZMvUzdIHrokrALi0CUAxD_DHqWnxUfPmKEVyG1roIKxwSzsO8bWSYpfRK4MHwvH3-gaGtpfZtIyfuXGJdx.jpg?r=63e",
+        "source": "https://www.netflix.com/tudum/articles/all-the-characters-vying-for-power-in-the-witcher-season-2",
+        "credit": "The Witcher · Netflix",
+        "position": [
+          48,
+          21
+        ],
+        "zoom": 1.18
+      }
     },
     {
       "id": "ciri",
@@ -1085,7 +1115,17 @@
         "cintra",
         "fall-of-cintra",
         "kaer-morhen"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/f/f5/Tw3_journal_ciri.png/revision/latest",
+        "source": "https://static.wikia.nocookie.net/witcher/images/f/f5/Tw3_journal_ciri.png/revision/latest",
+        "credit": "The Witcher 3 · CD PROJEKT RED",
+        "position": [
+          50,
+          24
+        ],
+        "zoom": 1.45
+      }
     },
     {
       "id": "dagread",
@@ -1103,7 +1143,17 @@
       "links": [
         "kaer-morhen",
         "wolf-school"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/f/fb/Notw_dagread_dark.png/revision/latest",
+        "source": "https://www.netflix.com/title/81037868",
+        "credit": "Nightmare of the Wolf · Netflix",
+        "position": [
+          43,
+          24
+        ],
+        "zoom": 1.16
+      }
     },
     {
       "id": "dainty-biberveldt",
@@ -1121,7 +1171,18 @@
       "links": [
         "dudu",
         "novigrad"
-      ]
+      ],
+      "portrait": {
+        "url": "https://images.squarespace-cdn.com/content/v1/52d311f2e4b0c7203219d1cd/499d7b90-9422-4ab9-afcc-6855ee729f4f/Screen+Shot+2022-06-02+at+9.33.07+PM.png?format=750w",
+        "source": "https://www.gregorytitus.com/orbit-books",
+        "credit": "Eternal Flame · Gregory Titus",
+        "position": [
+          55,
+          21
+        ],
+        "zoom": 3.9,
+        "alt": "Dainty Biberveldt’s likeness in Gregory Titus’s illustration of Eternal Flame"
+      }
     },
     {
       "id": "dudu",
@@ -1139,7 +1200,17 @@
       "links": [
         "novigrad",
         "doppler"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/f/f1/Tw3_journal_dudu.png/revision/latest",
+        "source": "https://static.wikia.nocookie.net/witcher/images/f/f1/Tw3_journal_dudu.png/revision/latest",
+        "credit": "The Witcher 3 · CD PROJEKT RED",
+        "position": [
+          50,
+          24
+        ],
+        "zoom": 1.45
+      }
     },
     {
       "id": "filavandrel",
@@ -1158,7 +1229,17 @@
         "dol-blathanna",
         "dol-displacement",
         "aen-seidhe"
-      ]
+      ],
+      "portrait": {
+        "url": "https://gwent.one/image/gwent/assets/card/art/medium/1378.jpg",
+        "source": "https://gwent.one/en/card/203045",
+        "credit": "GWENT · Bogna Gawrońska",
+        "position": [
+          52,
+          24
+        ],
+        "zoom": 1.53
+      }
     },
     {
       "id": "foltest",
@@ -1177,7 +1258,17 @@
         "vizima",
         "striga-contract",
         "striga"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/b/ba/Tw3_gwent_card_face_Foltest_King_of_Temeria.png/revision/latest",
+        "source": "https://static.wikia.nocookie.net/witcher/images/b/ba/Tw3_gwent_card_face_Foltest_King_of_Temeria.png/revision/latest",
+        "credit": "The Witcher 3 · in-game Gwent card",
+        "position": [
+          50,
+          27
+        ],
+        "zoom": 1.55
+      }
     },
     {
       "id": "geralt-of-rivia",
@@ -1211,7 +1302,17 @@
         "striga-contract",
         "orchard-griffin-hunt",
         "pyres-of-novigrad"
-      ]
+      ],
+      "portrait": {
+        "url": "https://ensigame.com/storage/uploads/images/32718/1.jpg",
+        "source": "https://ensigame.com/articles/gaming/all-cheat-codes-and-console-commands-in-the-witcher-3",
+        "credit": "The Witcher 3 · CD PROJEKT RED",
+        "position": [
+          51,
+          24
+        ],
+        "zoom": 1.1
+      }
     },
     {
       "id": "triss-merigold",
@@ -1235,7 +1336,17 @@
         "kaer-morhen",
         "novigrad",
         "pyres-of-novigrad"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/6/64/Tw3_journal_triss.png/revision/latest",
+        "source": "https://static.wikia.nocookie.net/witcher/images/6/64/Tw3_journal_triss.png/revision/latest",
+        "credit": "The Witcher 3 · CD PROJEKT RED",
+        "position": [
+          50,
+          24
+        ],
+        "zoom": 1.45
+      }
     },
     {
       "id": "vesemir",
@@ -1254,7 +1365,17 @@
         "ciri",
         "kaer-morhen",
         "wolf-school"
-      ]
+      ],
+      "portrait": {
+        "url": "https://static.wikia.nocookie.net/witcher/images/9/92/Tw3_journal_vesemir.png/revision/latest",
+        "source": "https://static.wikia.nocookie.net/witcher/images/9/92/Tw3_journal_vesemir.png/revision/latest",
+        "credit": "The Witcher 3 · CD PROJEKT RED",
+        "position": [
+          50,
+          24
+        ],
+        "zoom": 1.45
+      }
     }
   ]
 }

@@ -94,17 +94,50 @@ function showEmpty(node, message = 'No records match these filters.') {
   node.replaceChildren(element('p', message, 'empty-state'));
 }
 
+function portraitImage(record, thumbnail = false) {
+  const { url, position, zoom, alt } = record.portrait;
+  const frame = element('span', '', 'portrait-frame');
+  const image = element('img', '', 'character-portrait');
+  image.alt = thumbnail ? '' : alt ?? `Portrait of ${record.title}`;
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  if (thumbnail) image.loading = 'lazy';
+  if (position) {
+    const focus = `${position[0]}% ${position[1]}%`;
+    image.style.objectPosition = focus;
+    image.style.transformOrigin = focus;
+  }
+  if (zoom) image.style.transform = `scale(${zoom})`;
+  image.src = url;
+  frame.append(image);
+  return frame;
+}
+
 function renderRecord(target, record) {
   if (!record) {
     showEmpty(target, 'Select a matching record to read its details.');
     return;
   }
-  target.replaceChildren(
+  const intro = element('header');
+  const text = element('div');
+  text.append(
     element('p', record.label, 'record-label'),
     element('h2', record.title),
   );
-  if (record.date) target.append(element('p', record.date, 'note'));
-  target.append(element('p', record.summary), element('p', record.notes, 'note'));
+  if (record.date) text.append(element('p', record.date, 'note'));
+  text.append(element('p', record.summary), element('p', record.notes, 'note'));
+  intro.append(text);
+  if (record.portrait) {
+    intro.className = 'character-intro';
+    const figure = element('figure');
+    const caption = element('figcaption');
+    const credit = element('a', record.portrait.credit);
+    credit.href = record.portrait.source;
+    caption.append(credit);
+    figure.append(portraitImage(record), caption);
+    intro.append(figure);
+  }
+  target.replaceChildren(intro);
   appendLinks(target, 'Evidence', record.citations.map(({ source, locator }) => ({
     link: recordLink('sources', sourcesById.get(source)),
     locator,
@@ -156,9 +189,17 @@ function renderList(target, view, items, selected) {
     const list = element(view === 'timeline' ? 'ol' : 'ul');
     for (const item of members) {
       const row = element('li');
-      const link = recordLink(view, item);
+      const link = recordLink(view, item, item.portrait ? '' : item.title);
       markCurrent(link, item, selected);
-      link.append(element('span', item.date ?? item.label ?? item.work, 'list-note'));
+      const note = element('span', item.date ?? item.label ?? item.work, 'list-note');
+      if (item.portrait) {
+        link.className = 'character-list-link';
+        const label = element('span', item.title);
+        label.append(note);
+        link.append(portraitImage(item, true), label);
+      } else {
+        link.append(note);
+      }
       row.append(link);
       list.append(row);
     }

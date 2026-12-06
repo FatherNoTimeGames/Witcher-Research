@@ -10,7 +10,7 @@ A source-linked study of the Continent, its history, peoples, creatures, faction
 
 ## Open the atlas
 
-[Open the hosted Witcher Research Atlas](https://witcher-research-atlas.surecoati8.chatgpt.site). Select a map marker, follow its linked records, or switch to the timeline and field guide. The URL updates when you select a record, so you can link directly to it.
+[Open the hosted Witcher Research Atlas](https://witcher-research-atlas.surecoati8.chatgpt.site). Select Novigrad to zoom from the Continent into game terrain, or open Pyres of Novigrad on the timeline to locate Hierarch Square. The URL updates when you select a record, so you can link directly to it.
 
 ## Open the atlas locally
 
@@ -28,4 +28,4 @@ Open [the local atlas](http://127.0.0.1:8000) in a browser.
 node scripts/validate.mjs
 ```
 
-This independent research project uses original summaries and schematic artwork.
+This independent fan project is unofficial. Map artwork and terrain sources are credited in the atlas and research method.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" role="img" aria-label="Schematic of the Continent">
+  <defs>
+    <linearGradient id="land" x2="0.84" y2="1">
+      <stop stop-color="#514c38"/><stop offset="0.55" stop-color="#625340"/><stop offset="1" stop-color="#4a4135"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="1" y2="1">
+      <stop stop-color="#253434"/><stop offset="1" stop-color="#172529"/>
+    </linearGradient>
+    <pattern id="waves" width="45" height="38" patternUnits="userSpaceOnUse">
+      <path d="M5 17q6-5 12 0m15 12q4-3 8 0" fill="none" stroke="#8b9b88" stroke-opacity=".15"/>
+    </pattern>
+    <pattern id="hills" width="35" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M2 18 9 8l8 10m-11 0 3-6 3 6m6 15 7-11 8 11" fill="none" stroke="#c2a477" stroke-opacity=".34" stroke-linecap="round"/>
+    </pattern>
+    <path id="shore" d="M92 105q23-28 60-32l34-24 49 18 31-26 58 21 34-22 52 14 45-23 47 19 56-16 63 15 45-24 41 18 61-12 55 19 76-13 96 28 25 59v1382l-72-7-52 12-53-19-51 15-74-24-52 18-29-38-49-21 12-28-22-38-47-21 15-36-29-19-6-34-39-11-3-42-55-16 12-24-25-26-13-41 18-25-15-42 21-22-25-21 22-31-13-32-43-18 32-40 40-8-3-38 39-28-15-27 14-26-36-8 14-33 34-16-10-32-39 8 13-36-37-21 5-38-47-19 18-26-34-32-62-13-23-23 12-29-31-21 11-26 46-11-11-29 38-14 37 15-8-30-48-9 27-22-31-12 23-27-27-23 17-27 42 17 9-29 42-19-6-25 65-28-35-21-40 18-64-15-56 18-36-19-36 28-40-19-24 54-31-17 4-28-21-16 8-30-27-13 12-21-23-32z"/>
+    <clipPath id="mainland"><use href="#shore"/></clipPath>
+  </defs>
+  <rect width="1024" height="1536" fill="url(#sea)"/>
+  <rect width="1024" height="1536" fill="url(#waves)"/>
+  <g fill="url(#land)" stroke="#bc9b72" stroke-width="2.5" stroke-linejoin="round">
+    <use href="#shore"/>
+    <path d="M120 599l26-20 22 11 19-13 25 12-2 29-27 14-44-9zm73 42 22-15 34 5 15-13 31 14-18 30-32 7-11-12-28 4zm-62 46 26-16 27 6 12 21-27 17-26-3zm117 6 19-10 21 9-8 22-27 7-14-11zm-117-63 9-7 11 8-7 13-12-2zm175 21 9-8 11 9-7 9z"/>
+  </g>
+  <g clip-path="url(#mainland)">
+    <path d="M89 58Q312 151 544 99T991 199l31-186H87zM887 158q-50 195 9 357t85 397l63 30-14-773zM545 753q129-33 330-173l51 76Q713 801 548 833z" fill="url(#hills)"/>
+    <path d="M408 404c40-11 59-13 93-27s84-31 110-39 58-8 92-27 81-38 124-43m-429 437c41-19 86-36 129-38 53-1 83-33 113-35 47-4 64 18 118-7 33-14 65-48 135-60M522 632c-15-21 18-63 28-90s-8-58-5-72m-103 91c34-9 58-18 106-24m-79 671c22-9 62-17 85-6s64 0 97-26c29-21 64-8 103-31 41-26 88-42 149-27" fill="none" stroke="#809a8c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#e0c9a0" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2.5">
+    <text x="181" y="146">POVISS</text><text x="352" y="128">KOVIR</text><text x="557" y="277">REDANIA</text>
+    <text x="783" y="236">KAEDWEN</text><text x="567" y="446">TEMERIA</text><text x="833" y="452">AEDIRN</text>
+    <text x="525" y="756">CINTRA</text><text x="662" y="876">AMELL</text><text x="714" y="1276">NILFGAARD</text>
+    <text x="177" y="754">SKELLIGE</text><text x="226" y="940" fill="#a9b9ac" font-style="italic">GREAT SEA</text>
+    <text x="600" y="359" fill="#bdd1b9" font-size="16" font-style="italic">PONTAR</text><text x="645" y="662" fill="#bdd1b9" font-size="16" font-style="italic">YARUGA</text>
+  </g>
+  <path d="M82 336v-60m-12 12 12-12 12 12m-28 30h32" fill="none" stroke="#debf89" stroke-width="2"/>
+  <text x="82" y="267" text-anchor="middle" font-family="Georgia, serif" fill="#debf89" font-size="20">N</text>
+  <rect x="9" y="9" width="1006" height="1518" fill="none" stroke="#b39266" stroke-width="2" opacity=".65"/>
+</svg>

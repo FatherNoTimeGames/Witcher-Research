@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const read = (file) => readFileSync(new URL(file, root), 'utf8');
@@ -52,10 +53,31 @@ for (const record of records) {
   if (record.kind === 'place') {
     assert(record.map.length === 2 && record.map.every((value) => typeof value === 'number' && value > 0 && value < 100),
       `${record.id}: invalid map position`);
+    assert(!record.atlas || (record.atlas.length === 2 && record.atlas.every((value) => Number.isFinite(value) && value > 0 && value < 100)),
+      `${record.id}: invalid overview position`);
+    assert(!record.pontar || (record.pontar.length === 2 && record.pontar.every((value) => Number.isFinite(value) && value >= 0 && value <= 256)),
+      `${record.id}: invalid Pontar position`);
+    assert(!record.local || record.pontar, `${record.id}: missing local terrain position`);
     assert(!record.align || alignments.has(record.align), `${record.id}: invalid map label alignment`);
   }
 }
 assert.deepEqual(usedSources, sourceIds, 'Every source must support a catalog record');
+
+const { atlasToPontar, pontarToAtlas, atlasLocation } = runInNewContext(`${read('docs/map.js')}; ({ atlasToPontar, pontarToAtlas, atlasLocation });`);
+for (const [game, overview] of [
+  [[103.75, 48.625], [420.5568, 385.2288]],
+  [[167, 100], [498.8928, 375.7056]],
+  [[74.875, 158.781], [479.9488, 439.9104]],
+]) {
+  const [x, y] = pontarToAtlas(...game);
+  assert(Math.hypot(x - overview[0], y - overview[1]) < 0.01, 'Terrain registration anchor drifted');
+  const [gx, gy] = atlasToPontar(x, y);
+  assert(Math.hypot(gx - game[0], gy - game[1]) < 0.01, 'Terrain transform is not reversible');
+}
+const event = records.find(({ id }) => id === 'pyres-of-novigrad');
+const focalPlace = records.find(({ id }) => id === event.links[0]);
+assert.equal(focalPlace.id, 'hierarch-square');
+assert.deepEqual([...atlasLocation(focalPlace)], [...pontarToAtlas(...focalPlace.pontar)]);
 
 for (const file of ['README.md', 'docs/method.md', 'docs/status.md', 'docs/index.html']) {
   const links = /\]\(([^)]+)\)|(?:href|src)="([^"]+)"/g;

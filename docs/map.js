@@ -1,65 +1,310 @@
 'use strict';
 
-// Original graphic using relative landmarks from the catalog. Coordinates are
-// for display, with broad land and river shapes drawn for visual orientation.
-function drawResearchMap(canvas) {
-  const context = canvas.getContext('2d');
-  const { width, height } = canvas;
-  const sea = context.createLinearGradient(0, 0, width, height);
-  sea.addColorStop(0, '#25292c');
-  sea.addColorStop(1, '#1b2024');
-  context.fillStyle = sea;
-  context.fillRect(0, 0, width, height);
+const atlasWidth = 1024;
+const atlasHeight = 1536;
+const continentArtwork = 'https://thewitchermap.com/maps/continent.webp';
+const pontarTileRoot = 'https://raw.githubusercontent.com/witcher3map/witcher3map-maps/df7fa74609df7587afc324e569d2574cf5b4f1ec/hos_velen';
 
-  const mainland = new Path2D('M 288 -10 C 291 25 318 44 313 78 S 280 106 306 136 L 338 171 Q 347 188 322 210 C 299 233 321 252 290 288 S 270 345 304 373 Q 330 396 309 429 L 330 454 Q 350 474 322 506 L 279 550 L 300 615 L 1014 615 L 1014 -10 Z');
-  const islands = new Path2D('M 110 354 L 128 349 L 146 364 L 155 380 L 145 398 L 124 399 L 115 387 L 100 379 Z M 160 382 L 177 375 L 194 386 L 194 406 L 181 415 L 165 408 L 155 394 Z M 130 417 L 146 414 L 159 426 L 151 438 L 129 436 L 120 429 Z M 88 413 L 98 410 L 108 424 L 101 434 L 87 427 Z');
-  const land = context.createLinearGradient(320, 70, 900, height);
-  land.addColorStop(0, '#3b3832');
-  land.addColorStop(1, '#302f29');
-  context.fillStyle = land;
-  context.strokeStyle = '#827666';
-  context.lineWidth = 2.7;
-  for (const path of [mainland, islands]) {
-    context.fill(path);
-    context.stroke(path);
+// Game coordinates are in a 256-unit, north-up tile grid. Match the center of
+// Novigrad, Oxenfurt and Crow’s Perch to the overview before drawing any tiles.
+const pontarTransform = [0.66004439, -0.45655981, 0.71217893, 0.37672424, 317.447494, 414.278664];
+const pontarBounds = [8, 1, 226, 182];
+const tileImageCache = new Map();
+const clampMapValue = (value, min, max) => Math.max(min, Math.min(max, value));
+
+function pontarToAtlas(x, y) {
+  const [a, b, c, d, e, f] = pontarTransform;
+  return [a * x + c * y + e, b * x + d * y + f];
+}
+
+function atlasToPontar(x, y) {
+  const [a, b, c, d, e, f] = pontarTransform;
+  const determinant = a * d - b * c;
+  return [(d * (x - e) - c * (y - f)) / determinant, (a * (y - f) - b * (x - e)) / determinant];
+}
+
+function atlasLocation(place) {
+  if (place.pontar) return pontarToAtlas(...place.pontar);
+  const [x, y] = place.atlas ?? place.map;
+  return [x / 100 * atlasWidth, y / 100 * atlasHeight];
+}
+
+function loadPontarTile(level, column, row, redraw) {
+  const key = `${level}/${column}/${row}`;
+  let tile = tileImageCache.get(key);
+  if (!tile) {
+    const image = new Image();
+    tile = { image, ready: false, waiting: new Set() };
+    tileImageCache.set(key, tile);
+    const settle = (ready) => {
+      tile.ready = ready;
+      for (const listener of tile.waiting) listener();
+      tile.waiting = null;
+    };
+    image.onload = () => settle(true);
+    image.onerror = () => settle(false);
+    image.referrerPolicy = 'no-referrer';
+    image.src = `${pontarTileRoot}/${level}/${column}/${2 ** level - 1 - row}.png`;
+    if (tileImageCache.size > 192) tileImageCache.delete(tileImageCache.keys().next().value);
+  } else {
+    tileImageCache.delete(key);
+    tileImageCache.set(key, tile);
   }
+  tile.waiting?.add(redraw);
+  return tile.ready ? tile.image : null;
+}
 
-  // Light terrain contours add orientation without encoding administrative borders.
+function drawPontar(context, state, redraw) {
+  const { x, y, scale, width, height, pixelRatio } = state;
+  const corners = [[0, 0], [width, 0], [0, height], [width, height]].map(([sx, sy]) =>
+    atlasToPontar(x + (sx - width / 2) / scale, y + (sy - height / 2) / scale),
+  );
+  const [left, top, right, bottom] = pontarBounds;
+  const minX = Math.max(left, Math.min(...corners.map(([gx]) => gx)));
+  const maxX = Math.min(right, Math.max(...corners.map(([gx]) => gx)));
+  const minY = Math.max(top, Math.min(...corners.map(([, gy]) => gy)));
+  const maxY = Math.min(bottom, Math.max(...corners.map(([, gy]) => gy)));
+  if (minX >= maxX || minY >= maxY) return false;
+
+  const level = clampMapValue(Math.ceil(Math.log2(scale * pixelRatio)), 2, 6);
+  let drawn = false;
   context.save();
-  context.clip(mainland);
-  context.strokeStyle = '#a69b713b';
-  context.lineWidth = 1.1;
-  for (let band = 0; band < 7; band += 1) {
-    const x = 692 + band * 18;
-    const y = band * 12;
-    context.stroke(new Path2D(`M ${x} -20 Q ${x + 83} 101 ${x + 36} 184 T ${x + 62} 330 Q ${x + 100} 423 ${x + 36} ${560 + y}`));
+  context.transform(...pontarTransform);
+  context.beginPath();
+  context.rect(left, top, right - left, bottom - top);
+  context.clip();
+  // Keep the coarse imagery visible while the requested resolution streams in.
+  for (const z of level === 2 ? [2] : [2, level]) {
+    const size = 256 / 2 ** z;
+    for (let col = Math.floor(minX / size); col < Math.ceil(maxX / size); col += 1) {
+      for (let row = Math.floor(minY / size); row < Math.ceil(maxY / size); row += 1) {
+        const image = loadPontarTile(z, col, row, redraw);
+        if (!image) continue;
+        context.drawImage(image, col * size, row * size, size, size);
+        drawn = true;
+      }
+    }
   }
+  // Fade the edge of the pilot area into the continent overview.
+  context.globalCompositeOperation = 'destination-in';
+  const feather = 10;
+  const softEdge = (start, end, across) => {
+    const edge = across
+      ? context.createLinearGradient(start, 0, end, 0)
+      : context.createLinearGradient(0, start, 0, end);
+    edge.addColorStop(0, 'transparent');
+    edge.addColorStop(feather / (end - start), '#000');
+    edge.addColorStop(1 - feather / (end - start), '#000');
+    edge.addColorStop(1, 'transparent');
+    context.fillStyle = edge;
+    context.fillRect(left, top, right - left, bottom - top);
+  };
+  softEdge(left, right, true);
+  softEdge(top, bottom, false);
   context.restore();
-  for (const line of [
-    'M 814 252 C 729 218 696 251 656 232 S 594 263 542 245 Q 479 228 431 219 Q 372 232 329 199',
-    'M 789 398 Q 700 437 651 425 T 546 451 Q 503 470 452 461 T 333 461',
-  ]) {
-    context.strokeStyle = '#738b91';
-    context.lineWidth = 3.2;
-    context.stroke(new Path2D(line));
+  return drawn;
+}
+
+function createResearchMap(viewport, controls) {
+  const base = viewport.querySelector('.map-base');
+  const canvas = viewport.querySelector('canvas');
+  const context = canvas.getContext('2d');
+  const state = { x: atlasWidth / 2, y: atlasHeight / 2, scale: 0, width: 0, height: 0, pixelRatio: 1 };
+  const ceiling = 32;
+  let pins = [];
+  let frame = 0;
+  let flight = 0;
+  let pendingFocus;
+  let drag;
+  let dragged = false;
+  const pointers = new Map();
+  const fit = () => Math.min(state.width / atlasWidth, state.height / atlasHeight);
+
+  const limit = () => {
+    const { scale, width, height } = state;
+    const halfW = Math.min(width / 2 / scale, atlasWidth / 2);
+    const halfH = Math.min(height / 2 / scale, atlasHeight / 2);
+    state.x = clampMapValue(state.x, halfW, atlasWidth - halfW);
+    state.y = clampMapValue(state.y, halfH, atlasHeight - halfH);
+  };
+
+  function redraw() {
+    if (!frame) frame = requestAnimationFrame(render);
   }
 
-  context.strokeStyle = '#b7a88718';
-  context.lineWidth = 1;
-  for (let x = 50; x < width; x += 50) {
-    context.beginPath();
-    context.moveTo(x, 0);
-    context.lineTo(x, height);
-    context.stroke();
-  }
-  for (let y = 50; y < height; y += 50) {
-    context.beginPath();
-    context.moveTo(0, y);
-    context.lineTo(width, y);
-    context.stroke();
+  function render() {
+    frame = 0;
+    const width = viewport.clientWidth;
+    const height = viewport.clientHeight;
+    if (!width || !height) return;
+    if (width !== state.width || height !== state.height) {
+      const relativeScale = state.scale / fit() || 1;
+      Object.assign(state, { width, height });
+      state.scale = Math.min(relativeScale * fit(), ceiling);
+      limit();
+    }
+    if (pendingFocus) {
+      const place = pendingFocus;
+      pendingFocus = null;
+      focus(place);
+    }
+    const { scale, x, y } = state;
+    const pixelRatio = Math.min(devicePixelRatio || 1, 2);
+    state.pixelRatio = pixelRatio;
+    const pixelWidth = Math.round(width * pixelRatio);
+    const pixelHeight = Math.round(height * pixelRatio);
+    if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) {
+      canvas.width = pixelWidth;
+      canvas.height = pixelHeight;
+    }
+    const offsetX = width / 2 - x * scale;
+    const offsetY = height / 2 - y * scale;
+    base.style.transform = `translate(${offsetX}px, ${offsetY}px) scale(${scale})`;
+    context.resetTransform();
+    context.clearRect(0, 0, canvas.width, canvas.height);
+    const detailOpacity = clampMapValue((scale - 0.88) / 0.72, 0, 1);
+    context.setTransform(scale * pixelRatio, 0, 0, scale * pixelRatio, offsetX * pixelRatio, offsetY * pixelRatio);
+    const hasDetail = detailOpacity > 0 && drawPontar(context, state, redraw);
+    canvas.style.opacity = detailOpacity;
+    viewport.dataset.detail = hasDetail ? 'pontar' : 'overview';
+
+    for (const { pin, location: [pinX, pinY], local } of pins) {
+      const left = offsetX + pinX * scale;
+      const top = offsetY + pinY * scale;
+      pin.hidden = left < 0 || left > width || top < 0 || top > height || (local && scale < 2.5);
+      if (pin.hidden) continue;
+      pin.style.left = `${left}px`;
+      pin.style.top = `${top}px`;
+      pin.dataset.edge = left < 48 ? 'left' : left > width - 80 ? 'right' : '';
+    }
+    controls.out.disabled = scale <= fit() + 0.001;
+    controls.in.disabled = scale >= ceiling;
+    controls.reset.disabled = controls.out.disabled;
   }
 
-  context.strokeStyle = '#c4b39a';
-  context.lineWidth = 1.8;
-  context.stroke(new Path2D('M 47 79 L 47 54 M 41 61 L 47 54 L 53 61'));
+  function resizeOrZoom(scale, sx = state.width / 2, sy = state.height / 2) {
+    cancelAnimationFrame(flight);
+    flight = 0;
+    const old = state.scale;
+    if (!old) return;
+    const next = clampMapValue(scale, fit(), ceiling);
+    state.x += (sx - state.width / 2) * (1 / old - 1 / next);
+    state.y += (sy - state.height / 2) * (1 / old - 1 / next);
+    state.scale = next;
+    limit();
+    redraw();
+  }
+
+  function focus(place) {
+    if (!state.scale || !viewport.clientWidth) {
+      pendingFocus = place;
+      redraw();
+      return;
+    }
+    const [x, y] = atlasLocation(place);
+    const targetScale = place.pontar ? Math.min(place.local ? 18 : 8, ceiling) : fit() * 1.65;
+    const start = { x: state.x, y: state.y, scale: state.scale };
+    cancelAnimationFrame(flight);
+    // Exact destination is used for reduced motion and after the flight.
+    const apply = (progress) => {
+      state.x = start.x + (x - start.x) * progress;
+      state.y = start.y + (y - start.y) * progress;
+      state.scale = start.scale * (targetScale / start.scale) ** progress;
+      limit();
+      redraw();
+    };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      flight = 0;
+      apply(1);
+      return;
+    }
+    let first;
+    const animate = (now) => {
+      first ??= now;
+      const progress = Math.min((now - first) / 700, 1);
+      apply(progress * progress * (3 - 2 * progress));
+      flight = progress < 1 ? requestAnimationFrame(animate) : 0;
+    };
+    flight = requestAnimationFrame(animate);
+  }
+
+  function gesture() {
+    const [one, two] = pointers.values();
+    if (!two) return one && { x: one.x, y: one.y, distance: 0 };
+    return { x: (one.x + two.x) / 2, y: (one.y + two.y) / 2, distance: Math.hypot(one.x - two.x, one.y - two.y) };
+  }
+
+  viewport.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0 || pointers.size === 2) return;
+    cancelAnimationFrame(flight);
+    flight = 0;
+    if (!pointers.size) dragged = false;
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    drag = gesture();
+  });
+  viewport.addEventListener('pointermove', (event) => {
+    if (!pointers.has(event.pointerId) || !state.scale) return;
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    const next = gesture();
+    if (!dragged && !next.distance && Math.hypot(next.x - drag.x, next.y - drag.y) < 5) return;
+    dragged = true;
+    if (!viewport.hasPointerCapture(event.pointerId)) viewport.setPointerCapture(event.pointerId);
+    state.x -= (next.x - drag.x) / state.scale;
+    state.y -= (next.y - drag.y) / state.scale;
+    if (drag.distance && next.distance) {
+      const rect = viewport.getBoundingClientRect();
+      resizeOrZoom(state.scale * next.distance / drag.distance, next.x - rect.left, next.y - rect.top);
+    }
+    drag = next;
+    limit();
+    redraw();
+  });
+  const release = (event) => {
+    if (pointers.delete(event.pointerId)) drag = gesture();
+  };
+  window.addEventListener('pointerup', release);
+  window.addEventListener('pointercancel', release);
+  viewport.addEventListener('lostpointercapture', release);
+  viewport.addEventListener('click', (event) => {
+    if (dragged && event.detail) {
+      dragged = false;
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  }, true);
+  viewport.addEventListener('wheel', (event) => {
+    if (!viewport.contains(document.activeElement) && !event.ctrlKey) return;
+    event.preventDefault();
+    const rect = viewport.getBoundingClientRect();
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? state.height : 1;
+    const delta = clampMapValue(event.deltaY * unit, -280, 280);
+    resizeOrZoom(state.scale * Math.exp(-delta * 0.0025), event.clientX - rect.left, event.clientY - rect.top);
+  }, { passive: false });
+  viewport.addEventListener('click', (event) => {
+    if (!event.target.closest('a')) viewport.focus({ preventScroll: true });
+  });
+  viewport.addEventListener('keydown', (event) => {
+    const shifts = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+    if (!Object.hasOwn(shifts, event.key) || event.target !== viewport) return;
+    event.preventDefault();
+    cancelAnimationFrame(flight);
+    flight = 0;
+    const [dx, dy] = shifts[event.key];
+    state.x += dx * 52 / state.scale;
+    state.y += dy * 52 / state.scale;
+    limit();
+    redraw();
+  });
+  controls.in.addEventListener('click', () => resizeOrZoom(state.scale * 1.6));
+  controls.out.addEventListener('click', () => resizeOrZoom(state.scale / 1.6));
+  controls.reset.addEventListener('click', () => resizeOrZoom(fit()));
+  const observer = new ResizeObserver(redraw);
+  observer.observe(viewport);
+  const artwork = new Image();
+  artwork.alt = '';
+  artwork.referrerPolicy = 'no-referrer';
+  artwork.onload = () => base.replaceChildren(artwork);
+  artwork.src = continentArtwork;
+
+  return { focus, setPins(items) { pins = items; redraw(); } };
 }

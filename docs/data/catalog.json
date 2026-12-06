@@ -135,6 +135,30 @@
       "group": "Games",
       "consulted": "Publisher preview, printed pages 10–13. The chapter presents an in-world narrator and quotes competing writers.",
       "url": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/525390-sample.pdf"
+    },
+    {
+      "id": "prima-atlas",
+      "title": "The Witcher 3: Wild Hunt Complete Edition Official Guide",
+      "work": "Prima Games · print guide",
+      "group": "Reference",
+      "url": "https://primagames.com/eguides/the-witcher-3-wild-hunt-the-complete-edition-eguide",
+      "consulted": "Consulted the guide’s Novigrad, Hierarch Square, Oxenfurt and Pyres of Novigrad pages in the PDF. Page locators use the printed page numbers."
+    },
+    {
+      "id": "game-terrain-pontar",
+      "title": "Velen & Novigrad map",
+      "work": "witcher3map · the game’s terrain and community signpost data",
+      "group": "Reference",
+      "url": "https://root-bb.github.io/witcher3map/v/index.html",
+      "consulted": "Consulted the Hearts of Stone era terrain tiles and signpost coordinates. Terrain art by CD PROJEKT RED; map assets extracted by DesignGears and hhrhhr."
+    },
+    {
+      "id": "pyres-walkthrough",
+      "title": "Pyres of Novigrad",
+      "work": "GameBanshee · The Witcher 3 walkthrough",
+      "group": "Reference",
+      "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/pyresofnovigrad.php",
+      "consulted": "Consulted the quest walkthrough and the labeled Novigrad map as corroboration."
     }
   ],
   "records": [
@@ -152,7 +176,7 @@
         },
         {
           "source": "continent-geography",
-          "locator": "Eastern Northern Kingdoms"
+          "locator": "Illustrated Dol Blathanna region. The illustration and its interactive marker disagree, so the atlas marks the illustrated region approximately."
         }
       ],
       "links": [
@@ -164,7 +188,11 @@
         84,
         61
       ],
-      "align": "top"
+      "align": "top",
+      "atlas": [
+        85.9,
+        41.72
+      ]
     },
     {
       "id": "vizima",
@@ -194,7 +222,12 @@
       "map": [
         49,
         55
-      ]
+      ],
+      "atlas": [
+        52.67,
+        30.65
+      ],
+      "align": "bottom"
     },
     {
       "id": "cintra",
@@ -226,7 +259,11 @@
         35,
         78
       ],
-      "align": "top"
+      "align": "top",
+      "atlas": [
+        42.92,
+        45.67
+      ]
     },
     {
       "id": "kaer-morhen",
@@ -256,7 +293,11 @@
         78,
         25
       ],
-      "align": "top"
+      "align": "top",
+      "atlas": [
+        90.26,
+        17.03
+      ]
     },
     {
       "id": "novigrad",
@@ -281,16 +322,34 @@
         {
           "source": "continent-geography",
           "locator": "Pontar mouth"
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Atlas, “Novigrad,” pp. 642–648. The map pins the city at Portside Gate."
+        },
+        {
+          "source": "game-terrain-pontar",
+          "locator": "Novigrad, Portside Gate signpost."
         }
       ],
       "links": [
-        "doppler"
+        "doppler",
+        "hierarch-square",
+        "oxenfurt"
       ],
       "map": [
         34,
         31
       ],
-      "align": "top"
+      "align": "top",
+      "atlas": [
+        41.07,
+        25.08
+      ],
+      "pontar": [
+        96.672,
+        64.75
+      ]
     },
     {
       "id": "velen",
@@ -316,7 +375,11 @@
         37,
         49
       ],
-      "align": "left"
+      "align": "left",
+      "atlas": [
+        43.85,
+        29.65
+      ]
     },
     {
       "id": "white-orchard",
@@ -344,6 +407,10 @@
       "map": [
         54,
         68
+      ],
+      "atlas": [
+        65.43,
+        31.27
       ]
     },
     {
@@ -374,7 +441,85 @@
         15,
         65
       ],
-      "align": "bottom"
+      "align": "bottom",
+      "atlas": [
+        20.88,
+        41.64
+      ]
+    },
+    {
+      "id": "oxenfurt",
+      "kind": "place",
+      "title": "Oxenfurt",
+      "label": "City · lower Pontar",
+      "summary": "A university city on the Pontar upstream from Novigrad. In The Witcher 3, bridges and gates connect the city to the surrounding countryside.",
+      "notes": "The exact local layout and city center displayed here follow the game. The city’s position at the scale of the Continent is approximate.",
+      "citations": [
+        {
+          "source": "prima-atlas",
+          "locator": "Atlas, “Oxenfurt,” p. 660."
+        },
+        {
+          "source": "game-terrain-pontar",
+          "locator": "Oxenfurt terrain, between the Western Gate, Oxenfurt Harbor and Novigrad Gate signposts."
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Oxenfurt overview marker on the lower Pontar."
+        }
+      ],
+      "links": [
+        "novigrad"
+      ],
+      "map": [
+        41,
+        35
+      ],
+      "atlas": [
+        48.72,
+        24.46
+      ],
+      "pontar": [
+        167,
+        100
+      ],
+      "align": "right"
+    },
+    {
+      "id": "hierarch-square",
+      "kind": "place",
+      "title": "Hierarch Square",
+      "label": "Square · Novigrad",
+      "summary": "A public square in central Novigrad. The game uses it for a public execution during Pyres of Novigrad.",
+      "notes": "The pin follows the game’s Hierarch Square signpost. The square appears as you zoom in on the city.",
+      "citations": [
+        {
+          "source": "prima-atlas",
+          "locator": "Atlas, “Hierarch Square (City Center),” p. 647."
+        },
+        {
+          "source": "game-terrain-pontar",
+          "locator": "Novigrad, Hierarch Square signpost."
+        }
+      ],
+      "links": [
+        "novigrad",
+        "pyres-of-novigrad"
+      ],
+      "map": [
+        34,
+        31
+      ],
+      "atlas": [
+        41.07,
+        25.08
+      ],
+      "pontar": [
+        103.75,
+        48.625
+      ],
+      "align": "top",
+      "local": true
     },
     {
       "id": "peoples-before-conjunction",
@@ -638,6 +783,34 @@
       ],
       "period": "game",
       "date": "Opening area · optional"
+    },
+    {
+      "id": "pyres-of-novigrad",
+      "kind": "event",
+      "title": "Pyres of Novigrad",
+      "label": "Public executions · Novigrad",
+      "period": "game",
+      "date": "During The Witcher 3",
+      "summary": "Witch hunters burn prisoners in Hierarch Square as Geralt enters Novigrad looking for Triss. The scene records how the persecution of mages becomes a public spectacle in the city.",
+      "notes": "This is a game quest event. The linked square places the opening scene, while the rest of the quest takes Geralt to several locations.",
+      "citations": [
+        {
+          "source": "wild-hunt",
+          "locator": "Main quest “Pyres of Novigrad,” Hierarch Square scene."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Main quest “Pyres of Novigrad,” pp. 180–183."
+        },
+        {
+          "source": "pyres-walkthrough",
+          "locator": "Quest map marker 2 and the opening sequence."
+        }
+      ],
+      "links": [
+        "hierarch-square",
+        "novigrad"
+      ]
     },
     {
       "id": "striga",

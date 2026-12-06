@@ -20,7 +20,11 @@ An event belongs to a broad period and uses a short date label describing the ev
 
 ### Atlas
 
-A place has a schematic display point in percentages from the top left, with an optional label alignment. Those points help the reader navigate. They represent broad geographic relationships, and the atlas omits political borders. Keep a place distinct from a realm or jurisdiction that shares its name.
+A place has an `atlas` overview point in percentages from the top left and an optional label alignment. These are approximate positions in [The Witcher Map’s illustrated overview](https://thewitchermap.com/the-continent/). The original `map` points support earlier site versions. Drawn political boundaries belong to the overview artwork and should not be read as an overlay for the selected timeline period. Keep a place distinct from a realm or jurisdiction that shares its name.
+
+The Novigrad and lower Pontar pilot adds street detail in the same coordinate system as the overview. Its `pontar` points use the [Hearts of Stone terrain tiles](https://github.com/witcher3map/witcher3map-maps/tree/df7fa74609df7587afc324e569d2574cf5b4f1ec/hos_velen) with north at the top of a 256-unit grid. Convert signpost coordinates from the [community map](https://root-bb.github.io/witcher3map/v/index.html) using `x = longitude` and `y = 256 - latitude`. The fit uses central Novigrad (Hierarch Square), central Oxenfurt, and Crow’s Perch as anchors. The game distances and angles change under this fit, and other landmarks may still differ between sources. The atlas positions each local pin with the same transform as its terrain. A `local` place appears as the reader zooms in. The timeline centers on the first place listed in a selected event’s links.
+
+Preserve source credit and a locator for each mapped place. Use the Prima guide to verify local landmarks, and note disagreements between the overview, game terrain, and book geography. The illustrated overview and terrain tiles are loaded from their sources. The repository includes an original schematic overview for when the external illustration cannot load.
 
 ## Add a research batch
 

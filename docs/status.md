@@ -6,10 +6,11 @@
 - **Confirmed:** The study covers the Continent’s places, history, peoples, creatures, factions, and witcher schools. The catalog retains where claims come from and feeds the map, timeline, field guide, and source register.
 - **Confirmed:** The dark atlas uses one compact text size. The chronology supports drag, zoom, layers, and named period ranges, with linked events and places.
 - **Confirmed:** The Earlier history band has source-linked entries on early inhabitants, the arrival of dwarves, the elven landfall, and the Conjunction of the Spheres.
-- **Provisional:** Eight schematic places, eleven chronology entries, and a starter field guide. Exact dates and territorial boundaries need further sourcing.
+- **Confirmed:** The continuous map pilot covers Novigrad and the lower Pontar with game terrain. The Pyres of Novigrad timeline event centers the map on Hierarch Square. Fit map returns to the Continent overview.
+- **Provisional:** Ten places, twelve chronology entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
-- **Deferred:** Other adaptations, modern-setting design, and comprehensive coverage of the novels and games.
-- **Known issue:** Several starter citations use book synopses or quest walkthroughs. Their consultation status is visible in the source register.
+- **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.
+- **Known issues:** Several starter citations use book synopses or quest walkthroughs. Their consultation status is visible in the source register. The illustrated overview and game terrain tiles require their source hosts to be reachable. The local schematic covers overview access during source outages.
 - **Next research batch:** Examine the early human accounts and the later First Landing separately.
 - **Open follow-up:** Verify the Dol Blathanna displacement account against “The Edge of the World.”
 
@@ -19,7 +20,7 @@
 
 ## Consistency audit
 
-The latest audit is recorded on the commit with the `Research-Audit: interactive-chronology` trailer. It covers catalog and docs links, the relative period controls, linked places and details, and the atlas, field guide, and source routes.
+The latest audit commit carries a `Research-Audit` trailer. The continuous map pilot audit covers catalog and documentation links, source filters, route navigation, the terrain transition, and timeline-to-place map positioning.
 
 ```sh
 audit_commit=$(git log -1 --format=%H --grep='^Research-Audit: ')

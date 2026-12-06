@@ -29,9 +29,10 @@ let catalog;
 let recordsById;
 let sourcesById;
 let route = { view: 'atlas', id: '' };
-let zoomStep = 0;
 let focusDetail = false;
 let timeline;
+let atlasMap;
+let timelineMap;
 let lastTimelineSelection;
 
 function element(tag, text, className) {
@@ -147,9 +148,9 @@ function renderList(target, view, items, selected) {
 function mapPin(place) {
   const pin = recordLink('atlas', place, '');
   pin.className = 'map-pin';
-  pin.style.left = `${place.map[0]}%`;
-  pin.style.top = `${place.map[1]}%`;
-  pin.dataset.align = place.map[0] >= 82 ? 'inside' : place.align ?? 'right';
+  pin.hidden = true;
+  pin.dataset.align = place.align ?? 'right';
+  if (!place.pontar) pin.dataset.approximate = '';
   pin.append(element('span', place.title));
   return pin;
 }
@@ -159,28 +160,33 @@ function renderMap(places, selected) {
   const index = byId('place-index');
   pins.replaceChildren();
   index.replaceChildren();
+  const positioned = [];
   for (const place of places) {
     const pin = mapPin(place);
     markCurrent(pin, place, selected);
     pins.append(pin);
+    positioned.push({ pin, location: atlasLocation(place), local: place.local && place.id !== selected?.id });
 
     const listLink = recordLink('atlas', place);
     markCurrent(listLink, place, selected);
     index.append(listLink);
   }
+  atlasMap.setPins(positioned);
   if (!places.length) showEmpty(index, 'No places match these filters.');
 }
 
 function renderTimelineContext(events, selected) {
   const places = new Set(events.flatMap((event) => event.links));
   const selectedPlaces = selected?.links ?? [];
-  const pins = itemsFor('atlas').filter((place) => places.has(place.id)).map((place) => {
+  const positioned = itemsFor('atlas').filter((place) => places.has(place.id)).map((place) => {
     const pin = mapPin(place);
     if (selectedPlaces.includes(place.id)) pin.setAttribute('aria-current', 'true');
-    return pin;
+    return { pin, location: atlasLocation(place), local: place.local };
   });
-  byId('timeline-map-pins').replaceChildren(...pins);
-  byId('timeline-map-status').textContent = pins.length ? '' : 'No linked places in view.';
+  byId('timeline-map-pins').replaceChildren(...positioned.map(({ pin }) => pin));
+  timelineMap.setPins(positioned);
+  byId('timeline-map-status').hidden = positioned.length > 0;
+  byId('timeline-map-status').textContent = 'No linked places in view.';
   byId('timeline-count').textContent = String(events.length);
   renderList(byId('timeline-list'), 'timeline', events, selected);
   byId('result-status').textContent = `${events.length} events in view.`;
@@ -208,7 +214,7 @@ function itemsFor(view) {
   return view === 'sources' ? catalog.sources : catalog.records.filter((item) => recordView(item.kind) === view);
 }
 
-function render({ reveal = false } = {}) {
+function render({ reveal = false, locate = false } = {}) {
   const { view, id } = route;
   const focusedHash = document.activeElement?.getAttribute('href');
   const focusedClass = document.activeElement?.className;
@@ -228,8 +234,21 @@ function render({ reveal = false } = {}) {
   const detail = byId(configuration.detail);
   if (view === 'atlas') {
     renderMap(items, selected);
+    if (locate && id === selected?.id) {
+      atlasMap.focus(selected);
+      if (selected.pontar && window.matchMedia('(max-width: 56rem)').matches) {
+        const viewport = byId('map-viewport');
+        const top = viewport.getBoundingClientRect().top;
+        viewport.focus({ preventScroll: true });
+        if (top < 0 || top > window.innerHeight - 160) viewport.scrollIntoView({ block: 'start' });
+      }
+    }
   } else if (view === 'timeline') {
     timeline.render(items, selected, reveal || Boolean(id && id !== lastTimelineSelection));
+    if (id && id !== lastTimelineSelection && id === selected?.id) {
+      const place = selected.links.map((linked) => recordsById.get(linked)).find((linked) => linked?.kind === 'place');
+      if (place) timelineMap.focus(place);
+    }
     lastTimelineSelection = id;
   } else {
     renderList(byId(`${view}-list`), view, items, selected);
@@ -268,22 +287,7 @@ function readRoute() {
     kindFilter.value = '';
     if (route.view === 'timeline') timeline.reset();
   }
-  render();
-}
-
-function setZoom(step) {
-  zoomStep = step;
-  const viewport = byId('map-viewport');
-  const surface = byId('map-surface');
-  const centerX = (viewport.scrollLeft + viewport.clientWidth / 2) / surface.offsetWidth;
-  const centerY = (viewport.scrollTop + viewport.clientHeight / 2) / surface.offsetHeight;
-  const scale = 1 + step * 0.35;
-  surface.style.setProperty('--zoom', `${scale * 100}%`);
-  viewport.scrollLeft = step ? centerX * surface.offsetWidth - viewport.clientWidth / 2 : 0;
-  viewport.scrollTop = step ? centerY * surface.offsetHeight - viewport.clientHeight / 2 : 0;
-  byId('zoom-out').disabled = step === 0;
-  byId('zoom-in').disabled = step === 3;
-  byId('zoom-reset').disabled = step === 0;
+  render({ locate: true });
 }
 
 async function loadCatalog() {
@@ -309,8 +313,10 @@ async function initialize() {
     catalog = await loadCatalog();
     recordsById = new Map(catalog.records.map((item) => [item.id, item]));
     sourcesById = new Map(catalog.sources.map((item) => [item.id, item]));
-    drawResearchMap(byId('terrain'));
-    drawResearchMap(byId('timeline-terrain'));
+    atlasMap = createResearchMap(byId('map-viewport'), { in: byId('zoom-in'), out: byId('zoom-out'), reset: byId('zoom-reset') });
+    timelineMap = createResearchMap(byId('timeline-map-viewport'), {
+      in: byId('timeline-map-in'), out: byId('timeline-map-out'), reset: byId('timeline-map-reset'),
+    });
     timeline = createTimeline(groups.timeline, {
       sourcesById,
       recordLink,
@@ -332,21 +338,19 @@ async function initialize() {
     search.addEventListener('input', () => render({ reveal: route.view === 'timeline' }));
     sourceFilter.addEventListener('change', render);
     kindFilter.addEventListener('change', render);
-    byId('zoom-out').addEventListener('click', () => setZoom(zoomStep - 1));
-    byId('zoom-in').addEventListener('click', () => setZoom(zoomStep + 1));
-    byId('zoom-reset').addEventListener('click', () => setZoom(0));
     document.addEventListener('click', (event) => {
       const link = event.target.closest('main a[href^="#"]');
       const stacked = window.matchMedia('(max-width: 56rem)').matches;
-      const shouldFocus = stacked || !link?.classList.contains('map-pin');
+      const [, linkedId] = link?.hash.slice(1).split('/') ?? [];
+      const locateOnMap = stacked && link?.hash.startsWith('#atlas/') && recordsById.get(linkedId)?.pontar;
+      const shouldFocus = !locateOnMap && (stacked || !link?.classList.contains('map-pin'));
       if (link && shouldFocus && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
         focusDetail = true;
-        if (link.hash === window.location.hash) render();
+        if (link.hash === window.location.hash) render({ locate: true });
       }
     });
     readRoute();
     if (window.location.hash === '#workspace') render();
-    setZoom(0);
   } catch (error) {
     byId('load-status').textContent = 'The research catalog could not load. Refresh the page to try again.';
     byId('load-status').hidden = false;

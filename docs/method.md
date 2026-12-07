@@ -22,7 +22,7 @@ Portraits credit the work that depicts the character. Prefer images from *The Wi
 
 ### Creatures
 
-Give each creature type one `creature` record in the Creatures tab. Link to documented sightings, habitats, and contracts. Attribute descriptions of behavior to their source, including bestiaries, card text, and in-world testimony.
+Give each creature type one `creature` record in the Creatures tab. Start with the in-game bestiary and use *The Witcher 3* as the primary game source. Combine compatible details from quests, the other games, the books, and supplementary works in the same record. Attribute disagreements and in-world beliefs to their sources. Check whether the saved bestiary text is complete and link a complete transcription when needed. Link to documented sightings, habitats, and contracts.
 
 ### Glossary
 

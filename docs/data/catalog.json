@@ -21,7 +21,7 @@
       "title": "The Edge of the World",
       "work": "Andrzej Sapkowski · The Last Wish",
       "group": "Books",
-      "consulted": "Consulted the saved English text of “The Edge of the World” for Torque and Filavandrel. Earlier geography notes also use the linked synopsis.",
+      "consulted": "Consulted the saved English text of “The Edge of the World” for Torque, Filavandrel, and the passage on drowner fees. Earlier geography notes also use the linked synopsis.",
       "url": "https://www.sparknotes.com/lit/the-last-wish/section9/"
     },
     {
@@ -150,7 +150,7 @@
       "work": "Prima Games · print guide",
       "group": "Reference",
       "url": "https://primagames.com/eguides/the-witcher-3-wild-hunt-the-complete-edition-eguide",
-      "consulted": "Consulted the saved guide’s character overview, quest, atlas, and bestiary sections, including Radovid, White Orchard, Missing in Action, Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, Skellige, griffins, and ghouls. Page locators use the printed page numbers."
+      "consulted": "Consulted the saved guide’s character overview, quest, atlas, and bestiary sections, including Radovid, White Orchard, Missing in Action, Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, Skellige, griffins, ghouls, and drowners. Page locators use the printed page numbers."
     },
     {
       "id": "white-orchard-reference",
@@ -207,6 +207,62 @@
       "group": "Games",
       "url": "https://books.google.com/books/about/The_World_of_the_Witcher.html?id=QWqQEAAAQBAJ",
       "consulted": "Consulted the saved English compendium, PDF page 123, on territory, nesting, and typical prey. The link identifies the edition."
+    },
+    {
+      "id": "wild-hunt-drowner-bestiary",
+      "title": "Drowners · The Witcher 3 bestiary",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://raiddex.com/en/witcher-3/bestiary/drowners",
+      "consulted": "The saved in-game lore PDF, pp. 150–151, has the start of the entry. Consulted the complete transcribed journal text at the link for anatomy, behavior, and the discussion of origins."
+    },
+    {
+      "id": "wild-hunt-drowner-brain",
+      "title": "Drowner brain · Alchemy ingredient",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://raiddex.com/en/witcher-3/items/drowner-brain",
+      "consulted": "Consulted the game-data reference for drowner brain as loot and its use in the Swallow and drowner pheromone recipes."
+    },
+    {
+      "id": "early-games-drowner-bestiaries",
+      "title": "Drowner and Drowned Dead · Earlier game bestiaries",
+      "work": "CD Projekt Red · The Witcher and The Witcher 2: Assassins of Kings",
+      "group": "Games",
+      "url": "https://witcher.fandom.com/wiki/Drowner",
+      "consulted": "Consulted the saved in-game lore collection, PDF pp. 148–150, comparing accounts of origins, the Pontar habitat, pack hunting, and the stronger drowned dead."
+    },
+    {
+      "id": "world-of-the-witcher-drowners",
+      "title": "The Beasts of the Northern Kingdoms · Drowners and the Drowned Dead",
+      "work": "Marcin Batylda / CD Projekt Red · The World of the Witcher game compendium",
+      "group": "Games",
+      "url": "https://books.google.com/books/about/The_World_of_the_Witcher.html?id=QWqQEAAAQBAJ",
+      "consulted": "Consulted the saved English compendium, PDF pp. 115 and 117, on origins, habitat, senses, and prey. The link identifies the edition."
+    },
+    {
+      "id": "white-orchard-interrogation-report",
+      "title": "Interrogation report · Amavet Fortress",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://witcher-games.fandom.com/wiki/Interrogation_Report",
+      "consulted": "Consulted the report on Kolgrim in the saved in-game lore collection, PDF pp. 1075–1076. The addendum identifies drowners as responsible for a disappearance in White Orchard."
+    },
+    {
+      "id": "muire-dyaeblen",
+      "title": "Contract: Muire D’yaeblen · Kaer Trolde",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/contract-muiredyaeblen.php",
+      "consulted": "Consulted the linked walkthrough for drowned dead in the cave and the use of drowner pheromones to mask Geralt’s scent."
+    },
+    {
+      "id": "tower-of-the-swallow",
+      "title": "The Tower of the Swallow",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/",
+      "consulted": "Consulted chapter 3 of the saved English text for Jan Cronin’s account of the dangers of the Wet Wasteland."
     },
     {
       "id": "game-terrain-pontar",
@@ -528,7 +584,8 @@
       "links": [
         "nilfgaard",
         "ard-carraigh",
-        "kerack"
+        "kerack",
+        "drowner"
       ],
       "map": [
         37,
@@ -574,7 +631,8 @@
         "orchard-brother-missing",
         "griffin",
         "noonwraith",
-        "ghoul"
+        "ghoul",
+        "drowner"
       ],
       "map": [
         54,
@@ -822,7 +880,8 @@
       ],
       "links": [
         "skellige",
-        "an-skellig"
+        "an-skellig",
+        "drowner"
       ],
       "map": [
         20.9,
@@ -1322,6 +1381,57 @@
       "links": [
         "white-orchard",
         "orchard-griffin-hunt"
+      ]
+    },
+    {
+      "id": "drowner",
+      "kind": "creature",
+      "title": "Drowner",
+      "label": "Necrophage · Waterside scavenger and ambush predator",
+      "summary": "The Witcher 3 bestiary describes a blue-green, corpse-like swimmer with scales, gills, and dorsal fins. Drowners cluster near settlements and eat scraps and carcasses. They also rush lone people and drag them underwater, sometimes leaving a victim submerged for days before feeding. They are most active at dusk and at night, especially in rain, when they may venture inland.",
+      "notes": "The first two games give versions of the belief that drowned people become drowners. The Witcher 3 treats that as folklore and uses their anatomy to argue for a distinct species. The game compendium calls them post-Conjunction creatures and adds fish, amphibians, and small game to their diet. It describes sensitivity to vibrations in water and good low-light vision, with habitats ranging from lakes and rivers to mill ponds and city sewers. Drowners often hunt in packs. The third game names vodniks, mucknixers, and drowned dead as more dangerous relatives. The second game describes drowned dead leading packs. The third game favors Igni and necrophage oil and describes poison resistance and ineffective mind magic. Drowner brains are used in Swallow and in pheromones, which Geralt uses to mask his scent on a contract near Kaer Trolde. Prima documents a nest near Olena’s Grove in Velen. A White Orchard report blames drowners for a local disappearance. In the books, “The Edge of the World” quotes an old fee for killing one, and Jan Cronin names them among the dangers of crossing the Wet Wasteland in The Tower of the Swallow.",
+      "citations": [
+        {
+          "source": "wild-hunt-drowner-bestiary",
+          "locator": "Drowners, journal text and listed weaknesses."
+        },
+        {
+          "source": "early-games-drowner-bestiaries",
+          "locator": "PDF pp. 148–150, Drowned Dead and Drowner in the first two games."
+        },
+        {
+          "source": "world-of-the-witcher-drowners",
+          "locator": "PDF pp. 115 and 117, Drowners and the Drowned Dead."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Bestiary, p. 738, the nest near Olena’s Grove and pack behavior."
+        },
+        {
+          "source": "white-orchard-interrogation-report",
+          "locator": "Addendum identifying the creatures behind the disappearance."
+        },
+        {
+          "source": "muire-dyaeblen",
+          "locator": "Drowned dead in the coastal cave and the drowner pheromone potion."
+        },
+        {
+          "source": "wild-hunt-drowner-brain",
+          "locator": "Ingredient uses, Swallow and Drowner Pheromones."
+        },
+        {
+          "source": "last-wish-edge",
+          "locator": "Fight fees read aloud from an old book, including one silver penny for a drowner."
+        },
+        {
+          "source": "tower-of-the-swallow",
+          "locator": "Chapter 3, Jan Cronin explains why his group asks for an escort."
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "velen",
+        "ard-skellig"
       ]
     },
     {

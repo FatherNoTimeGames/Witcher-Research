@@ -15,6 +15,7 @@
 - **Confirmed:** White Orchard is in Temeria under Nilfgaardian occupation in the third game’s prologue. The Novigrad entry records the free city’s local government and Radovid’s title and ambitions.
 - **Confirmed:** The Creatures tab gives creature types their own pages. The griffin’s page links its feeding lore to the in-game Gwent card, the Prima bestiary, and the White Orchard hunt.
 - **Confirmed:** White Orchard links the “Brother Missing” notice and battlefield search to its ghouls and the separate well contract.
+- **Confirmed:** Creature research starts with the in-game bestiary and uses *The Witcher 3* as the main game source. The Drowner page combines compatible accounts and records the games’ disagreement over origins.
 - **Provisional:** Fifteen places, fourteen chronology entries, twelve character profiles, seven glossary entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.

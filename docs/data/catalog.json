@@ -102,15 +102,7 @@
       "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
       "group": "Games",
       "url": "https://raiddex.com/en/witcher-3/bestiary/wraiths",
-      "consulted": "Consulted the saved in-game lore collection, PDF page 269, and the transcribed bestiary for its account of lingering spirits and its listed combat tools."
-    },
-    {
-      "id": "white-orchard-cemetery-wraith",
-      "title": "White Orchard Cemetery · Wraith encounter",
-      "work": "Gamer Guides · The Witcher 3 walkthrough",
-      "group": "Reference",
-      "url": "https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/white-orchard/activities/place-of-power-locations/",
-      "consulted": "Consulted the cemetery encounter, including its retreat at about half health and the fight inside the crypt."
+      "consulted": "Consulted the saved in-game lore collection, PDF page 269, and the transcribed bestiary for its account of lingering spirits and their vulnerabilities."
     },
     {
       "id": "old-world-schools",
@@ -262,7 +254,7 @@
       "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
       "group": "Games",
       "url": "https://witcher-games.fandom.com/wiki/Interrogation_Report",
-      "consulted": "Consulted the report on Kolgrim in the saved in-game lore collection, PDF pp. 1075–1076. The addendum identifies drowners as responsible for a disappearance in White Orchard."
+      "consulted": "Consulted the report on Kolgrim in the saved in-game lore collection, PDF pp. 1075–1076. The addendum identifies drowners as responsible for a disappearance and records Kolgrim’s trial by ordeal in the Verrieres crypt."
     },
     {
       "id": "muire-dyaeblen",
@@ -303,6 +295,14 @@
       "group": "Books",
       "url": "https://www.hachettebookgroup.com/orbit-books/excerpt-crossroads-of-ravens-by-andrzej-sapkowski/?lens=orbit",
       "consulted": "Orbit’s English excerpt. Consulted the opening account of Dagread’s 1130 move of the capital and Geralt’s hearing, where he cites the 1150 edict."
+    },
+    {
+      "id": "crossroads-of-ravens-rocamora",
+      "title": "Crossroads of Ravens · Rocamora",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "url": "https://books.google.com/books?id=O6deEQAAQBAJ&vq=Rocamora",
+      "consulted": "Consulted searchable passages from Orbit’s English ebook about the road from Spynham, Holt’s estate, and the letter naming its district. Locators use the preview’s internal page IDs."
     },
     {
       "id": "crossroads-of-ravens-empathy",
@@ -1478,20 +1478,20 @@
       "kind": "creature",
       "title": "Wraith",
       "label": "Specter · Lingering spirit",
-      "summary": "The Witcher 3 bestiary presents wraiths as spirits that remain in the world after death. A healer’s advice about settling unfinished matters reflects one belief about why the dead linger. Use Yrden to bring the wraith into solid form for silver sword strikes. The game also lists Specter Oil, Moon Dust, and Quen as useful tools.",
-      "notes": "In the cemetery north of the Mill in White Orchard, the wraith retreats into the chapel crypt at about half health. Use Aard to open the chapel door, then follow it downstairs and finish the encounter. The crypt holds the diagram for the Viper silver sword.",
+      "summary": "The Witcher 3 bestiary presents wraiths as spirits that remain in the world after death. A healer’s advice about settling unfinished matters reflects one belief about why the dead linger. Yrden makes wraiths corporeal, and the bestiary lists Specter Oil and Moon Dust among their weaknesses.",
+      "notes": "Wraiths haunt the cemetery north of the Mill in White Orchard. Prima’s guide suggests the recent war disturbed the dead there. A local report records that Kolgrim of the Viper School entered the Verrieres family crypt to cleanse it of specters as a trial by ordeal. He never returned, and the report suspects the specters killed him.",
       "citations": [
         {
           "source": "wild-hunt-wraith-bestiary",
-          "locator": "Wraiths, in-game journal and combat weaknesses."
+          "locator": "Wraiths, in-game journal and vulnerabilities."
         },
         {
-          "source": "white-orchard-cemetery-wraith",
-          "locator": "Cemetery Place of Power, the retreat and the crypt fight."
+          "source": "white-orchard-interrogation-report",
+          "locator": "Addendum, Kolgrim’s trial by ordeal in the Verrieres crypt."
         },
         {
           "source": "prima-atlas",
-          "locator": "Scavenger Hunt: Viper School Gear, p. 577, Aard on the door and the diagram in the crypt."
+          "locator": "Atlas, p. 623, Fields of White Orchard and Cemetery."
         }
       ],
       "links": [
@@ -1846,6 +1846,39 @@
           27
         ],
         "zoom": 1.55
+      }
+    },
+    {
+      "id": "preston-holt",
+      "kind": "character",
+      "title": "Preston Holt",
+      "label": "Witcher · Rocamora",
+      "summary": "An experienced witcher who takes Geralt under his wing in Crossroads of Ravens. Holt lives and trains Geralt at Rocamora, his palisaded estate in the Ban Fillim district of Kaedwen.",
+      "notes": "The route from Spynham heads south on the king’s highway, with Belvoir west of their route. A letter dated 6 August 1229 post Resurrectionem names Ban Fillim as Rocamora’s district. These clues establish a district and route. A map point would require reconstructing their positions. No mention was found in Sapkowski’s other eight books or in the game texts consulted.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Orbit’s introduction names Holt as Geralt’s mentor."
+        },
+        {
+          "source": "crossroads-of-ravens-rocamora",
+          "locator": "PT40–42, the road from Spynham and the estate. PT97, the letter addressed to Holt at Rocamora in the Ban Fillim district."
+        }
+      ],
+      "links": [
+        "geralt-of-rivia",
+        "kaer-morhen"
+      ],
+      "portrait": {
+        "url": "https://static.wixstatic.com/media/f67bcc_d56980a796144020a81a06293efc3607~mv2.webp",
+        "source": "https://static.wixstatic.com/media/f67bcc_d56980a796144020a81a06293efc3607~mv2.webp",
+        "credit": "The Literary Journey · unofficial illustration",
+        "alt": "Unofficial illustration of Preston Holt with white hair and a beard",
+        "position": [
+          65,
+          21
+        ],
+        "zoom": 1.8
       }
     },
     {

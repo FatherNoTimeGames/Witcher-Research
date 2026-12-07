@@ -16,7 +16,7 @@
 - **Confirmed:** The Creatures tab gives creature types their own pages. The griffin’s page links its feeding lore to the in-game Gwent card, the Prima bestiary, and the White Orchard hunt.
 - **Confirmed:** White Orchard links the “Brother Missing” notice and battlefield search to its ghouls and the separate well contract.
 - **Confirmed:** Creature research starts with the in-game bestiary and uses *The Witcher 3* as the main game source. The Drowner page combines compatible accounts and records the games’ disagreement over origins.
-- **Confirmed:** The Wraith page records White Orchard cemetery’s haunting and its connection to Kolgrim’s trial by ordeal. The research method limits individual encounter coverage to details that establish lore.
+- **Confirmed:** The Wraith page records White Orchard cemetery’s haunting, Kolgrim’s trial by ordeal, and his letter about the recovered Viper School diagrams. The research method limits individual encounter coverage to details that establish lore.
 - **Confirmed:** Preston Holt’s profile records Rocamora’s address and the road clues in *Crossroads of Ravens*. An exact map position remains open.
 - **Provisional:** Fifteen places, fourteen chronology entries, thirteen character profiles, seven glossary entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?

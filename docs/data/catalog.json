@@ -257,6 +257,14 @@
       "consulted": "Consulted the report on Kolgrim in the saved in-game lore collection, PDF pp. 1075–1076. The addendum identifies drowners as responsible for a disappearance and records Kolgrim’s trial by ordeal in the Verrieres crypt."
     },
     {
+      "id": "kolgrim-viper-letter",
+      "title": "Letter from witcher Kolgrim of the Viper School",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://witcher.fandom.com/wiki/Letter_from_witcher_Kolgrim_of_the_Viper_School",
+      "consulted": "Consulted the saved in-game lore collection, PDF page 1113. Kolgrim writes to Viper master Ivar Evil-Eye about the recovered school diagrams, his arrest, and the trial by ordeal."
+    },
+    {
       "id": "muire-dyaeblen",
       "title": "Contract: Muire D’yaeblen · Kaer Trolde",
       "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
@@ -1479,7 +1487,7 @@
       "title": "Wraith",
       "label": "Specter · Lingering spirit",
       "summary": "The Witcher 3 bestiary presents wraiths as spirits that remain in the world after death. A healer’s advice about settling unfinished matters reflects one belief about why the dead linger. Yrden makes wraiths corporeal, and the bestiary lists Specter Oil and Moon Dust among their weaknesses.",
-      "notes": "Wraiths haunt the cemetery north of the Mill in White Orchard. Prima’s guide suggests the recent war disturbed the dead there. A local report records that Kolgrim of the Viper School entered the Verrieres family crypt to cleanse it of specters as a trial by ordeal. He never returned, and the report suspects the specters killed him.",
+      "notes": "Wraiths haunt the cemetery north of the Mill in White Orchard. Prima’s guide suggests the recent war disturbed the dead there. A local report records that Kolgrim of the Viper School entered the Verrieres family crypt to cleanse it of specters as a trial by ordeal. He never returned, and the report suspects the specters killed him. In a letter found in the crypt, Kolgrim tells Viper master Ivar Evil-Eye he recovered the school’s old gear diagrams and that one was confiscated during his arrest. These papers provide the backstory for Scavenger Hunt: Viper School Gear.",
       "citations": [
         {
           "source": "wild-hunt-wraith-bestiary",
@@ -1490,8 +1498,12 @@
           "locator": "Addendum, Kolgrim’s trial by ordeal in the Verrieres crypt."
         },
         {
+          "source": "kolgrim-viper-letter",
+          "locator": "Kolgrim to Ivar Evil-Eye, on the Viper diagrams and his ordeal."
+        },
+        {
           "source": "prima-atlas",
-          "locator": "Atlas, p. 623, Fields of White Orchard and Cemetery."
+          "locator": "Atlas, p. 623, White Orchard Cemetery. Viper School Gear, p. 577, letter and diagram in the crypt."
         }
       ],
       "links": [

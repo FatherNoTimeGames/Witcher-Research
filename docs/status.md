@@ -19,6 +19,7 @@
 - **Confirmed:** The Wraith page records White Orchard cemetery’s haunting, Kolgrim’s trial by ordeal, and his letter about the recovered Viper School diagrams. The research method limits individual encounter coverage to details that establish lore.
 - **Confirmed:** Preston Holt’s profile records Rocamora’s address and the road clues in *Crossroads of Ravens*. An exact map position remains open.
 - **Confirmed:** The School of the Viper entry compares the games’ account of Letho and Kolgrim with the official profile and *GWENT* lore about Gorthur Gvaed and Ivar Evil-Eye. Holt’s medallion is recorded as a book detail and his affiliation remains open.
+- **Confirmed:** The school roster compares the different training sites in the books and games, using Holt’s Kaer Morhen training and viper medallion as a book example.
 - **Provisional:** Fifteen places, fourteen chronology entries, thirteen character profiles, seven glossary entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.

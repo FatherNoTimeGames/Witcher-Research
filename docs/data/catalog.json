@@ -17,6 +17,14 @@
       "url": "https://www.sparknotes.com/lit/the-last-wish/section1/"
     },
     {
+      "id": "last-wish-voice-of-reason",
+      "title": "The Voice of Reason · Part 4",
+      "work": "Andrzej Sapkowski · The Last Wish · English translation by Danusia Stok",
+      "group": "Books",
+      "consulted": "Consulted the saved English edition, Geralt’s account to Iola of his upbringing, training, and earning the Wolf medallion before going on the Path. The link identifies the series editions.",
+      "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
+    },
+    {
       "id": "last-wish-edge",
       "title": "The Edge of the World",
       "work": "Andrzej Sapkowski · The Last Wish",
@@ -151,6 +159,14 @@
       "group": "Games",
       "consulted": "Publisher preview, printed pages 10–13. The chapter presents an in-world narrator and quotes competing writers.",
       "url": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/525390-sample.pdf"
+    },
+    {
+      "id": "world-of-the-witcher-training",
+      "title": "The Witchers · Kaer Morhen and training",
+      "work": "Marcin Batylda / CD Projekt Red · The World of the Witcher game compendium",
+      "group": "Games",
+      "consulted": "Consulted the saved English compendium, PDF pp. 59 and 65, for Vesemir’s account of recruitment and training and the quoted account of several training centers. The link identifies the edition.",
+      "url": "https://books.google.com/books/about/The_World_of_the_Witcher.html?id=QWqQEAAAQBAJ"
     },
     {
       "id": "prima-atlas",
@@ -354,11 +370,27 @@
     },
     {
       "id": "crossroads-holt-medallion",
-      "title": "Crossroads of Ravens · Holt’s medallion",
+      "title": "Crossroads of Ravens · Holt’s training and medallion",
       "work": "Andrzej Sapkowski · English translation by David French",
       "group": "Books",
       "url": "https://books.google.com/books?id=O6deEQAAQBAJ&pg=PT47&vq=viper",
-      "consulted": "Consulted the description of the viper-headed medallion in Orbit’s searchable English ebook preview, PT47. The passage does not name a school."
+      "consulted": "Consulted Orbit’s searchable English ebook preview, PT43 and PT47–48, for Holt’s memories of Kaer Morhen and his viper-headed medallion. The passage leaves his school affiliation open."
+    },
+    {
+      "id": "crossroads-training-sites",
+      "title": "Crossroads of Ravens · Other mutation sites",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "url": "https://books.google.com/books?id=O6deEQAAQBAJ&pg=PT148&vq=Beann%20Grudd",
+      "consulted": "Consulted Orbit’s searchable ebook preview, PT148 and PT199, for in-world accounts which name Beann Grudd and Mirabel alongside Kaer Morhen."
+    },
+    {
+      "id": "sapkowski-schools-ama",
+      "title": "Andrzej Sapkowski AMA · Witcher schools and medallions",
+      "work": "Andrzej Sapkowski · r/Fantasy, September 30, 2025",
+      "group": "Reference",
+      "url": "https://www.reddit.com/r/Fantasy/comments/1nuhirk/asynchronous_ama_andrzej_sapkowski_answers/",
+      "consulted": "Consulted the author’s answer about the Wolf school line in The Last Wish, why he did not develop it, and the open question of what medallions mean."
     },
     {
       "id": "crossroads-of-ravens-empathy",
@@ -552,7 +584,8 @@
       ],
       "links": [
         "wolf-school",
-        "ard-carraigh"
+        "ard-carraigh",
+        "witcher-school-roster"
       ],
       "map": [
         78,
@@ -1635,16 +1668,16 @@
       "kind": "school",
       "title": "School of the Wolf",
       "label": "Witcher school",
-      "summary": "Kaer Morhen is associated with the Wolf school. The official Old World announcement also names Wolf among its selectable schools.",
-      "notes": "Keep evidence for the stronghold, the association, and the school’s training practices distinct. The five-school tabletop lineup has its own scope.",
+      "summary": "The game compendium identifies Kaer Morhen as the Wolf School’s headquarters and describes its recruitment, training and mutations. In The Last Wish, Geralt recalls earning the Wolf medallion before leaving Kaer Morhen for the Path.",
+      "notes": "The school roster compares what the novels and games establish about schools, training sites and medallions.",
       "citations": [
         {
-          "source": "continent-geography",
-          "locator": "Kaer Morhen association"
+          "source": "world-of-the-witcher-training",
+          "locator": "PDF pp. 59 and 65, Wolf School training and Kaer Morhen."
         },
         {
-          "source": "old-world-schools",
-          "locator": "School roster"
+          "source": "last-wish-voice-of-reason",
+          "locator": "Part 4, Geralt recalls earning the Wolf medallion."
         }
       ],
       "links": [
@@ -1706,9 +1739,33 @@
       "kind": "school",
       "title": "Witcher school roster",
       "label": "Comparative index",
-      "summary": "The Old World announcement names Wolf, Viper, Cat, Bear and Griffin in its base lineup. The roster provides a starting point for researching each school.",
-      "notes": "This entry records what that announcement says. Individual schools need work-by-work evidence for their locations, members, training, and conduct.",
+      "summary": "Kaer Morhen was one of several witcher training sites. The game compendium identifies it as the Wolf School’s home, and GWENT depicts Viper adepts beginning their training at Gorthur Gvaed. A recruit’s affiliation generally follows where and by whom they are trained. The sources leave open how new recruits arrived at each school in every case.",
+      "notes": "Crossroads of Ravens mentions Beann Grudd and Mirabel as other mutation sites. Holt recalls training at Kaer Morhen and wears a viper-shaped medallion. The Last Wish associates Geralt’s wolf medallion with a school, and Sapkowski said in 2025 that he chose to leave the idea undeveloped and might clarify the medallions in future books. The Old World tabletop game names Wolf, Viper, Cat, Bear and Griffin in its base lineup.",
       "citations": [
+        {
+          "source": "world-of-the-witcher-training",
+          "locator": "PDF pp. 59 and 65, Wolf training and other centers."
+        },
+        {
+          "source": "gwent-viper-way-of-the-witcher",
+          "locator": "Viper Witcher Adept, the student’s arrival and training at Gorthur Gvaed."
+        },
+        {
+          "source": "crossroads-training-sites",
+          "locator": "PT148 and PT199, Beann Grudd and Mirabel."
+        },
+        {
+          "source": "crossroads-holt-medallion",
+          "locator": "PT43 and PT47–48, Holt’s Kaer Morhen memories and viper medallion."
+        },
+        {
+          "source": "last-wish-voice-of-reason",
+          "locator": "Part 4, the association between Geralt’s medallion and the Wolf school."
+        },
+        {
+          "source": "sapkowski-schools-ama",
+          "locator": "Answer to u/CranEXE about schools and medallions."
+        },
         {
           "source": "old-world-schools",
           "locator": "Base lineup and training premise"
@@ -1716,7 +1773,9 @@
       ],
       "links": [
         "wolf-school",
-        "viper-school"
+        "viper-school",
+        "kaer-morhen",
+        "preston-holt"
       ]
     },
     {
@@ -1979,7 +2038,7 @@
         },
         {
           "source": "crossroads-holt-medallion",
-          "locator": "PT47, the fanged viper medallion."
+          "locator": "PT43 and PT47–48, Holt recalls training at Kaer Morhen and is shown wearing a fanged viper medallion."
         }
       ],
       "links": [

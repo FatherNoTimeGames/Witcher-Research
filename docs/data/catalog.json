@@ -310,7 +310,7 @@
       "work": "CD Projekt Red · GWENT: The Witcher Card Game",
       "group": "Games",
       "url": "https://www.playgwent.com/en/updates/way-of-the-witcher/card-reveals",
-      "consulted": "Consulted the card flavor text for Gorthur Gvaed, the Viper Witcher Adept, and the Viper Witcher Mentor."
+      "consulted": "Consulted the card flavor text for Gorthur Gvaed, Viper Witcher, Viper Witcher Adept, Viper Witcher Mentor, and Warritt the All-Seeing."
     },
     {
       "id": "gwent-ivar-reward-tree",
@@ -318,7 +318,31 @@
       "work": "CD Projekt Red · GWENT: The Witcher Card Game",
       "group": "Games",
       "url": "https://gwent.fandom.com/wiki/Reward_trees_entries/2020:_Year_of_the_Wererat#Ivar_Evil-Eye",
-      "consulted": "Consulted the transcribed Ivar Evil-Eye scrolls for his founding goal, further mutations, and visions of the Hunt across worlds."
+      "consulted": "Consulted the transcribed Ivar Evil-Eye scrolls for his founding goal and visions. His reward chest describes the stronghold, the Usurper’s army, and the survivors’ story about the moat."
+    },
+    {
+      "id": "tabletop-manticore-founding",
+      "title": "The Manticore School · The Founding",
+      "work": "R. Talsorian Games / CD Projekt Red · The Witcher TRPG",
+      "group": "Tabletop",
+      "url": "https://rtalsoriangames.com/wp-content/uploads/2021/12/RTG-WI-ManticoreSchoolv1.02.pdf#page=2",
+      "consulted": "Consulted page 2 of the licensed tabletop supplement. It names Haern Caduch as the point of departure and describes Iwan’s split from Ivar’s group in the Tir Tochair Mountains."
+    },
+    {
+      "id": "viper-school-history-reference",
+      "title": "School of the Viper · History and reward scrolls",
+      "work": "The Witcher Wiki · Viper School reference",
+      "group": "Reference",
+      "url": "https://witcher.fandom.com/wiki/School_of_the_Viper",
+      "consulted": "Consulted the secondary account of the Usurper’s demand for submission and its transcription of the Season of the Viper scrolls on the keep’s secrecy and imperial pressure."
+    },
+    {
+      "id": "warritt-reference",
+      "title": "Warritt the All-Seeing · Character reference",
+      "work": "The Witcher Wiki · GWENT character reference",
+      "group": "Reference",
+      "url": "https://witcher.fandom.com/wiki/Warritt",
+      "consulted": "Consulted the secondary account of Warritt’s blindness and how his modified Supirre Sign worked. The official card separately credits him with adapting the Sign."
     },
     {
       "id": "muire-dyaeblen",
@@ -1690,8 +1714,8 @@
       "kind": "school",
       "title": "School of the Viper",
       "label": "Witcher school · Tir Tochair",
-      "summary": "Kolgrim’s letter in The Witcher 3 names Ivar Evil-Eye as the Viper master and describes recovering the school’s old diagrams. CD Projekt Red’s school profile places the Vipers at Gorthur Gvaed in the Tir Tochair mountains. It describes an order that studied the Wild Hunt to find a way to defeat it. GWENT credits Ivar with founding the school and attributes his visions of the Hunt across worlds to further mutations.",
-      "notes": "The official profile describes rapid sword strikes, specialized blade oils, and a willingness to take contracts against people. GWENT depicts an especially harsh training rite in which an adept raises a pet and is later ordered to kill it. The White Orchard Serpentine swords and the venomous blades and poison-resistant armor in Hearts of Stone illustrate the school’s equipment. In The Witcher 2, Letho says the southern schools fell into ruin and that Emhyr promised to rebuild his order in return for killing northern rulers. Auckes and Serrit joined Letho in the operation. Letho believed two other Vipers might still be on the Path. The Witcher 3 describes Letho being hunted if he survived the second game. In Crossroads of Ravens, Preston Holt wears a viper-headed medallion. The description establishes the emblem and leaves his school affiliation open.",
+      "summary": "Kolgrim’s letter in The Witcher 3 names Ivar Evil-Eye as the Viper master and describes recovering the school’s old diagrams. CD Projekt Red places the keep of Gorthur Gvaed in the Tir Tochair mountains. GWENT credits Ivar with founding the school to defeat the Wild Hunt. Further mutations gave him visions of the riders across worlds. In the licensed tabletop account, Ivar left the Bears at Haern Caduch after a falling-out with Arnaghad. Iwan went with him, then split off in Tir Tochair over Ivar’s aims. His group founded the School of the Manticore.",
+      "notes": "The Season of the Viper scrolls say the keep’s location was a secret and that outsiders knew it lay south of the Yaruga. Ivar’s GWENT reward chest describes a tower wrapped with a spiral and a deep moat with a notorious stench. Survivors joked that the smell led the Usurper’s army to the keep. A secondary account traces the attack to the Vipers’ refusal to submit. Letho says the southern schools fell into ruin and witchers were barred from most cities. Later, Emhyr promised to rebuild the order in exchange for the kingslayings, and Auckes and Serrit joined Letho. Letho believed two other Vipers might still be on the Path. If he survives the second game, the third depicts him being hunted by his former employer. GWENT describes twin blades called fangs, specialized alchemists, and a harsh rite in which adepts raise a pet and are later ordered to kill it. It also credits Warritt the All-Seeing with adapting Supirre. His character reference describes him as blind and compares the effect to echolocation. The official profile describes rapid strikes, potent blade oils, and contracts against people. The White Orchard Serpentine swords and the venomous blades and poison-resistant armor in Hearts of Stone illustrate the school’s gear. In Crossroads of Ravens, Holt’s viper-headed medallion leaves his school affiliation open.",
       "citations": [
         {
           "source": "kolgrim-viper-letter",
@@ -1711,11 +1735,23 @@
         },
         {
           "source": "gwent-ivar-reward-tree",
-          "locator": "Ivar Evil-Eye, scrolls 1–4, the school’s founding and Ivar’s visions."
+          "locator": "Ivar Evil-Eye, scrolls 1–4 and reward chest, the founding, Ivar’s visions, and the siege story."
         },
         {
           "source": "gwent-viper-way-of-the-witcher",
-          "locator": "Gorthur Gvaed, Viper Witcher Adept, and Viper Witcher Mentor flavor text."
+          "locator": "Gorthur Gvaed, Viper Witcher, Viper Witcher Adept, and Warritt the All-Seeing card text."
+        },
+        {
+          "source": "tabletop-manticore-founding",
+          "locator": "Page 2, The Founding, Ivar and Iwan’s departure from Haern Caduch and later split."
+        },
+        {
+          "source": "viper-school-history-reference",
+          "locator": "History, the Usurper’s demand and the fall of Gorthur Gvaed. Season of the Viper scrolls, the location south of the Yaruga."
+        },
+        {
+          "source": "warritt-reference",
+          "locator": "Warritt’s blindness and his adaptation of Supirre."
         },
         {
           "source": "prima-atlas",

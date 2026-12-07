@@ -16,6 +16,7 @@
 - **Confirmed:** The Creatures tab gives creature types their own pages. The griffin’s page links its feeding lore to the in-game Gwent card, the Prima bestiary, and the White Orchard hunt.
 - **Confirmed:** White Orchard links the “Brother Missing” notice and battlefield search to its ghouls and the separate well contract.
 - **Confirmed:** Creature research starts with the in-game bestiary and uses *The Witcher 3* as the main game source. The Drowner page combines compatible accounts and records the games’ disagreement over origins.
+- **Confirmed:** The Wraith page links to White Orchard and records the cemetery fight and its continuation in the chapel crypt.
 - **Provisional:** Fifteen places, fourteen chronology entries, twelve character profiles, seven glossary entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.

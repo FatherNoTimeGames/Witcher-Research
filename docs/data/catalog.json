@@ -97,6 +97,22 @@
       "url": "https://witcher.fandom.com/wiki/Brother_Missing"
     },
     {
+      "id": "wild-hunt-wraith-bestiary",
+      "title": "Wraiths · The Witcher 3 bestiary",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://raiddex.com/en/witcher-3/bestiary/wraiths",
+      "consulted": "Consulted the saved in-game lore collection, PDF page 269, and the transcribed bestiary for its account of lingering spirits and its listed combat tools."
+    },
+    {
+      "id": "white-orchard-cemetery-wraith",
+      "title": "White Orchard Cemetery · Wraith encounter",
+      "work": "Gamer Guides · The Witcher 3 walkthrough",
+      "group": "Reference",
+      "url": "https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/white-orchard/activities/place-of-power-locations/",
+      "consulted": "Consulted the cemetery encounter, including its retreat at about half health and the fight inside the crypt."
+    },
+    {
       "id": "old-world-schools",
       "title": "The Witcher: Old World — announcement",
       "work": "CD Projekt Red · GO ON BOARD",
@@ -632,7 +648,8 @@
         "griffin",
         "noonwraith",
         "ghoul",
-        "drowner"
+        "drowner",
+        "wraith"
       ],
       "map": [
         54,
@@ -1457,6 +1474,32 @@
       ]
     },
     {
+      "id": "wraith",
+      "kind": "creature",
+      "title": "Wraith",
+      "label": "Specter · Lingering spirit",
+      "summary": "The Witcher 3 bestiary presents wraiths as spirits that remain in the world after death. A healer’s advice about settling unfinished matters reflects one belief about why the dead linger. Use Yrden to bring the wraith into solid form for silver sword strikes. The game also lists Specter Oil, Moon Dust, and Quen as useful tools.",
+      "notes": "In the cemetery north of the Mill in White Orchard, the wraith retreats into the chapel crypt at about half health. Use Aard to open the chapel door, then follow it downstairs and finish the encounter. The crypt holds the diagram for the Viper silver sword.",
+      "citations": [
+        {
+          "source": "wild-hunt-wraith-bestiary",
+          "locator": "Wraiths, in-game journal and combat weaknesses."
+        },
+        {
+          "source": "white-orchard-cemetery-wraith",
+          "locator": "Cemetery Place of Power, the retreat and the crypt fight."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Scavenger Hunt: Viper School Gear, p. 577, Aard on the door and the diagram in the crypt."
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "noonwraith"
+      ]
+    },
+    {
       "id": "noonwraith",
       "kind": "creature",
       "title": "Noonwraith",
@@ -1471,7 +1514,8 @@
       ],
       "links": [
         "white-orchard",
-        "orchard-well-contract"
+        "orchard-well-contract",
+        "wraith"
       ]
     },
     {

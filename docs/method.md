@@ -2,7 +2,7 @@
 
 ## Scope
 
-Study the geography, history, peoples and daily life of the Continent alongside its factions, creatures, and witcher schools. Sapkowski’s books and CD Projekt Red’s three video games form the core. The tabletop game and scholarship can provide explicitly attributed supplementary material. The atlas uses source filters because claims can apply to one work or continuity.
+Study the geography, history, peoples and daily life of the Continent alongside its factions, creatures, and witcher schools. Sapkowski’s books and CD Projekt Red’s three video games form the core. Tabletop publications and scholarship can provide explicitly attributed supplementary material. The atlas uses source filters because claims can apply to one work or continuity.
 
 Starter coverage draws from the first two short-story collections, selected passages and the publisher’s premise for *Blood of Elves*, and game materials including the history chapter of *The World of the Witcher*. Add other material in scoped research passes as reading progresses.
 
@@ -15,6 +15,12 @@ Record each research discussion in the same pass. Update the entry that best fit
 The source register gives the work, corpus, link, and what was consulted. A short story or quest cited through a synopsis or walkthrough is labeled as such. For in-world testimony, attribute the statement to the character or document making it. Preserve conflicting versions in the notes and cite each one. Add a locator such as a chapter, scene, bestiary entry, or quest stage so another reader can check the claim.
 
 Record individual game encounters when they establish lore, such as a creature’s habitat, a local custom, a character’s history, or the history of a place. Keep walkthrough steps in chat.
+
+### Tabletop RPG
+
+R. Talsorian Games published *The Witcher Role-Playing Game* under a development agreement with CD Projekt Red. The publisher describes working directly with CD Projekt Red on lore for *A Witcher’s Journal* and *The Manticore School*, and on keeping the tabletop and video-game settings aligned. See the [joint announcement](https://rtalsoriangames.com/2015/08/02/r-talsorian-games-and-cd-projekt-red-announce-the-witcher-role-playing-game/), the [Manticore release notes](https://rtalsoriangames.com/2021/12/09/witcher-watch-the-sting-of-the-manticore/), and the [2023 publisher update](https://rtalsoriangames.com/2023/08/21/gen-con-2023-update-witcher-cyberpunk-red-and-more/).
+
+Cite the tabletop book or supplement and its page for lore it establishes. Use the `Tabletop` source group and attribute details such as the date of the Day of Fire to the work that gives them. Give book and video-game evidence its own citations when those works cover the same topic.
 
 ### Characters
 

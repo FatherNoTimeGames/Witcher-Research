@@ -265,6 +265,46 @@
       "consulted": "Consulted the saved in-game lore collection, PDF page 1113. Kolgrim writes to Viper master Ivar Evil-Eye about the recovered school diagrams, his arrest, and the trial by ordeal."
     },
     {
+      "id": "wild-hunt-letho-journal",
+      "title": "Letho · The Witcher 3 journal",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://www.gamerguides.com/the-witcher-3-wild-hunt/database/characters/secondary-characters/letho/",
+      "consulted": "Consulted the saved in-game lore collection, PDF pp. 448–450. The linked transcription covers his Viper affiliation and why he is in hiding in the third game if he survived Loc Muinne."
+    },
+    {
+      "id": "witcher-2-viper-epilogue",
+      "title": "Meeting Letho · The Witcher 2 epilogue",
+      "work": "CD Projekt Red · The Witcher 2: Assassins of Kings",
+      "group": "Games",
+      "url": "https://laurelnose.github.io/epilogue/",
+      "consulted": "Consulted the game dialogue as transcribed by Laurelnose. Letho tells Geralt about the southern schools, Emhyr’s offer, his fellow Vipers, and the purpose of the mission."
+    },
+    {
+      "id": "viper-school-cdpr",
+      "title": "Viper · Witcher School Quiz profile",
+      "work": "CD Projekt Red · The Witcher official website",
+      "group": "Games",
+      "url": "https://www.thewitcher.com/en/school-quiz/9f9a8dc4-901a-4f5b-8422-191d1ce1f335",
+      "consulted": "Consulted the official school profile for Gorthur Gvaed, Tir Tochair, the Wild Hunt, contracts, rapid attacks, and blade oils. This is supplementary setting material."
+    },
+    {
+      "id": "gwent-viper-way-of-the-witcher",
+      "title": "Way of the Witcher · Viper cards",
+      "work": "CD Projekt Red · GWENT: The Witcher Card Game",
+      "group": "Games",
+      "url": "https://www.playgwent.com/en/updates/way-of-the-witcher/card-reveals",
+      "consulted": "Consulted the card flavor text for Gorthur Gvaed, the Viper Witcher Adept, and the Viper Witcher Mentor."
+    },
+    {
+      "id": "gwent-ivar-reward-tree",
+      "title": "Ivar Evil-Eye · GWENT reward tree",
+      "work": "CD Projekt Red · GWENT: The Witcher Card Game",
+      "group": "Games",
+      "url": "https://gwent.fandom.com/wiki/Reward_trees_entries/2020:_Year_of_the_Wererat#Ivar_Evil-Eye",
+      "consulted": "Consulted the transcribed Ivar Evil-Eye scrolls for his founding goal, further mutations, and visions of the Hunt across worlds."
+    },
+    {
       "id": "muire-dyaeblen",
       "title": "Contract: Muire D’yaeblen · Kaer Trolde",
       "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
@@ -311,6 +351,14 @@
       "group": "Books",
       "url": "https://books.google.com/books?id=O6deEQAAQBAJ&vq=Rocamora",
       "consulted": "Consulted searchable passages from Orbit’s English ebook about the road from Spynham, Holt’s estate, and the letter naming its district. Locators use the preview’s internal page IDs."
+    },
+    {
+      "id": "crossroads-holt-medallion",
+      "title": "Crossroads of Ravens · Holt’s medallion",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "url": "https://books.google.com/books?id=O6deEQAAQBAJ&pg=PT47&vq=viper",
+      "consulted": "Consulted the description of the viper-headed medallion in Orbit’s searchable English ebook preview, PT47. The passage does not name a school."
     },
     {
       "id": "crossroads-of-ravens-empathy",
@@ -657,7 +705,8 @@
         "noonwraith",
         "ghoul",
         "drowner",
-        "wraith"
+        "wraith",
+        "viper-school"
       ],
       "map": [
         54,
@@ -1508,7 +1557,8 @@
       ],
       "links": [
         "white-orchard",
-        "noonwraith"
+        "noonwraith",
+        "viper-school"
       ]
     },
     {
@@ -1576,7 +1626,8 @@
         "cintra",
         "fall-of-cintra",
         "white-orchard",
-        "orchard-griffin-hunt"
+        "orchard-griffin-hunt",
+        "viper-school"
       ]
     },
     {
@@ -1602,6 +1653,55 @@
       ]
     },
     {
+      "id": "viper-school",
+      "kind": "school",
+      "title": "School of the Viper",
+      "label": "Witcher school · Tir Tochair",
+      "summary": "Kolgrim’s letter in The Witcher 3 names Ivar Evil-Eye as the Viper master and describes recovering the school’s old diagrams. CD Projekt Red’s school profile places the Vipers at Gorthur Gvaed in the Tir Tochair mountains. It describes an order that studied the Wild Hunt to find a way to defeat it. GWENT credits Ivar with founding the school and attributes his visions of the Hunt across worlds to further mutations.",
+      "notes": "The official profile describes rapid sword strikes, specialized blade oils, and a willingness to take contracts against people. GWENT depicts an especially harsh training rite in which an adept raises a pet and is later ordered to kill it. The White Orchard Serpentine swords and the venomous blades and poison-resistant armor in Hearts of Stone illustrate the school’s equipment. In The Witcher 2, Letho says the southern schools fell into ruin and that Emhyr promised to rebuild his order in return for killing northern rulers. Auckes and Serrit joined Letho in the operation. Letho believed two other Vipers might still be on the Path. The Witcher 3 describes Letho being hunted if he survived the second game. In Crossroads of Ravens, Preston Holt wears a viper-headed medallion. The description establishes the emblem and leaves his school affiliation open.",
+      "citations": [
+        {
+          "source": "kolgrim-viper-letter",
+          "locator": "PDF p. 1113, the addressee and recovered school diagrams."
+        },
+        {
+          "source": "wild-hunt-letho-journal",
+          "locator": "PDF pp. 448–450, Letho’s affiliation and his former employer’s pursuit."
+        },
+        {
+          "source": "witcher-2-viper-epilogue",
+          "locator": "Meeting Letho at Loc Muinne, the emperor’s promise and what became of the southern witchers."
+        },
+        {
+          "source": "viper-school-cdpr",
+          "locator": "Viper profile, the stronghold, purpose, work, and fighting style."
+        },
+        {
+          "source": "gwent-ivar-reward-tree",
+          "locator": "Ivar Evil-Eye, scrolls 1–4, the school’s founding and Ivar’s visions."
+        },
+        {
+          "source": "gwent-viper-way-of-the-witcher",
+          "locator": "Gorthur Gvaed, Viper Witcher Adept, and Viper Witcher Mentor flavor text."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Viper School Gear, printed pp. 577–578, and the Hearts of Stone armor and blades."
+        },
+        {
+          "source": "crossroads-holt-medallion",
+          "locator": "PT47, the medallion depicted as a fanged viper’s head."
+        }
+      ],
+      "links": [
+        "witcher-school-roster",
+        "white-orchard",
+        "wraith",
+        "nilfgaard",
+        "preston-holt"
+      ]
+    },
+    {
       "id": "witcher-school-roster",
       "kind": "school",
       "title": "Witcher school roster",
@@ -1615,7 +1715,8 @@
         }
       ],
       "links": [
-        "wolf-school"
+        "wolf-school",
+        "viper-school"
       ]
     },
     {
@@ -1875,6 +1976,10 @@
         {
           "source": "crossroads-of-ravens-rocamora",
           "locator": "PT40–42, the road from Spynham and the estate. PT97, the letter addressed to Holt at Rocamora in the Ban Fillim district."
+        },
+        {
+          "source": "crossroads-holt-medallion",
+          "locator": "PT47, the fanged viper medallion."
         }
       ],
       "links": [

@@ -9,10 +9,12 @@ const views = {
   timeline: { title: 'Timeline', description: 'Explore events from the books and games by period.', detail: 'event-detail' },
   characters: { title: 'Characters', description: 'Look up people and other named individuals by their ties to places, events, and groups.', detail: 'character-detail' },
   guide: { title: 'Field guide', description: 'Read about creatures, peoples, factions, and witcher schools.', detail: 'guide-detail' },
+  glossary: { title: 'Glossary', description: 'Look up Elder Speech, calendar terms, and names used in the atlas.', detail: 'term-detail' },
   sources: { title: 'Sources', description: 'See which works support the records and what was consulted.', detail: 'source-detail' },
 };
 const groups = {
   characters: { character: '' },
+  glossary: { 'elder-speech': 'Elder Speech', general: 'General terms' },
   timeline: {
     earlier: 'Earlier history',
     stories: 'The short stories',
@@ -27,6 +29,7 @@ const groups = {
   },
 };
 const sourceLabels = { Books: 'Books', Games: 'Video games', Tabletop: 'Tabletop', Reference: 'Reference works' };
+const reciprocalKinds = new Set(['character', 'term']);
 let catalog;
 let recordsById;
 let sourcesById;
@@ -49,6 +52,7 @@ function recordView(kind) {
   if (kind === 'place') return 'atlas';
   if (kind === 'event') return 'timeline';
   if (kind === 'character') return 'characters';
+  if (kind === 'term') return 'glossary';
   return 'guide';
 }
 
@@ -56,7 +60,7 @@ function indexRelatedRecords(records) {
   const index = new Map(Array.from(records, ([id, record]) => [id, new Set(record.links)]));
   for (const record of records.values()) {
     for (const id of record.links) {
-      if (record.kind === 'character' || records.get(id)?.kind === 'character') index.get(id)?.add(record.id);
+      if (reciprocalKinds.has(record.kind) || reciprocalKinds.has(records.get(id)?.kind)) index.get(id)?.add(record.id);
     }
   }
   return index;
@@ -144,12 +148,13 @@ function renderRecord(target, record) {
   })));
   const related = Array.from(relatedById.get(record.id), (id) => recordsById.get(id));
   appendLinks(target, 'Characters', related.filter(({ kind }) => kind === 'character').map(relatedLink));
-  if (record.kind === 'character') {
+  appendLinks(target, 'Glossary', related.filter(({ kind }) => kind === 'term').map(relatedLink));
+  if (reciprocalKinds.has(record.kind)) {
     for (const [view, heading] of [['atlas', 'Places'], ['timeline', 'Timeline events'], ['guide', 'Field guide']]) {
       appendLinks(target, heading, related.filter(({ kind }) => recordView(kind) === view).map(relatedLink));
     }
   } else {
-    appendLinks(target, 'Related records', related.filter(({ kind }) => kind !== 'character').map(relatedLink));
+    appendLinks(target, 'Related records', related.filter(({ kind }) => !reciprocalKinds.has(kind)).map(relatedLink));
   }
 }
 
@@ -172,6 +177,7 @@ function renderSource(target, source) {
 function groupFor(view, item) {
   if (view === 'timeline') return item.period;
   if (view === 'sources') return item.group;
+  if (view === 'glossary') return item.section;
   return item.kind;
 }
 

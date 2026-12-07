@@ -5,10 +5,11 @@ import { runInNewContext } from 'node:vm';
 const root = new URL('../', import.meta.url);
 const read = (file) => readFileSync(new URL(file, root), 'utf8');
 const { sources, records } = JSON.parse(read('docs/data/catalog.json'));
-const kinds = new Set(['place', 'event', 'character', 'creature', 'people', 'faction', 'school']);
+const kinds = new Set(['place', 'event', 'character', 'creature', 'people', 'faction', 'school', 'term']);
 const periods = new Set(['earlier', 'stories', 'war', 'game']);
 const groups = new Set(['Books', 'Games', 'Tabletop', 'Reference']);
 const alignments = new Set(['left', 'right', 'top', 'bottom']);
+const glossarySections = new Set(['elder-speech', 'general']);
 const text = (value) => typeof value === 'string' && value.trim().length > 0;
 
 function indexUnique(items, type) {
@@ -51,6 +52,7 @@ for (const record of records) {
     assert(periods.has(record.period) && text(record.date), `${record.id}: invalid chronology`);
   }
   if (record.kind === 'character') assert(record.links.length, `${record.id}: missing character relationships`);
+  if (record.kind === 'term') assert(glossarySections.has(record.section) && record.links.length, `${record.id}: invalid glossary section or missing links`);
   if (record.portrait) {
     const { url, source, credit, position, zoom, alt } = record.portrait;
     assert(record.kind === 'character' && text(credit), `${record.id}: missing portrait credit or invalid record kind`);
@@ -89,14 +91,20 @@ const focalPlace = records.find(({ id }) => id === event.links[0]);
 assert.equal(focalPlace.id, 'hierarch-square');
 assert.deepEqual([...atlasLocation(focalPlace)], [...pontarToAtlas(...focalPlace.pontar)]);
 
-const { indexRelatedRecords, recordView } = runInNewContext(
-  `${read('docs/atlas.js').replace(/\ninitialize\(\);\s*$/, '')}; ({ indexRelatedRecords, recordView });`,
+const { groupFor, indexRelatedRecords, recordView } = runInNewContext(
+  `${read('docs/atlas.js').replace(/\ninitialize\(\);\s*$/, '')}; ({ groupFor, indexRelatedRecords, recordView });`,
   { document: { getElementById() { return null; } } },
 );
 const recordsById = new Map(records.map((record) => [record.id, record]));
 const relatedById = indexRelatedRecords(recordsById);
 assert.equal(recordView(recordsById.get('torque').kind), 'characters');
-for (const [first, second] of [['triss-merigold', 'kaer-morhen'], ['triss-merigold', 'pyres-of-novigrad'], ['torque', 'sylvan']]) {
+assert.equal(recordView(recordsById.get('ard').kind), 'glossary');
+assert.equal(groupFor('glossary', recordsById.get('ard')), 'elder-speech');
+assert.equal(groupFor('glossary', recordsById.get('post-resurrectionem')), 'general');
+for (const [first, second] of [
+  ['triss-merigold', 'kaer-morhen'], ['triss-merigold', 'pyres-of-novigrad'], ['torque', 'sylvan'],
+  ['ard', 'ard-carraigh'], ['ard', 'ard-skellig'], ['post-resurrectionem', 'kaedwen-capital-moves'],
+]) {
   assert(relatedById.get(first).has(second) && relatedById.get(second).has(first), `Missing reciprocal link between ${first} and ${second}`);
 }
 assert.deepEqual(recordsById.get('pyres-of-novigrad').links, ['hierarch-square', 'novigrad']);

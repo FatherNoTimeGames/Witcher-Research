@@ -1,6 +1,6 @@
 # Witcher Research
 
-A source-linked study of the Continent, its history, characters, peoples, creatures, factions, and witcher schools. The atlas, timeline, character index, and field guide use a shared catalog.
+A source-linked study of the Continent, its history, characters, peoples, creatures, factions, and witcher schools. The atlas, timeline, character index, field guide, and glossary use a shared catalog.
 
 | Start here | What it contains |
 | --- | --- |
@@ -11,6 +11,8 @@ A source-linked study of the Continent, its history, characters, peoples, creatu
 ## Open the atlas
 
 [Open the hosted Witcher Research Atlas](https://witcher-research-atlas.surecoati8.chatgpt.site). Select Novigrad to zoom from the Continent into game terrain, or open Pyres of Novigrad on the timeline to locate Hierarch Square. The URL updates when you select a record, so you can link directly to it.
+
+[Open the Glossary](https://witcher-research-atlas.surecoati8.chatgpt.site/#glossary) to look up Elder Speech and calendar terms. Each entry links to its evidence and examples from the atlas, timeline, or field guide.
 
 ## Open the atlas locally
 

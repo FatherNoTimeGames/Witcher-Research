@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151415">
-  <meta name="description" content="A source-linked atlas, chronology, character index, and field guide to the world of The Witcher.">
+  <meta name="description" content="A source-linked atlas, chronology, character index, field guide, and glossary to the world of The Witcher.">
   <title>Witcher Research · The Continent</title>
   <link rel="stylesheet" href="styles.css">
   <script src="map.js" defer></script>
@@ -21,6 +21,7 @@
         <a href="#timeline" data-view="timeline">Timeline</a>
         <a href="#characters" data-view="characters">Characters</a>
         <a href="#guide" data-view="guide">Field guide</a>
+        <a href="#glossary" data-view="glossary">Glossary</a>
         <a href="#sources" data-view="sources">Sources</a>
       </nav>
     </div>
@@ -160,6 +161,13 @@
       <div class="reading-grid">
         <div id="guide-list" class="record-list"></div>
         <article class="record-panel" id="guide-detail" aria-label="Field guide record"></article>
+      </div>
+    </section>
+
+    <section id="glossary-view" hidden aria-label="Glossary">
+      <div class="reading-grid">
+        <div id="glossary-list" class="record-list"></div>
+        <article class="record-panel" id="term-detail" aria-label="Glossary entry"></article>
       </div>
     </section>
 

@@ -61,7 +61,7 @@
       "title": "Blood of Elves",
       "work": "Andrzej Sapkowski · English translation by Danusia Stok",
       "group": "Books",
-      "consulted": "Consulted the publisher’s premise for Cintra and selected passages in the saved English translation, chapters 1–3, 4, and 7.",
+      "consulted": "Consulted the publisher’s premise for Cintra and selected passages in the saved English translation, chapters 1–5 and 7.",
       "url": "https://www.hachettebookgroup.com/series-list/andrzej-sapkowskis-witcher-series/"
     },
     {
@@ -142,7 +142,7 @@
       "work": "Prima Games · print guide",
       "group": "Reference",
       "url": "https://primagames.com/eguides/the-witcher-3-wild-hunt-the-complete-edition-eguide",
-      "consulted": "Consulted the guide’s Novigrad, Hierarch Square, Oxenfurt and Pyres of Novigrad pages in the PDF. Page locators use the printed page numbers."
+      "consulted": "Consulted the saved guide’s Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, and Skellige pages. Page locators use the printed page numbers."
     },
     {
       "id": "game-terrain-pontar",
@@ -166,7 +166,47 @@
       "work": "Andrzej Sapkowski · translated by David French",
       "group": "Books",
       "url": "https://www.hachettebookgroup.com/orbit-books/excerpt-crossroads-of-ravens-by-andrzej-sapkowski/?lens=orbit",
-      "consulted": "Orbit’s English excerpt. Geralt cites Dagread’s 1150 edict during his hearing before Alderman Bulava."
+      "consulted": "Orbit’s English excerpt. Consulted the opening account of Dagread’s 1130 move of the capital and Geralt’s hearing, where he cites the 1150 edict."
+    },
+    {
+      "id": "elder-speech-lexicon",
+      "title": "Elder Speech dictionary",
+      "work": "The Witcher Wiki · compiled lexicon",
+      "group": "Reference",
+      "url": "https://witcher-games.fandom.com/wiki/Elder_Speech",
+      "consulted": "Consulted the introduction and glossary entries for Ard, Caer or Kaer, and Aen Seidhe. Compare glosses against their uses in the books."
+    },
+    {
+      "id": "irish-ard",
+      "title": "Ard · Irish dictionary",
+      "work": "Niall Ó Dónaill · Foclóir Gaeilge–Béarla",
+      "group": "Reference",
+      "url": "https://www.teanglann.ie/en/fgb/ard",
+      "consulted": "Consulted the Irish adjective and prefix as a real-world language comparison."
+    },
+    {
+      "id": "ard-carraigh-reference",
+      "title": "Ard Carraigh",
+      "work": "The Witcher Wiki · place reference",
+      "group": "Reference",
+      "url": "https://witcher-games.fandom.com/wiki/Ard_Carraigh",
+      "consulted": "Consulted the High Rock gloss and its attribution to the Fonopolis audiobook studio."
+    },
+    {
+      "id": "season-of-storms",
+      "title": "Season of Storms",
+      "work": "Andrzej Sapkowski · Witcher novel",
+      "group": "Books",
+      "url": "https://www.hachettebookgroup.com/titles/andrzej-sapkowski/season-of-storms/9780316441612/",
+      "consulted": "Consulted the saved text for the opening account of Kerack and a dated letter in chapter 16. The link identifies the Orbit edition."
+    },
+    {
+      "id": "kerack-geography",
+      "title": "Kerack",
+      "work": "The Witcher Wiki · place reference",
+      "group": "Reference",
+      "url": "https://witcher-games.fandom.com/wiki/Kerack",
+      "consulted": "Consulted the relative positions of Kerack, Cidaris, Verden, and Brokilon."
     }
   ],
   "records": [
@@ -295,7 +335,8 @@
         }
       ],
       "links": [
-        "wolf-school"
+        "wolf-school",
+        "ard-carraigh"
       ],
       "map": [
         78,
@@ -377,7 +418,9 @@
         }
       ],
       "links": [
-        "nilfgaard"
+        "nilfgaard",
+        "ard-carraigh",
+        "kerack"
       ],
       "map": [
         37,
@@ -427,7 +470,7 @@
       "title": "Skellige",
       "label": "Archipelago · Western seas",
       "summary": "An island realm west of the mainland, present in Sapkowski’s stories and a playable region in The Witcher 3.",
-      "notes": "The collection can track individual islands and clans once each has a location and source.",
+      "notes": "Skellige names the whole archipelago. Ard Skellig is its largest island and An Skellig is a separate island to the north.",
       "citations": [
         {
           "source": "last-wish-price",
@@ -440,19 +483,25 @@
         {
           "source": "continent-geography",
           "locator": "Western islands"
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Printed pp. 662–663 and 675, the archipelago and island entries."
         }
       ],
       "links": [
-        "cintra-banquet"
+        "cintra-banquet",
+        "ard-skellig",
+        "an-skellig"
       ],
       "map": [
         15,
         65
       ],
-      "align": "bottom",
+      "align": "left",
       "atlas": [
-        20.88,
-        41.64
+        16.2,
+        43.5
       ]
     },
     {
@@ -528,6 +577,168 @@
       ],
       "align": "top",
       "local": true
+    },
+    {
+      "id": "ard-carraigh",
+      "kind": "place",
+      "title": "Ard Carraigh",
+      "label": "Capital · Kaedwen",
+      "summary": "An inland city in central Kaedwen, northeast of Velen. King Dagread made it the capital in 1130 p.R.",
+      "notes": "The name is commonly glossed “High Rock.” Kerack is a separate place on the western mainland coast.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Opening description of Kaedwen and the change of capital."
+        },
+        {
+          "source": "ard-carraigh-reference",
+          "locator": "High Rock gloss and notes."
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Ard Carraigh, Kaedwen, and Velen on the overview."
+        }
+      ],
+      "links": [
+        "ban-ard",
+        "kaer-morhen",
+        "velen",
+        "kerack",
+        "kaedwen-capital-moves"
+      ],
+      "map": [
+        77.96,
+        18.27
+      ],
+      "atlas": [
+        77.96,
+        18.27
+      ],
+      "align": "right"
+    },
+    {
+      "id": "ban-ard",
+      "kind": "place",
+      "title": "Ban Ard",
+      "label": "Former capital · Kaedwen",
+      "summary": "Kaedwen’s first capital. In 1130 p.R., Dagread granted it to the mages for a school and moved his court to Ard Carraigh.",
+      "notes": "Ban Ard and Ard Carraigh are separate cities in Kaedwen.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Opening description of the original capital and the school."
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Ban Ard overview marker."
+        }
+      ],
+      "links": [
+        "ard-carraigh",
+        "kaedwen-capital-moves"
+      ],
+      "map": [
+        72.16,
+        19.5
+      ],
+      "atlas": [
+        72.16,
+        19.5
+      ],
+      "align": "left"
+    },
+    {
+      "id": "kerack",
+      "kind": "place",
+      "title": "Kerack",
+      "label": "Port kingdom · Western coast",
+      "summary": "A small coastal kingdom south of Velen, between Cidaris and Verden and west of Brokilon. Much of Season of Storms takes place here.",
+      "notes": "Kerack is also the name of the port. Ard Carraigh is far inland in Kaedwen.",
+      "citations": [
+        {
+          "source": "season-of-storms",
+          "locator": "Chapter 1, the history of Kerack and its neighbors."
+        },
+        {
+          "source": "kerack-geography",
+          "locator": "Relative positions of Cidaris, Verden, and Brokilon."
+        },
+        {
+          "source": "continent-geography",
+          "locator": "Kerack and Velen overview markers."
+        }
+      ],
+      "links": [
+        "ard-carraigh",
+        "velen"
+      ],
+      "map": [
+        44.32,
+        38.39
+      ],
+      "atlas": [
+        44.32,
+        38.39
+      ],
+      "align": "right"
+    },
+    {
+      "id": "ard-skellig",
+      "kind": "place",
+      "title": "Ard Skellig",
+      "label": "Island · Skellige",
+      "summary": "The largest island in Skellige. Kaer Trolde, in the northwest of the island, is a seat of power for the clans.",
+      "notes": "Ard Skellig means High or Upper Skellig. The island’s position on the Continent overview is approximate.",
+      "citations": [
+        {
+          "source": "prima-atlas",
+          "locator": "Printed pp. 662–664, the Skellige Isles and Ard Skellig."
+        },
+        {
+          "source": "elder-speech-lexicon",
+          "locator": "Ard entry, meaning high or upper."
+        }
+      ],
+      "links": [
+        "skellige",
+        "an-skellig"
+      ],
+      "map": [
+        20.9,
+        42.15
+      ],
+      "atlas": [
+        20.9,
+        42.15
+      ],
+      "align": "bottom"
+    },
+    {
+      "id": "an-skellig",
+      "kind": "place",
+      "title": "An Skellig",
+      "label": "Island · Skellige",
+      "summary": "An island north of Ard Skellig and east of Spikeroog. It is associated with Clan Tuirseach in The Witcher 3.",
+      "notes": "The island name is An Skellig. Skellige with a final e names the archipelago.",
+      "citations": [
+        {
+          "source": "prima-atlas",
+          "locator": "Printed pp. 675–676, An Skellig and its neighbors."
+        }
+      ],
+      "links": [
+        "skellige",
+        "ard-skellig"
+      ],
+      "map": [
+        22.25,
+        38.65
+      ],
+      "atlas": [
+        22.25,
+        38.65
+      ],
+      "align": "top"
     },
     {
       "id": "peoples-before-conjunction",
@@ -628,6 +839,27 @@
       ],
       "period": "earlier",
       "date": "Roughly 1,500 years before the first game · in-world estimate"
+    },
+    {
+      "id": "kaedwen-capital-moves",
+      "kind": "event",
+      "title": "Dagread moves Kaedwen’s capital",
+      "label": "Political history · Kaedwen",
+      "summary": "Dagread moves the capital from Ban Ard to Ard Carraigh and gives Ban Ard to the mages to establish a school.",
+      "notes": "The opening of Crossroads of Ravens dates this change to 1130 post Resurrectionem.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Opening description of Kaedwen and Dagread’s decision."
+        }
+      ],
+      "links": [
+        "ard-carraigh",
+        "ban-ard",
+        "dagread"
+      ],
+      "period": "earlier",
+      "date": "1130 p.R."
     },
     {
       "id": "dol-displacement",
@@ -1138,11 +1370,18 @@
         {
           "source": "crossroads-of-ravens-excerpt",
           "locator": "Chapter One, Geralt cites the 1150 edict."
+        },
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Opening description of the transfer of Kaedwen’s capital in 1130."
         }
       ],
       "links": [
         "kaer-morhen",
-        "wolf-school"
+        "wolf-school",
+        "ard-carraigh",
+        "ban-ard",
+        "kaedwen-capital-moves"
       ],
       "portrait": {
         "url": "https://static.wikia.nocookie.net/witcher/images/f/fb/Notw_dagread_dark.png/revision/latest",
@@ -1376,6 +1615,140 @@
         ],
         "zoom": 1.45
       }
+    },
+    {
+      "id": "ard",
+      "kind": "term",
+      "title": "Ard",
+      "label": "High or upper",
+      "summary": "An Elder Speech element meaning high or upper. Ard Carraigh is commonly glossed “High Rock,” and Ard Skellig is “High Skellig.”",
+      "notes": "Irish ard also means high. The Irish entry is a real-world comparison for the fictional term.",
+      "citations": [
+        {
+          "source": "elder-speech-lexicon",
+          "locator": "Ard entry."
+        },
+        {
+          "source": "ard-carraigh-reference",
+          "locator": "High Rock gloss."
+        },
+        {
+          "source": "irish-ard",
+          "locator": "Ard as an adjective and prefix."
+        }
+      ],
+      "links": [
+        "ard-carraigh",
+        "ban-ard",
+        "ard-skellig",
+        "elder-speech"
+      ],
+      "section": "elder-speech"
+    },
+    {
+      "id": "aen-seidhe-term",
+      "kind": "term",
+      "title": "Aen Seidhe",
+      "label": "Hill Folk",
+      "summary": "An Elder Speech name commonly translated as Hill Folk or People of the Hills. It refers to the elves of the Continent.",
+      "notes": "The field guide entry follows their history and communities.",
+      "citations": [
+        {
+          "source": "elder-speech-lexicon",
+          "locator": "Aen Seidhe gloss."
+        }
+      ],
+      "links": [
+        "aen-seidhe",
+        "elder-speech"
+      ],
+      "section": "elder-speech"
+    },
+    {
+      "id": "kaer",
+      "kind": "term",
+      "title": "Kaer",
+      "label": "Keep or fortress",
+      "summary": "A place-name element for a keep or fortified place, also spelled caer. Ciri explains that Caer a’Muirehen means “Keep of the Elder Sea.”",
+      "notes": "Kaer Morhen and Kaer Trolde are examples of keeps with this element in their names.",
+      "citations": [
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 5, Ciri’s letter on Elder Runes and Kaer Morhen."
+        },
+        {
+          "source": "elder-speech-lexicon",
+          "locator": "Caer and Kaer entries."
+        }
+      ],
+      "links": [
+        "kaer-morhen",
+        "ard-skellig",
+        "elder-speech"
+      ],
+      "section": "elder-speech"
+    },
+    {
+      "id": "elder-speech",
+      "kind": "term",
+      "title": "Hen Llinge",
+      "label": "Elder Speech",
+      "summary": "The name for Elder Speech, the old language of the elves. Its words appear in place names and names for peoples across the Continent.",
+      "notes": "Translations can vary by spelling, dialect, or edition. The linked entries give examples from specific sources.",
+      "citations": [
+        {
+          "source": "elder-speech-lexicon",
+          "locator": "Introduction to Elder Speech and its names."
+        }
+      ],
+      "links": [
+        "aen-seidhe"
+      ],
+      "section": "elder-speech"
+    },
+    {
+      "id": "post-resurrectionem",
+      "kind": "term",
+      "title": "Post Resurrectionem (p.R.)",
+      "label": "Calendar dating",
+      "summary": "Latin for after the Resurrection. It marks the era used for dates such as 1130 p.R. in Crossroads of Ravens.",
+      "notes": "Season of Storms also uses “post Resurrection” in a dated letter.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-excerpt",
+          "locator": "Opening date for the move of Kaedwen’s capital."
+        },
+        {
+          "source": "season-of-storms",
+          "locator": "Chapter 16, the letter dated in July 1245 post Resurrection."
+        }
+      ],
+      "links": [
+        "kaedwen-capital-moves"
+      ],
+      "section": "general"
+    },
+    {
+      "id": "conjunction-of-the-spheres-term",
+      "kind": "term",
+      "title": "Conjunction of the Spheres",
+      "label": "A collision of worlds",
+      "summary": "The name for the ancient collision or overlap of worlds that brought creatures to the Continent.",
+      "notes": "Sources differ about which peoples arrived during the Conjunction. The timeline entry compares those accounts.",
+      "citations": [
+        {
+          "source": "conjunction-in-game-book",
+          "locator": "Accounts of the collision and creatures arriving."
+        },
+        {
+          "source": "world-of-the-witcher-history",
+          "locator": "The chapter’s account of the Conjunction."
+        }
+      ],
+      "links": [
+        "conjunction-of-the-spheres"
+      ],
+      "section": "general"
     }
   ]
 }

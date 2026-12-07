@@ -18,6 +18,10 @@ Give each named individual one `character` record, regardless of species. Link t
 
 Portraits credit the work that depicts the character. Prefer images from *The Witcher 3*, followed by other games, then illustrated editions or screen adaptations. The portrait is an illustration of the profile. The record’s citations still support its lore claims. Store the image URL and credit in the catalog and load the artwork from its source.
 
+### Glossary
+
+Use a `term` record for definitions, name elements, and calendar conventions. Set its section to `elder-speech` or `general`. Cite the words in context where possible and identify any real-world dictionary as a comparison. Link terms to relevant place, event, and field guide records. Both records display the relationship from one catalog link.
+
 ### Timeline
 
 The timeline uses named period bands. Drag or zoom to explore them, or select a preset or a custom period range. The Books and Games controls use each event’s cited works. The event list and linked map show the places and events in the visible bands.

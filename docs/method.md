@@ -10,6 +10,8 @@ Starter coverage draws from the first two short-story collections, selected pass
 
 [The catalog](data/catalog.json) is the source of truth. Each record has a stable kebab-case ID, a type, a title, a short label, a summary, notes, source citations with locators, and related record IDs. A conclusion about one character, community, or creature needs broader evidence before it becomes a general claim about a people or species.
 
+Record each research discussion in the same pass. Update the entry that best fits the question and link it from related records. Put unresolved questions and provisional conclusions in the relevant notes, with project-wide follow-ups in [project status](status.md).
+
 The source register gives the work, corpus, link, and what was consulted. A short story or quest cited through a synopsis or walkthrough is labeled as such. For in-world testimony, attribute the statement to the character or document making it. Preserve conflicting versions in the notes and cite each one. Add a locator such as a chapter, scene, bestiary entry, or quest stage so another reader can check the claim.
 
 ### Characters
@@ -20,7 +22,7 @@ Portraits credit the work that depicts the character. Prefer images from *The Wi
 
 ### Glossary
 
-Use a `term` record for definitions, name elements, and calendar conventions. Set its section to `elder-speech` or `general`. Cite the words in context where possible and identify any real-world dictionary as a comparison. Link terms to relevant place, event, and field guide records. Both records display the relationship from one catalog link.
+Use a `term` record for definitions, name elements, calendar conventions, and recurring lore concepts such as beliefs about witcher mutations. Set its section to `elder-speech` or `general`. Cite the words in context where possible and identify any real-world dictionary as a comparison. Link terms to relevant place, event, character, and field guide records. Both records display the relationship from one catalog link.
 
 ### Timeline
 

@@ -169,6 +169,30 @@
       "consulted": "Orbit’s English excerpt. Consulted the opening account of Dagread’s 1130 move of the capital and Geralt’s hearing, where he cites the 1150 edict."
     },
     {
+      "id": "crossroads-of-ravens-empathy",
+      "title": "Crossroads of Ravens · The request to Geralt",
+      "work": "Andrzej Sapkowski · English translation by David French",
+      "group": "Books",
+      "url": "https://books.google.com/books?id=O6deEQAAQBAJ&pg=PT199&vq=empathy",
+      "consulted": "Consulted searchable snippets from the Orbit edition around the speaker’s remarks about Geralt and empathy. The locator uses the preview’s internal page ID."
+    },
+    {
+      "id": "wild-hunt-opening-recap",
+      "title": "The Witcher 3: Wild Hunt · Opening recap",
+      "work": "CD Projekt Red · Official recap video",
+      "group": "Games",
+      "url": "https://www.youtube.com/watch?v=bQEJwz5xy5w",
+      "consulted": "Consulted the wandering preacher’s sermon, including his remarks about witchers and their humanity."
+    },
+    {
+      "id": "world-of-the-witcher-psychology",
+      "title": "The Witchers · Psychology",
+      "work": "Marcin Batylda / CD Projekt Red · The World of the Witcher game compendium",
+      "group": "Games",
+      "url": "https://books.google.com/books/about/The_World_of_the_Witcher.html?id=QWqQEAAAQBAJ",
+      "consulted": "Consulted the saved English compendium, PDF page 67. The linked edition listing identifies the work. Vesemir narrates this chapter in-world."
+    },
+    {
       "id": "elder-speech-lexicon",
       "title": "Elder Speech dictionary",
       "work": "The Witcher Wiki · compiled lexicon",
@@ -1705,6 +1729,41 @@
         "aen-seidhe"
       ],
       "section": "elder-speech"
+    },
+    {
+      "id": "witcher-emotions",
+      "kind": "term",
+      "title": "Witcher emotions and empathy",
+      "label": "Common belief about mutations",
+      "summary": "Some people on the Continent believe witchers have lost the capacity to feel. In Crossroads of Ravens, a speaker assumes mutations were meant to erase empathy and reads Geralt’s compassion as its return while making him an offer. The Witcher 3’s opening preacher tells his audience that witchers have lost their humanity.",
+      "notes": "In the game compendium, Vesemir says mutations and training help witchers control their emotions. He treats attempts to remove all feeling as hearsay. In Blood of Elves, Coën hugs Ciri and laughs during a game at Kaer Morhen, surprising Triss, who has never heard a witcher laugh before. The sources leave open how the earliest mutations were intended to affect empathy. The claim that Geralt was the first witcher to feel empathy remains unsubstantiated.",
+      "citations": [
+        {
+          "source": "crossroads-of-ravens-empathy",
+          "locator": "Orbit ebook preview, PT199, the offer and the remarks about empathy."
+        },
+        {
+          "source": "blood-elves",
+          "locator": "Chapter 3, Coën and Ciri’s hand-slapping game during Triss’s visit to Kaer Morhen."
+        },
+        {
+          "source": "wild-hunt-opening-recap",
+          "locator": "The wandering preacher’s remarks about witchers."
+        },
+        {
+          "source": "world-of-the-witcher-psychology",
+          "locator": "PDF page 67, “Psychology,” Vesemir’s account of emotional control."
+        }
+      ],
+      "links": [
+        "kaer-morhen",
+        "wolf-school",
+        "geralt-of-rivia",
+        "vesemir",
+        "triss-merigold",
+        "ciri"
+      ],
+      "section": "general"
     },
     {
       "id": "post-resurrectionem",

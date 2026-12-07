@@ -20,6 +20,10 @@ Give each named individual one `character` record, regardless of species. Link t
 
 Portraits credit the work that depicts the character. Prefer images from *The Witcher 3*, followed by other games, then illustrated editions or screen adaptations. The portrait is an illustration of the profile. The record’s citations still support its lore claims. Store the image URL and credit in the catalog and load the artwork from its source.
 
+### Creatures
+
+Give each creature type one `creature` record in the Creatures tab. Link to documented sightings, habitats, and contracts. Attribute descriptions of behavior to their source, including bestiaries, card text, and in-world testimony.
+
 ### Glossary
 
 Use a `term` record for definitions, name elements, calendar conventions, and recurring lore concepts such as beliefs about witcher mutations. Set its section to `elder-speech` or `general`. Cite the words in context where possible and identify any real-world dictionary as a comparison. Link terms to relevant place, event, character, and field guide records. Both records display the relationship from one catalog link.

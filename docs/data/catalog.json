@@ -142,7 +142,63 @@
       "work": "Prima Games · print guide",
       "group": "Reference",
       "url": "https://primagames.com/eguides/the-witcher-3-wild-hunt-the-complete-edition-eguide",
-      "consulted": "Consulted the saved guide’s Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, and Skellige pages. Page locators use the printed page numbers."
+      "consulted": "Consulted the saved guide’s character overview, quest, atlas, and bestiary sections, including Radovid, White Orchard, Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, Skellige, and griffins. Page locators use the printed page numbers."
+    },
+    {
+      "id": "white-orchard-reference",
+      "title": "White Orchard · Location reference",
+      "work": "The Witcher Wiki · Region and map reference",
+      "group": "Reference",
+      "url": "https://witcher-games.fandom.com/wiki/White_Orchard",
+      "consulted": "Consulted the location east of Vizima and the description of the village and prologue region."
+    },
+    {
+      "id": "witcher-redania-glossary",
+      "title": "Redania · The Witcher glossary",
+      "work": "CD Projekt Red · The Witcher",
+      "group": "Games",
+      "url": "https://witcher.fandom.com/wiki/Redania#The_Witcher",
+      "consulted": "Consulted the first game’s Redania glossary entry in the saved in-game lore collection, PDF page 659. The link gives a transcription."
+    },
+    {
+      "id": "witcher-trilogy-dating",
+      "title": "Witcher games chronology · 1270",
+      "work": "The Witcher Wiki · Compiled game chronology",
+      "group": "Reference",
+      "url": "https://witcher.fandom.com/wiki/Timeline/Games#1270",
+      "consulted": "Consulted the placement of the first game around 1270. The game glossary itself supplies Radovid’s title and Novigrad’s status."
+    },
+    {
+      "id": "novigrad-diplomatic-report",
+      "title": "Diplomatic report · Henry var Attre",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://witcher.fandom.com/wiki/Diplomatic_report",
+      "consulted": "Consulted the Nilfgaardian ambassador’s report in the saved in-game lore collection, PDF page 1022. He describes Novigrad’s formal government and gives his own assessment of Radovid and the city’s crime lords."
+    },
+    {
+      "id": "novigrad-title-reference",
+      "title": "Novigrad · Royal title and status",
+      "work": "Wiedzmin.pl · Setting encyclopedia",
+      "group": "Reference",
+      "url": "https://wiedzmin.pl/en/encyclopedia/places/novigrad",
+      "consulted": "Secondary account of the title used by Redanian monarchs and the city’s free status. The in-game sources independently establish the distinction in authority."
+    },
+    {
+      "id": "griffin-gwent",
+      "title": "Griffin · Gwent card",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "url": "https://www.gamerguides.com/the-witcher-3-wild-hunt/database/gwent/unit-cards-2/",
+      "consulted": "Consulted the card’s flavor text as transcribed by Gamer Guides. This is the Monsters faction card in The Witcher 3’s Gwent minigame."
+    },
+    {
+      "id": "world-of-the-witcher-griffin",
+      "title": "The Beasts of the Northern Kingdoms · Griffins",
+      "work": "Marcin Batylda / CD Projekt Red · The World of the Witcher game compendium",
+      "group": "Games",
+      "url": "https://books.google.com/books/about/The_World_of_the_Witcher.html?id=QWqQEAAAQBAJ",
+      "consulted": "Consulted the saved English compendium, PDF page 123, on territory, nesting, and typical prey. The link identifies the edition."
     },
     {
       "id": "game-terrain-pontar",
@@ -376,9 +432,9 @@
       "id": "novigrad",
       "kind": "place",
       "title": "Novigrad",
-      "label": "City · Pontar coast",
-      "summary": "A port near the Pontar’s mouth. “Eternal Flame” uses a dispute involving the merchant Dainty Biberveldt and a doppler to show a side of urban life that royal chronicles miss.",
-      "notes": "The short story establishes an urban example. The game’s religion, civic institutions, and politics can be researched against their own evidence.",
+      "label": "Free city · Pontar coast",
+      "summary": "An autonomous port on Redanian soil at the mouth of the Pontar. In the first game’s period, roughly 1270, Radovid V rules Redania from Tretogor. The game’s glossary identifies Novigrad as a free city with broad autonomy.",
+      "notes": "One setting encyclopedia gives Redanian monarchs the style “King of Redania and Novigrad.” In The Witcher 3, Nilfgaard’s ambassador identifies Hierarch Cyrus Engelkind Hemmelfart as the city’s official ruler and reports that local crime lords wield practical power. Radovid seeks control of the city. “Eternal Flame” offers a separate look at its trade through Dainty Biberveldt and a doppler.",
       "citations": [
         {
           "source": "sword-destiny",
@@ -395,6 +451,26 @@
         {
           "source": "continent-geography",
           "locator": "Pontar mouth"
+        },
+        {
+          "source": "witcher-redania-glossary",
+          "locator": "Redania, Radovid V, Tretogor, and Novigrad’s autonomy."
+        },
+        {
+          "source": "witcher-trilogy-dating",
+          "locator": "Placement of the first game in the 1270 period."
+        },
+        {
+          "source": "novigrad-diplomatic-report",
+          "locator": "The report on Radovid’s plans and the hierarch’s official authority."
+        },
+        {
+          "source": "novigrad-title-reference",
+          "locator": "Royal title and the city’s free status."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Characters, p. 7, Radovid seeks to gain control of Novigrad."
         },
         {
           "source": "prima-atlas",
@@ -460,10 +536,18 @@
       "id": "white-orchard",
       "kind": "place",
       "title": "White Orchard",
-      "label": "Village and surroundings · Temeria",
-      "summary": "An opening area in The Witcher 3, with a Nilfgaardian garrison, a griffin’s nest, and an abandoned settlement near a haunted well.",
-      "notes": "The quests give evidence about different relationships with creatures within one small area.",
+      "label": "Prologue region · Temeria",
+      "summary": "White Orchard is the village and surrounding countryside east of Vizima in Temeria. Nilfgaardian troops occupy it when The Witcher 3 begins.",
+      "notes": "The game calls the whole prologue area White Orchard after its main village and gives Velen a separate map. The area contains the Nilfgaardian garrison, a griffin’s nest, and an abandoned settlement near a haunted well.",
       "citations": [
+        {
+          "source": "prima-atlas",
+          "locator": "Atlas, White Orchard, pp. 620–622, on the Temerian area and its Nilfgaardian garrison."
+        },
+        {
+          "source": "white-orchard-reference",
+          "locator": "Location and scope of the prologue region."
+        },
         {
           "source": "orchard-griffin",
           "locator": "Garrison, tracks and nest"
@@ -474,6 +558,9 @@
         }
       ],
       "links": [
+        "vizima",
+        "velen",
+        "nilfgaard",
         "orchard-griffin-hunt",
         "orchard-well-contract",
         "griffin",
@@ -1172,9 +1259,21 @@
       "kind": "creature",
       "title": "Griffin",
       "label": "Nesting predator",
-      "summary": "The White Orchard quest shows a griffin, a nest, and a dead mate. Players can investigate these clues before confronting the surviving animal.",
-      "notes": "The example establishes behavior in this episode. Range, feeding, and bestiary classification are follow-up topics.",
+      "summary": "Griffins are territorial flying predators. The Witcher 3’s Griffin Gwent card says they like to toy with their prey and sometimes begin eating it alive. The Prima bestiary describes them sweeping past their quarry and raking it with their talons.",
+      "notes": "The World of the Witcher describes griffins nesting on hard-to-reach mountain peaks and usually hunting large hoofed mammals. In White Orchard, Geralt investigates a nest and finds the dead mate of the griffin he is hunting. The live-feeding description comes from the card’s flavor text.",
       "citations": [
+        {
+          "source": "griffin-gwent",
+          "locator": "Griffin card, Monsters deck, flavor text on prey and feeding."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Bestiary, Griffin and ArchGriffin, p. 730."
+        },
+        {
+          "source": "world-of-the-witcher-griffin",
+          "locator": "PDF page 123, the griffin’s habitat, diet, and territorial behavior."
+        },
         {
           "source": "orchard-griffin",
           "locator": "Nest investigation and subsequent hunt"

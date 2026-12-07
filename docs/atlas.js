@@ -8,12 +8,14 @@ const views = {
   atlas: { title: 'The Continent', description: 'Explore places and their connections to events, characters, and the world around them.', detail: 'place-detail' },
   timeline: { title: 'Timeline', description: 'Explore events from the books and games by period.', detail: 'event-detail' },
   characters: { title: 'Characters', description: 'Look up people and other named individuals by their ties to places, events, and groups.', detail: 'character-detail' },
-  guide: { title: 'Field guide', description: 'Read about creatures, peoples, factions, and witcher schools.', detail: 'guide-detail' },
+  creatures: { title: 'Creatures', description: 'Look up creature behavior, habitats, and encounters.', detail: 'creature-detail' },
+  guide: { title: 'Field guide', description: 'Read about peoples, factions, and witcher schools.', detail: 'guide-detail' },
   glossary: { title: 'Glossary', description: 'Look up Elder Speech, calendar terms, and names used in the atlas.', detail: 'term-detail' },
   sources: { title: 'Sources', description: 'See which works support the records and what was consulted.', detail: 'source-detail' },
 };
 const groups = {
   characters: { character: '' },
+  creatures: { creature: '' },
   glossary: { 'elder-speech': 'Elder Speech', general: 'General terms' },
   timeline: {
     earlier: 'Earlier history',
@@ -22,7 +24,6 @@ const groups = {
     game: 'The Witcher 3',
   },
   guide: {
-    creature: 'Creatures',
     people: 'Peoples',
     faction: 'Factions',
     school: 'Witcher schools',
@@ -52,6 +53,7 @@ function recordView(kind) {
   if (kind === 'place') return 'atlas';
   if (kind === 'event') return 'timeline';
   if (kind === 'character') return 'characters';
+  if (kind === 'creature') return 'creatures';
   if (kind === 'term') return 'glossary';
   return 'guide';
 }
@@ -150,7 +152,7 @@ function renderRecord(target, record) {
   appendLinks(target, 'Characters', related.filter(({ kind }) => kind === 'character').map(relatedLink));
   appendLinks(target, 'Glossary', related.filter(({ kind }) => kind === 'term').map(relatedLink));
   if (reciprocalKinds.has(record.kind)) {
-    for (const [view, heading] of [['atlas', 'Places'], ['timeline', 'Timeline events'], ['guide', 'Field guide']]) {
+    for (const [view, heading] of [['atlas', 'Places'], ['timeline', 'Timeline events'], ['creatures', 'Creatures'], ['guide', 'Field guide']]) {
       appendLinks(target, heading, related.filter(({ kind }) => recordView(kind) === view).map(relatedLink));
     }
   } else {
@@ -351,9 +353,10 @@ function readRoute() {
     byId('workspace').focus();
     return;
   }
-  if (view === 'guide' && recordsById.get(id)?.kind === 'character') {
-    view = 'characters';
-    window.history.replaceState(null, '', `#characters/${id}`);
+  const recordSection = recordView(recordsById.get(id)?.kind);
+  if (view === 'guide' && (recordSection === 'characters' || recordSection === 'creatures')) {
+    view = recordSection;
+    window.history.replaceState(null, '', `#${view}/${id}`);
   }
   route = Object.hasOwn(views, view) ? { view, id } : { view: 'atlas', id: '' };
   const requested = itemsFor(route.view).find((item) => item.id === route.id);

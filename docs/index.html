@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151415">
-  <meta name="description" content="A source-linked atlas, chronology, character index, field guide, and glossary to the world of The Witcher.">
+  <meta name="description" content="A source-linked atlas, chronology, character index, creature guide, and glossary to the world of The Witcher.">
   <title>Witcher Research · The Continent</title>
   <link rel="stylesheet" href="styles.css">
   <script src="map.js" defer></script>
@@ -20,6 +20,7 @@
         <a href="#atlas" data-view="atlas">Atlas</a>
         <a href="#timeline" data-view="timeline">Timeline</a>
         <a href="#characters" data-view="characters">Characters</a>
+        <a href="#creatures" data-view="creatures">Creatures</a>
         <a href="#guide" data-view="guide">Field guide</a>
         <a href="#glossary" data-view="glossary">Glossary</a>
         <a href="#sources" data-view="sources">Sources</a>
@@ -148,11 +149,17 @@
       </div>
     </section>
 
+    <section id="creatures-view" hidden aria-label="Creatures">
+      <div class="reading-grid">
+        <div id="creatures-list" class="record-list"></div>
+        <article class="record-panel" id="creature-detail" aria-label="Creature details"></article>
+      </div>
+    </section>
+
     <section id="guide-view" hidden aria-label="Field guide">
       <label class="kind-filter"><span id="kind-label">Record type</span>
         <select id="kind-filter" aria-labelledby="kind-label">
           <option value="">All types</option>
-          <option value="creature">Creatures</option>
           <option value="people">Peoples</option>
           <option value="faction">Factions</option>
           <option value="school">Witcher schools</option>

@@ -12,6 +12,8 @@
 - **Confirmed:** The Glossary groups Elder Speech and general terms and links back to places and events. The atlas covers Ard Carraigh, Ban Ard, Kerack, Ard Skellig, and An Skellig, with the 1130 move of Kaedwen’s capital on the timeline.
 - **Confirmed:** The glossary entry on witcher emotions compares the in-world claims in *Crossroads of Ravens* and the *Witcher 3* recap with Coën’s behavior in *Blood of Elves* and Vesemir’s account in the game compendium. It links from Kaer Morhen, the School of the Wolf, and related character profiles.
 - **Confirmed:** Record research discussions and their sources as they happen, including open questions. See the [research method](method.md#records-and-sources).
+- **Confirmed:** White Orchard is in Temeria under Nilfgaardian occupation in the third game’s prologue. The Novigrad entry records the free city’s local government and Radovid’s title and ambitions.
+- **Confirmed:** The Creatures tab gives creature types their own pages. The griffin’s page links its feeding lore to the in-game Gwent card, the Prima bestiary, and the White Orchard hunt.
 - **Provisional:** Fifteen places, thirteen chronology entries, twelve character profiles, seven glossary entries, and a starter field guide. Positions at Continent scale and the fit between the illustration and game terrain are approximate.
 - **Open:** What do the books and each game establish about witcher schools, and which details come from supplementary works? How do accounts differ on the chronology of Cintra and Sodden?
 - **Deferred:** Regional terrain beyond the lower Pontar, other adaptations, modern-setting design, and comprehensive coverage of the novels and games.

@@ -89,6 +89,14 @@
       "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/contract-devilbythewell.php"
     },
     {
+      "id": "brother-missing-notice",
+      "title": "Brother Missing · White Orchard notice",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt",
+      "group": "Games",
+      "consulted": "Consulted Dune Vildenvert’s notice in the saved in-game lore collection, PDF page 973. The link gives a transcription.",
+      "url": "https://witcher.fandom.com/wiki/Brother_Missing"
+    },
+    {
       "id": "old-world-schools",
       "title": "The Witcher: Old World — announcement",
       "work": "CD Projekt Red · GO ON BOARD",
@@ -142,7 +150,7 @@
       "work": "Prima Games · print guide",
       "group": "Reference",
       "url": "https://primagames.com/eguides/the-witcher-3-wild-hunt-the-complete-edition-eguide",
-      "consulted": "Consulted the saved guide’s character overview, quest, atlas, and bestiary sections, including Radovid, White Orchard, Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, Skellige, and griffins. Page locators use the printed page numbers."
+      "consulted": "Consulted the saved guide’s character overview, quest, atlas, and bestiary sections, including Radovid, White Orchard, Missing in Action, Novigrad, Hierarch Square, Oxenfurt, Pyres of Novigrad, Skellige, griffins, and ghouls. Page locators use the printed page numbers."
     },
     {
       "id": "white-orchard-reference",
@@ -563,8 +571,10 @@
         "nilfgaard",
         "orchard-griffin-hunt",
         "orchard-well-contract",
+        "orchard-brother-missing",
         "griffin",
-        "noonwraith"
+        "noonwraith",
+        "ghoul"
       ],
       "map": [
         54,
@@ -1136,6 +1146,36 @@
       "date": "Opening area · optional"
     },
     {
+      "id": "orchard-brother-missing",
+      "kind": "event",
+      "title": "Missing in Action (Brother Missing)",
+      "label": "Search and recovery · White Orchard",
+      "summary": "Dune Vildenvert offers a small payment to any brave person handy with a sword who will join his search for his brother Bastien. He fears his brother fell in battle and hopes to give him a family burial before scavenging monsters get to him.",
+      "notes": "Geralt helps search the battlefield, where he uses his Witcher Senses to examine shields and encounters ghouls. The monsters are a hazard of the search. The job shows how a witcher’s tracking and combat skills can serve a civilian request. The game files it as a secondary quest. The same notice board carries Devil by the Well, a witcher contract to deal with a haunting.",
+      "citations": [
+        {
+          "source": "brother-missing-notice",
+          "locator": "Dune’s notice, his burial plans, and his offer of payment."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "White Orchard secondary quests, p. 363, the battlefield search and ghouls."
+        },
+        {
+          "source": "orchard-wraith",
+          "locator": "The separate notice board contract to investigate a haunting at the well."
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "ghoul",
+        "geralt-of-rivia",
+        "orchard-well-contract"
+      ],
+      "period": "game",
+      "date": "Opening area · optional"
+    },
+    {
       "id": "pyres-of-novigrad",
       "kind": "event",
       "title": "Pyres of Novigrad",
@@ -1282,6 +1322,28 @@
       "links": [
         "white-orchard",
         "orchard-griffin-hunt"
+      ]
+    },
+    {
+      "id": "ghoul",
+      "kind": "creature",
+      "title": "Ghoul",
+      "label": "Necrophage · Battlefield scavenger",
+      "summary": "Ghouls gather where bodies are left exposed. In White Orchard, they prowl the battlefield where Dune Vildenvert goes looking for his brother.",
+      "notes": "Dune’s notice calls the scavengers “corpsers.” The quest identifies the monsters Geralt actually encounters at that battlefield as ghouls.",
+      "citations": [
+        {
+          "source": "brother-missing-notice",
+          "locator": "Dune’s reference to “corpsers” on the battlefield."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "White Orchard secondary quests, p. 363, and Bestiary, Necrophages, p. 737."
+        }
+      ],
+      "links": [
+        "white-orchard",
+        "orchard-brother-missing"
       ]
     },
     {

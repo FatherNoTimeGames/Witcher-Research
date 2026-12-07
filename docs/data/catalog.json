@@ -322,11 +322,27 @@
     },
     {
       "id": "tabletop-manticore-founding",
-      "title": "The Manticore School · The Founding",
+      "title": "The Manticore School · Licensed tabletop supplement",
       "work": "R. Talsorian Games / CD Projekt Red · The Witcher TRPG",
       "group": "Tabletop",
       "url": "https://rtalsoriangames.com/wp-content/uploads/2021/12/RTG-WI-ManticoreSchoolv1.02.pdf#page=2",
-      "consulted": "Consulted page 2 of the licensed tabletop supplement. It names Haern Caduch as the point of departure and describes Iwan’s split from Ivar’s group in the Tir Tochair Mountains."
+      "consulted": "Consulted PDF pp. 2–3 of the licensed tabletop supplement for the split from the Vipers, Zerrikanian caravan work, the school’s defensive training and two keeps, and the Day of Fire."
+    },
+    {
+      "id": "merten-manticore-pilgrimage",
+      "title": "Merten’s prayer · Blood and Wine",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt — Blood and Wine",
+      "group": "Games",
+      "url": "https://witcher-games.fandom.com/wiki/Merten%27s_prayer",
+      "consulted": "Consulted the transcribed in-game prayer dated 7 Feainn 1203. Merten names his guild and explains why he begins his pilgrimage in Toussaint."
+    },
+    {
+      "id": "merten-last-letter",
+      "title": "Merten’s last letter · Blood and Wine",
+      "work": "CD Projekt Red · The Witcher 3: Wild Hunt — Blood and Wine",
+      "group": "Games",
+      "url": "https://raiddex.com/en/witcher-3/items/mertens-last-letter",
+      "consulted": "Consulted the transcribed letter dated 32 Feainn 1203, in which Merten renounces his former life and takes the name Shavel."
     },
     {
       "id": "viper-school-history-reference",
@@ -1173,6 +1189,25 @@
       "date": "1130 p.R."
     },
     {
+      "id": "manticore-day-of-fire",
+      "kind": "event",
+      "title": "The Day of Fire",
+      "label": "Royal caravan disaster · Korath Desert",
+      "summary": "In the licensed tabletop account, a large fire elemental attacked a Zerrikanian royal caravan near the Fiery Mountains. Nearly all the Manticore witchers guarding it and many of the royals and courtiers were killed.",
+      "notes": "The caravan carried a prince on a diplomatic mission to arrange a marriage with the princess of Mettina. After the disaster, Zerrikania withdrew its support for the Manticores and redoubled its efforts to find a sea route west. The tabletop supplement dates the attack to autumn 1146.",
+      "citations": [
+        {
+          "source": "tabletop-manticore-founding",
+          "locator": "PDF p. 3, The Fall, the Day of Fire and the crown’s response."
+        }
+      ],
+      "links": [
+        "manticore-school"
+      ],
+      "period": "earlier",
+      "date": "Autumn 1146 · tabletop"
+    },
+    {
       "id": "dol-displacement",
       "kind": "event",
       "title": "Elven displacement in Dol Blathanna",
@@ -1764,10 +1799,42 @@
       ],
       "links": [
         "witcher-school-roster",
+        "manticore-school",
         "white-orchard",
         "wraith",
         "nilfgaard",
         "preston-holt"
+      ]
+    },
+    {
+      "id": "manticore-school",
+      "kind": "school",
+      "title": "School of the Manticore",
+      "label": "Witcher school · Korath Desert and Zerrikania",
+      "summary": "In Blood and Wine, Merten names himself a Manticore witcher as he begins a pilgrimage of atonement in Toussaint in 1203. His writings and gear diagrams document one member of the school. The licensed tabletop account traces the group to Iwan, who broke away from Ivar Evil-Eye’s followers during their journey through Tir Tochair. At Elskerdeg Pass, Iwan’s group began taking work guarding caravans across the Korath Desert.",
+      "notes": "After the witchers saved the court mage Nasira Faizan and other survivors of a manticore attack on their caravan, the Zerrikanian crown hired them to protect its caravans and envoys. Zerrikanians called them Alqatil, meaning Slayers. The crown funded Behelt Nar west of the desert and Bialsuf Alsarea to the east. Nasira helped Iwan recreate the witcher mutation process, and the school trained with swords, shields, and potions carried in bandoliers. Iwan took the name Imad Asem and became the queen’s personal witcher. The Day of Fire ended their royal patronage. By 1272 the remaining witchers are said to hunt monsters on the Path and winter at their old western keep. In his last letter, Merten renounces his former life and takes the name Shavel.",
+      "citations": [
+        {
+          "source": "merten-manticore-pilgrimage",
+          "locator": "7 Feainn 1203, Merten identifies his guild and begins his pilgrimage."
+        },
+        {
+          "source": "merten-last-letter",
+          "locator": "32 Feainn 1203, Merten adopts the name Shavel."
+        },
+        {
+          "source": "prima-atlas",
+          "locator": "Printed pp. 611–613, Merten’s writings and Manticore gear diagrams."
+        },
+        {
+          "source": "tabletop-manticore-founding",
+          "locator": "PDF pp. 2–3, The Founding, The Manticore’s Bandoliers, The Twin Keeps, and The Fall."
+        }
+      ],
+      "links": [
+        "viper-school",
+        "witcher-school-roster",
+        "manticore-day-of-fire"
       ]
     },
     {
@@ -1810,6 +1877,7 @@
       "links": [
         "wolf-school",
         "viper-school",
+        "manticore-school",
         "kaer-morhen",
         "preston-holt"
       ]
